@@ -1,13 +1,34 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "note": "Google 新聞標題粗篩，只是候選，確認過才加入行事曆",
  "items": [
+  {
+   "title": "Trump to Break Ground on TSMC Phoenix Expansion - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV2JsVFk5bWFzSDlQNXlEV1I1bUJDQkl2ZENDd0dvdXlTdXAwQ1JjSFpGWkRlaUl0VVpkRU1MVU5hRy1EVm80czhSeVVJNnZLQUtROHhjLU9ILW96M0k5ZkFWOU11ZmU2N2JOMElHdjBaU0l2UU0xQVpJLWxMUTluZTI0QW1JTnc0YTZkYjVzRXk4VWh5dU03c2xXWQ?oc=5",
+   "d": "2026-11-29",
+   "first_seen": "2026-11-29",
+   "q": "Trump groundbreaking OR ceremony OR fact"
+  },
+  {
+   "title": "討論牆 | 台積電亞利桑那新廠動工 川普預計12月4日親赴視察 - LINE TODAY",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE53U2xRZXBQLWl1Qmk3ZzlTb0dBR2pNQkRWZWs0REo1MWNBYkxndHJYUG94SEdYQ3dpOVo2eHREX2JjSC1iX0N0aWtJVDY5bEVvOWFRaW8tR3laQk43SldCR3prRHM?oc=5",
+   "d": "2026-11-28",
+   "first_seen": "2026-11-29",
+   "q": "川普 OR 特朗普 動工 OR 动工 OR 剪綵 OR 剪彩 OR 出席 台積電"
+  },
   {
    "title": "特朗普稱希望普京出席G20峰會 - 東方日報",
    "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPOUg5RDF6MExqSlJSdm4yaWVPaXlNYk5CaXpzdlhmUG5TcG5wTWRaZnFBOU1XSWhiX0RKY2JPUzZNS0xDeGJOZy1TSlN3UHFlSDdxNDVtbTAtd3pkNjBPYU1ib0NPQ3VOVDktOHpEWUVMV2l2UmVMckd6MEJUenRoS3M3cE9iTldDZUFwZW9jTHF2RFFQYnNRNEloaDhtTmtIaGZTUHpsZkhmaFRxdFJ4V0laOWp1bTRSZWxkc2ZVMkNBMjl6R0Y2bWt2UHZlSmtmSnBiZ3MtbjNweFJyVmdER2Y1TUh5bnlPMjVZdHRrM1QwZTBiS2JuRElBT053bDVIYTFXVWE2YmtQVlJCX3FJeFdFMThWQ1cwS2JvWUt4cC1pcVBERTltdk1xQ3QwNUYxM1FJUVBLOA?oc=5",
    "d": "2026-11-28",
    "first_seen": "2026-11-28",
    "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
+  },
+  {
+   "title": "特朗普启程参与APEC会议，中俄美三国元首将首次面对面会晤 据中新社，当地时间11月16日，美国总统特朗普从安德鲁斯空军基地登上专机，正式开启亚洲行。他将出席在深圳举行的亚太经合组织领导人非正式会议。出发前，特朗普表示期待参加中俄美元首会晤，特朗 - Sohu",
+   "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNWXNSeGJ0a1hPaDdqTTBOWG9yYTB0ME5xNUVPZV9OR0lkNTN2SHRQcWVjUHdZNFBfOHcwMlBOUUhISFFmVHBfT25UVXVyR3pLNmI1TXVvYkR2dzNmeXlJOGhaa29nMmNhd0JhOGJVa3NMZWt4RG1laWdkVlRHSFhFa2pqR0JFUlJlZTlybEpqeFA0RjQtWmhRd0Vwcnh6aFFaNlVJMHQxSjRhN0g0b05FZ2pralM1b3c2RmpfTWxyZklzT245Y1dwamtuOHAweWN3eHBwaUtaZzRtajAweTZOTzlQVmpaQmFXUnYzRjRjVW8yQWpZaWg4em9Bd3VnTHFKaWhQX1JvaXhTOWdKaGpaQmVScmRwZmVWTjlEemRjYUkyMU9Gb01lLU54WEFrT1Jha210eVpoUTJXMHphYjdyRnU4MG0?oc=5",
+   "d": "2026-11-28",
+   "first_seen": "2026-11-29",
+   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
   },
   {
    "title": "特朗普下周赴亞利桑那 出席台積電擴廠動土 - 大紀元時報香港",
@@ -66,6 +87,13 @@
    "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
   },
   {
+   "title": "Trump to visit groundbreaking for semiconductor manufacturer that supplies Nvidia: Reports - PHL17.com",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUVBrOEZ0QjNCck5IOVRsN2tRYWhwTW5zQXN1TVFzX0xUeExSc2pQQ3RpTllucWZDUFhBYzdvUFRfaTRKMF9VZ3VmVGg1M3JtV2VMRVNtVkM0bGhwb2t5QTVxR09RSUVpUmdqc0Mtb1NuRThwLTNRUGdJbms4SnBNOXJHNTRTby1sYkN4T21RaUwxV2QybGhWTUwyWGl6eEdZc1FjVUdwM3ViOGdyNTZ6bUt3?oc=5",
+   "d": "2026-11-28",
+   "first_seen": "2026-11-29",
+   "q": "Trump groundbreaking OR ceremony OR fact"
+  },
+  {
    "title": "Trump to visit groundbreaking for semiconductor manufacturer that supplies Nvidia: Reports - FourStatesHomepage.com",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaUJUWmJpVF9kNlNtdnZfc2FsYXQxNFNEUW11Z3VUdmJ6d1dDN08tTHhSc0pZSkNCZUgzRnhqLXdSMlhBem9TbzhpZUpfaVE3TXJ3OXNGa3pIQUt5cV8yNzlGdFhKRmJqcklxN3BiZFVmTERUdmRsWVZnby1TOGVhZFRWZ3p1SDE4MDh2OGJsRTQxWG5DS2JBS3FsVFNZamlwTGUxWWxHNnBtNGtpbjVPVXlROWQ2LTF5T0w0bDFtUE02ZnFaXy1wN0h30gHPAUFVX3lxTE9JQkZRR2ZiZXc4ZmVLVWV3UURTXzRaVjdSUGVtcUFqazE4Y0lUN1JkbWFZWk1hOGFPbWJKLW4yQlUwaVhMS0tDQTRMODQ5RGJmektTRzFCdDBSWUlLTDBqNi02NFRNa2FZRlB1c19DTlVvOFJUUlBqb3BPYUNkMlNGRnRCUEV1bUphbTJ4OW9YdGx5d01lUjg4MFp5bUhFckhxalVSMjdzSXAtUXlJLThOTFR3NmxTdUNIUm1XRnhCQkRlbXE5VDR1NVhObGlvYw?oc=5",
    "d": "2026-11-28",
@@ -101,6 +129,13 @@
    "q": "Trump groundbreaking OR ceremony OR fact"
   },
   {
+   "title": "Trump to break ground on massive Arizona chip plant expansion expected to support 21,000 jobs - Fox Business",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObkhDMWNla21sdDk4cHB4QnR4MUY3NHhPRUJzaFBxLWswOUdHbnFOX2lSWGZjaFdGeWxoWkw1LUtGeHIyV0pzT2FJeEVWTmpYOC1TeldLOVB6Q3pzeDVKcmxteF9FdGI3d3EyX1Y3VUFWQy1UcU43WGtLb1MyN0JRRnRpU3J4aGp3N3Fwb0tmNC16VEhkNGhBRXQ3eTc5SmtCRkppUGJvMzdRMFItR0VnWWVNcjZncE51VHlWZtIBwgFBVV95cUxOWE5MVGYtUS02Qmg5U0lvaExPV3E2Z1lpOWh0cDlPUDRxQ0c2MGlqSDlGY0p0N0c0eXNScXlLVXNHd05JOFgzenY1ZHZ1bm81bnhWdDA2ZUcyT250RzAwd045S3lUaHhQTGZYR2NGZURMbjNQMkc5THNIVkZHSDVSenBHbFV0UHBPaWp1N09pcnVBVmV4cnlpNHR2NnRMcmFaSlFHTmVGbmpzbFYyTEZnWGg4UGN5NUdpSFF1cHp3M3Rldw?oc=5",
+   "d": "2026-11-28",
+   "first_seen": "2026-11-29",
+   "q": "Trump groundbreaking OR ceremony OR fact"
+  },
+  {
    "title": "黃仁勳出席國會聽證會隔日 川普將參加台積電擴廠動土儀式 - 民視新聞網",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ReGg5UlNFVjRreGp1LWlfMUQ0TkI2cllhU1E5a0o5SnNLLVVQNV9nbnhCdmtNcFk5bml4ak9mUkN4UVJZYy00cjR4a2Q4Y2o0ZDZCRk1sTEFvdEhNWk0xUQ?oc=5",
    "d": "2026-11-27",
@@ -126,6 +161,13 @@
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb05CZUJMODRFeWRpeUVnaWduUGMyem5qcEZVMnQzVmpUUW1UTTRyUkllTklTZ3J1WEltT0tnZjkzdXFBY2hDREVHNExGU3I5dHVVQjdfbkZ0YlJxcEZIeDV6TDJGR0g2OUdDdXhIaF9pQU1wckoxenhFZERhSDZUdTVwR1ZCdW5Q?oc=5",
    "d": "2026-11-27",
    "first_seen": "2026-11-28",
+   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
+  },
+  {
+   "title": "特朗普：有些人可能不想在G20峰会上看到普京，我希望他来；普京：将与特朗普讨论后考虑出席 - Sohu",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbV82Y291RFJmcDNCRjBQcU50MVBjeFVNWkdLNTdXeXpRQkpQT1ViWjdXV21kR1cwTVI0QklUTWdjXzVuSkFFZ3hGNk5WQUJmSXBWcTZPazdQQ2tFOUxkTkk1dG52LURsY0ZQTGJFdVNWdEZTaWlvNEl1YTE2ejVLLVZXa29oekZURjVn?oc=5",
+   "d": "2026-11-27",
+   "first_seen": "2026-11-29",
    "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
   },
   {
@@ -297,6 +339,13 @@
    "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
   },
   {
+   "title": "UAL Leader Mansour Abbas Set to Declare Hamas a Terror Group Amid Eisenkot Talks - Haaretz",
+   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNemNKTExEa29qWGxiVHF1TFdNWTIyRWREYzNXYk1jcTI0cl9zTXFpdUh4U19DaXd3YXh3QTJJa1pDejAwc3pnRkNHSHhSOU5PWjRrbUVaU0lLSURqOWhvVzZiaWNIZ2lJNHdhVHBoMXJ6VHB5LUNWdHNSSTRHYmJteEdCdHh0aWwtSHdScnl5Wno1czI4VnFZX1RwbHc2XzBVS2JpdU9QVEtBbTZTUzhMa0xhMUM1dl96VkdHbHlfSXJTV1dVdUwxemdLWE94eEdQT0ZzMmFBR2tLU1M4MURwdGdlQy1nbzZBYmhpNkZtQVNQVnBjc1pkb0FScmw4ME4zQ0hEbThaVVNpMDMzdHY2eEY2WFh3R3FrcTE1NW9fS1g3M0JfWGc?oc=5",
+   "d": "2026-11-27",
+   "first_seen": "2026-11-29",
+   "q": "peace talks OR trade talks OR ceasefire "
+  },
+  {
    "title": "Trump will visit the new expansion of the TSMC semiconductor plant in Arizona that manufactures chips for Nvidia - voz.us",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQY3JpcU54LUE0c0xXMmtoZWJVb0U2clRPaE8yVnhydWd1cFpnVlo0NmRGeUJ5QXR1TTNGOXBzU2ZHak4xQ3BDdDVDMzJUSTJXT2dkUXNSMWd4dnlUTEFvVkJwdXFwRllyd0t3UDFHVFpiY0lfdTYxeXoxZ1BfZ3U5VlNuOVh2RFRPUDVlbFN1bm1TQ0tyeFo0SVlGMk1YQ1JGSlRZb2xJX3RPdU5SUzgtdnFZWW5sXzJEa2xYNktkWmJ6eTVIQnlOcDdIekNoQ0ZLYnJj?oc=5",
    "d": "2026-11-27",
@@ -420,6 +469,13 @@
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOGhLMVBXcEFLUDQ0UnU2S2dOdGdQU3pXUktPcDZGU3k1RkpWSUdJVElqS1BXZGpxWXZ2WHl6YzlRNUJvQS1sQVBROEM1T0dPNFBtanlvOEdlb0FoNTREY19fblJTWTdRVWhzWlptRjg1LXZxQTR3ZG5MbUlqYXBuOFJuY0VhT3JteTlZY2NoTDNycU9tbHdhTTFKcnFmeFJZZTA2TW91VG5MSFM4RlVWR081VF95YTI5a3dIU181OA?oc=5",
    "d": "2026-11-27",
    "first_seen": "2026-11-27",
+   "q": "Trump groundbreaking OR ceremony OR fact"
+  },
+  {
+   "title": "Trump is expected to visit TSMC's Phoenix campus, where they make Nvidia chips - AZPM",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRXVhel8xWU5Yci1TVVl5MFFZSFEwNmtaVFptMFA2NkkxOWppNTBxb0dzWVBESzdreHpLVEhjb1lkcmQ0NXo3Ukx2b21HcWw2UEZKd3o1YmxRYml2aGFrcWg2TEx1TEFGRDNPNmdHRTNaOUl0ejRJbmF5a2I5TGtiVUc2ZGdGb0dUd3pJUi1nMnIxcmJDX3FObkVKazQyVzVBWUNLOTRFLXR1SjE2eUhMNVZ2NA?oc=5",
+   "d": "2026-11-27",
+   "first_seen": "2026-11-29",
    "q": "Trump groundbreaking OR ceremony OR fact"
   },
   {
@@ -1128,6 +1184,13 @@
    "d": "2026-11-26",
    "first_seen": "2026-11-26",
    "q": "Trump groundbreaking OR ceremony OR fact"
+  },
+  {
+   "title": "Lebanon and Israel to Hold Eighth Round of Peace Talks Before Year's End - NewsCord",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93V2dRNEpzVF82dmNRczc4MUNNRmhwZ1JVaHRkWEQ4VlpXOVJPdXNEaTN6UmNJRnJzbkMtT3R1UkFmM3Q1YjBTQUNfbzkwbzZ3MjVjS3dNVndpcV95TmZVQkhwZDFOMGY2a1pUNlZlMEphM1J3OFJvd1ZJZU1pNzQ?oc=5",
+   "d": "2026-11-26",
+   "first_seen": "2026-11-29",
+   "q": "peace talks OR trade talks OR ceasefire "
   },
   {
    "title": "India, China resume military talks in Arunachal to address outstanding LAC issues - The Economic Times",
@@ -2738,69 +2801,6 @@
    "d": "2026-11-20",
    "first_seen": "2026-11-20",
    "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "金正恩与特朗普是否有会晤安排？外交部回应 - 东方财富网",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43SzRHeWVnU2VYTmlkdWpHYzBwaFhlMjJaUnlGd2x5bU9ZbHBkSnlGREc1YkYtLVJObTZuMXJ1WVZQampIaFQtVzNNWHotbC1BQWJPblRCbmdTUFJNYlBlZXc5RUtEQQ?oc=5",
-   "d": "2026-11-20",
-   "first_seen": "2026-11-21",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "象徵大於實質，卻各有斬獲？深圳峰會後，習近平、普丁、川普“三贏」？ - DW.com",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNaktMRFBGX3RoTnFlVmVweVRoeDAxN0FqY2tzeFFsc3Jkcm5MbnRaSS1lak11NVVMUmUwaG9zd2owbTA3dVBhYmtpenhDZzA4VjJNUkozc1M2N2s4bkZadGRKcnFMOEdfUHFTUmdMZjNqQzBqRk56YXJxUW1EWkpuWXJzejZ2RHBiYld6QnRNR0F3RUpRVmxmMkJLZWt2NUpkZm8zQS1nWWVHUHZuQzhEUUZvT3FKTVFPYWl0OG9Lb29SNEgwdzhidU1sTVJ2aFJEWnR1Y1pfZld4Z0lRaHo4eElkYjZRb2tzM2duMk5fQjN6OWd4V0RR0gH3AUFVX3lxTE10UjZJWmpXMVJjSWtGNGVuNkdIQ29iUEdBX2J6UDZFXzFOUzJuTUVXdzZFYURnMFFORVI4dEpieG5mN2pCLUxnQzIwTGxudVNCWG5nbHhfY1dNSXJSOXlsUkdtU2VsNnc4SVhpNExJNzhGTXhJV3h5aXZNalMyay1KWFVTWC1CbGJIT0ZBNFlwWkZvZ1FwWE5mSktPRFkzdzlMTnE3M3ZDWnVOekhHZjdCZ29KYU9yZzdiOFIzb1ZKYnVWYjhxQlloYnR1OEVHYmNaT01USGtHLWxpazJ1T0hsaTJOZ29tYUVlaThKRTBuZ3EyUWxFNXM?oc=5",
-   "d": "2026-11-20",
-   "first_seen": "2026-11-23",
-   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
-  },
-  {
-   "title": "象征大于实质，却各有斩获？深圳峰会后，习近平、普京、特朗普“三赢”？ - DW.com",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdzdUcThMTms3SzZhSjNKY1V5cVcwY01WZVdZaGlZTWhkUUhMdWpaOUQxUmxNUHM4T1dDUTluZ190TTZqZTdYVEVBNTFPOEtPZGU4TU9yRFNzZHZWNy1kV0FoVE1VN01vUXVXblpySWJpekx5aTVuUHdVTkRJbEpXMDJoNkJoSmRiV0JCR2hWN0ZOaFlsYVI2VmdhOTViQUZtX21HUXFaQkxmeExhRDlzaDZNRFdNQUdiNk1nM0FMV3dTS202c28wZy12dEx6VkRDOTdnREc3VWo3aEtzc29Yb2N2MGtFQ1djRFpYdWJMcVXSAfABQVVfeXFMTnc3VHE4TE5rN0s2YUozSmNVeXFXMGNNVmVXWWhpWU1oZFFITHVqWjlEMVJsTVBzOE9XQ1E5bmdfdE02amU3WFRFQTUxTzhLT2RlOE1PckRTc2R2VjctZFdBaFRNVTdNb1F1V25ackliaXpMeWk1blB3VU5ESWxKVzAyaDZCaEpkYldCQkdoVjdGTmhZbGFSNlZnYTk1YkFGbV9tR1FxWkJMZnhMYUQ5c2g2TURXTUFHYjZNZzNBTFd3U0ttNnNvMGctdnRMelZEQzk3Z0RHN1VqN2hLc3NvWG9jdjBrRUNXY0RaWHViTHFV?oc=5",
-   "d": "2026-11-20",
-   "first_seen": "2026-11-21",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "習近平、川普、普丁深圳會晤！環時：對台獨勢力一記重錘 - 梅花新聞網",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zanBnMmxkVjNlNUlqLXY3OG95TmpPeEE3SkZmalFyVmVfcjVoV19SMFRBNXYtVHJEejBRaEMyUzhmYzVSdlBqUXRSbFJnaTZTWDNFR2RQZnI?oc=5",
-   "d": "2026-11-20",
-   "first_seen": "2026-11-23",
-   "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
-  },
-  {
-   "title": "美媒：美中俄峰會三方各有盤算 習近平營造強國形象 - 自由時報",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5tazJyYjdPalF5RklvUTBfTFFCdHgzNmhTeVhkdFF0Y0tHWXBFT01xSi02ZVViWGNHS3YzNzNWcVZhem9EcDJZaDNGQWdQZjBHUkFkenVTTVlWRFphczBpVVBOT3RJUWtqbmxJ0gFrQVVfeXFMTm1rMnJiN09qUXlGSW9RMF9MUUJ0eDM2aFN5WGR0UXRjS0dZcEVPTXFKLTZlVWJYY0dLdjM3M1ZxVmF6b0RwMlloM0ZBZ1BmMEdSQWR6dVNNWVZEWmFzMGlVUE5PdElRa2pubEk?oc=5",
-   "d": "2026-11-20",
-   "first_seen": "2026-11-23",
-   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
-  },
-  {
-   "title": "美中俄深圳峰會 中媒稱習近平「和平推手」 - Rti 中央廣播電臺",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5OYi1pZ2dzQU1mTVFLSHRYWGtvZzNuZEFlLWVrYldzSFZ4cU5xTmh4dE84Y0pLY0lvaHplc1NqWU1qbGR0OUtwaUVxM05yX01ha3RpTm5xaHY?oc=5",
-   "d": "2026-11-20",
-   "first_seen": "2026-11-23",
-   "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
-  },
-  {
-   "title": "美中俄歷史性峰會不透明！川普未開記者會 美媒揭內幕 - 經濟日報",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TUDBEZGxNRTBka1VfWVBnclJzTzBEUng4S3dPYjJzMWZJMFljanp0SVNNdlp3SUdFeTNDM0tXX1AtTVduQzF6dGNjWHBYUmFISzFsbFppa1RlQW50aExV0gFfQVVfeXFMT1NQMERkbE1FMGRrVV9ZUGdyUnNPMERSeDhLd09iMnMxZkkwWWNqenRJU012WndJR0V5M0MzS1dfUC1NV25DMXp0Y2NYcFhSYUhLMWxsWmlrVGVBbnRoTFU?oc=5",
-   "d": "2026-11-20",
-   "first_seen": "2026-11-20",
-   "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
-  },
-  {
-   "title": "美中俄歷史性峰會不透明！川普未開記者會 美媒揭內幕 - UDN",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nZFphRVFLN1g5NzhIakhBall6X0o5NDJSLW10Nm5hVzMtUFd3SXlUUmJvc0ZGcTZLaDdhU0kzN1l4WkJXSzJISUxMeld2MHhJQzZDVHNB0gFWQVVfeXFMTmdkWmFFUUs3WDk3OEhqSEFqWXpfSjk0MlItbXQ2bmFXMy1QV3dJeVRSYm9zRkZxNktoN2FTSTM3WXhaQldLMkhJTEx6V3YweElDNkNUc0E?oc=5",
-   "d": "2026-11-20",
-   "first_seen": "2026-11-22",
-   "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
-  },
-  {
-   "title": "美中俄歷史性峰會不透明！川普未開記者會 美媒揭內幕 - UDN",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1PdW4zSzEtRDl0SUJIa09hVmJ2YnBYRXhqeHpqdXg3SHBQdFNWMHNIeHhjV3FlUFoxY3VvM193ejV6eDRiMGdOLWtySUZWWms20gFWQVVfeXFMTmdkWmFFUUs3WDk3OEhqSEFqWXpfSjk0MlItbXQ2bmFXMy1QV3dJeVRSYm9zRkZxNktoN2FTSTM3WXhaQldLMkhJTEx6V3YweElDNkNUc0E?oc=5",
-   "d": "2026-11-20",
-   "first_seen": "2026-11-23",
-   "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
   }
  ]
 }
