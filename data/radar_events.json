@@ -3,11 +3,25 @@
  "note": "Google 新聞標題粗篩，只是候選，確認過才加入行事曆",
  "items": [
   {
+   "title": "金十整理：下周重要事件与数据预告——美国非农、黄仁勋听证会、特斯拉股东大会 - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lRWtxV24zUmhmbVUyRkpPUTQyT2lNV05tN3hzRUtwcGY2UDFFeWFkY0JHVmR6UTJRTXR3Q2poblh0MG1oTmFZZm96SFNoNVNyWi13aDZNRkkxazBK?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "金十数据 将于 举行 会谈 OR 听证会 OR 峰会"
+  },
+  {
    "title": "習近平、金正恩擬12月會談 兩人時隔約半年再度會晤 - UDN",
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRcVQtRWJ5U1hSVnRSejcwSm1icmhROF9fT3FOZVY5UWpBdTRSR1djSXFpSnozMHZVZUFwRndKd3J3Ym5pNVFhSEI4TXloMWNM0gFWQVVfeXFMUGp0VVpNekpfcXNra0hMNzNSMWJ3TjNiSjRENjdyRmJzZXBWWTlKU2VPUzBiUW5JVnR1Q2d6bTZxM1hxMDBBV1NZYjNDLVhEMHIxTE5lamc?oc=5",
    "d": "2026-11-30",
    "first_seen": "2026-11-30",
    "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
+  },
+  {
+   "title": "Lawmaker Urges Lutnick to Testify on Chip Sales - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMk1aYlA3dTdVT2twYUU3SXc3VERlVEF1cm82WkZXajY1enBOclpqejlQd0FNZ3l3eHRmTVRPZlRodlVDSllRSWEyLWtUZk5hc0paenJpT2tJOEZ1TWp0dm9NUGhLSU9YRFVHQmF2MXpXekpNWDdxRk53ajljTkJiVDZoV2hmVjQ0eF9XVXowakxDUQ?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
   },
   {
    "title": "黃仁勳復職首秀喊卡？料缺席輝達GTC演說 將迎戰「國會拷問」 - 中天新聞網",
@@ -49,6 +63,13 @@
    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPd1BRZzVVcnRjZVNKWi1VZ2xYQmxUSEpfd2l1SFI2YktPZXVnZzhHRFBJMW9MY3F3clVUSVBac3czUmUwOGZpbFVPcWtRLWpfT19BT0c5c0VVNVliRzloS0x0djhkQy1iRTJPNDVDaEhMNFdjcWFwMG9aUHI5QWZTZTdPY1NLR1RVMHBYLWtEcHlZamllaGdMZkZYRWd5SDZyUWl3NDQ5WVRETGlQaE0tM1ZNUk5sZlI0WkVIbXN4NFRhRlRPejFHTWZwckM3SVFGNG1iek5SN3ZCb3F0Ynp4M3FrMHlIWENSQi1fZVBUMDB5TDJKSVVjUnRVb1ZvaEtoVWUxQdIBhAJBVV95cUxPd1BRZzVVcnRjZVNKWi1VZ2xYQmxUSEpfd2l1SFI2YktPZXVnZzhHRFBJMW9MY3F3clVUSVBac3czUmUwOGZpbFVPcWtRLWpfT19BT0c5c0VVNVliRzloS0x0djhkQy1iRTJPNDVDaEhMNFdjcWFwMG9aUHI5QWZTZTdPY1NLR1RVMHBYLWtEcHlZamllaGdMZkZYRWd5SDZyUWl3NDQ5WVRETGlQaE0tM1ZNUk5sZlI0WkVIbXN4NFRhRlRPejFHTWZwckM3SVFGNG1iek5SN3ZCb3F0Ynp4M3FrMHlIWENSQi1fZVBUMDB5TDJKSVVjUnRVb1ZvaEtoVWUxQQ?oc=5",
    "d": "2026-11-29",
    "first_seen": "2026-11-29",
+   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
+  },
+  {
+   "title": "澤倫斯基曾預計北韓再派3萬至5萬援軍赴俄，但平壤至今按兵不動是為何？ - DW.com",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNU3NlZ0RXNnU1ak1LRWpUaVc2REhpak1zNlJqZnBvNGVuMy1wRUNwMWN3OXE1cmZoellvNzVTSkhWa2QwNDUtalE0V0hlMUtKYWNMLUc2MW9vZXUxR1ZrTGFQSlBIYlIwZDBmTjhHRnZ0TjV4cWxrWjZFUGVyQ3JtS0JsZld0TGRBZmxFTVh2Y1JvLTdBMDdmdFhCbm5KZlRocVc3TzE4RmJOTTVReHhSSEpEYlNVajdXbXAwYUhTTmphLUtfTTBUQXVQNjZNUEJlSEFvMXFTNFdEclR0TURkdjNOLXkycUVkZmN3UjF4ZUx1MWIzWUtiSDExSXZBOVpNLWp2etIBhAJBVV95cUxPd1BRZzVVcnRjZVNKWi1VZ2xYQmxUSEpfd2l1SFI2YktPZXVnZzhHRFBJMW9MY3F3clVUSVBac3czUmUwOGZpbFVPcWtRLWpfT19BT0c5c0VVNVliRzloS0x0djhkQy1iRTJPNDVDaEhMNFdjcWFwMG9aUHI5QWZTZTdPY1NLR1RVMHBYLWtEcHlZamllaGdMZkZYRWd5SDZyUWl3NDQ5WVRETGlQaE0tM1ZNUk5sZlI0WkVIbXN4NFRhRlRPejFHTWZwckM3SVFGNG1iek5SN3ZCb3F0Ynp4M3FrMHlIWENSQi1fZVBUMDB5TDJKSVVjUnRVb1ZvaEtoVWUxQQ?oc=5",
+   "d": "2026-11-29",
+   "first_seen": "2026-11-30",
    "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
   },
   {
@@ -2779,27 +2800,6 @@
    "link": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxNSHdhODh4cXUzVV9KQVR3SURVUkxlNzNsYUQ5SkhWem9NaV84UjkwV3R6cnpSN0VCSTJzdXBvQlQ0ejRJYjhsaV9abkJOOWFoRDBNNFhUay1wZFhLb3ZDYUNEZ1E5MkdsYU1jTDEwOXZqeDgwWk44a0dCeUNnVWgtOGRLMjVjZXIwMG05MFFZSFhOdTZaRnp6Q093WldiQkh6WFlMVkNLUmx5aWN1cUtkN19YcHZuY0ZkQ256RXY0Ym92dmY1SHBieVlldEdkSUh3X2lERDJmSkdidDU2NVRyTUFBeHFkS3ctMEdjdGc3RjhEWWx0Tkhwb3phMHBZX2NjZjFVNUgyQzhVSW01VTBSWGt4WF9YTXpyc0VCc3d6dmw4aFJSRkdmZUNlSmNfZjV3OEVSNTNpVERKNkRzanM0blNJN3B2bUh4QkVJU2JlZGRBZFFhaFBobmVYSmJvUXRXLWNFejNTMkh2Mi1HUDFWU0pLX1d4Rnh3TmdFMFY1S0JJR1l6V1Q0bUJTNm9oSnVvdDRRTDBSWWcwM3JONlZPeW13S0tOaEZtaldTWjhEY0lHVXJ4bVZjbFZraUhoNktQYl9LdmlSWWZyY0ctLTltOTJZcw?oc=5",
    "d": "2026-11-21",
    "first_seen": "2026-11-23",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "路透分析：習近平借峰會鞏固國際地位，特朗普獲禮遇但無實質成果 - 禁闻网",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5iTHZvSXJWLWdkRVktRHpnSVcycXJxYzhGM1M4MjBGd1hEUjBFcWZFd215Smllbm5BX3dVb2xfTTdEVlJEQS1fRlV3QVNiNkZEeVQ0bjQ4bmt6WVhBU3puQTJhSUtpNTVvalVIZnNXUE9DeGNKOUxuY1NXMkJtZ9IBfkFVX3lxTE5iTHZvSXJWLWdkRVktRHpnSVcycXJxYzhGM1M4MjBGd1hEUjBFcWZFd215Smllbm5BX3dVb2xfTTdEVlJEQS1fRlV3QVNiNkZEeVQ0bjQ4bmt6WVhBU3puQTJhSUtpNTVvalVIZnNXUE9DeGNKOUxuY1NXMkJtZw?oc=5",
-   "d": "2026-11-21",
-   "first_seen": "2026-11-24",
-   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
-  },
-  {
-   "title": "路透分析：習近平借峰會鞏固國際地位，特朗普獲禮遇但無實質成果 - RFI",
-   "link": "https://news.google.com/rss/articles/CBMivANBVV95cUxNeFZuRTh0ay0wNlRsZVVSSUh1dnhTYlZaTEgzM2VaWHRXaWJYY3FJUlBLU0V4R18wZlgzLW5LYXJ4UktxMXhPUW41VzJ1OTB6MUtOajl6S0ZUUXp2RHN0bmpYV2V0YlNTRlF2NHNwWFhlM3dTZ0VpVWdTTU1ndzJNblpfWVFjVnpHNFlTOEM3ZWhac0RNMkJJcFozRmxmdy1ra0JVck01N0RKaUN4UkRzbU5OcExoSlRSR1l6MWJYVkNObmtrYnZxNHNxMHJmNzZObE1mMGhnR3M5RDFjU0lTVWZEVFF2TmJKUjh0ZXMwYUZ4aDhNR2JjV1kzY3NQVzhZS3N4NGxQaXVVc1dkMHd0bnB0dHVrTUdpT1RHYWlMX2FqWUZlTUludXcybE40YlRqYy1rSzRCdmlXaC1zS1NQNzktR29BZS0xRmZnSUtiN3ExNnBFamZjUVZMM2hsWEZ2dTFiYk5NbzQyY3FqRzRvek5fSGhyQWpZSXJnNWYybVJsVGxqR0ROOFhhMGFHNW0ydkt3eWoxNXZjbGc5dkd0bVhQU3hsTGZaLWotQkhkdnZqRE9mOE9zUkdXbmc?oc=5",
-   "d": "2026-11-21",
-   "first_seen": "2026-11-22",
-   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
-  },
-  {
-   "title": "路透分析：习近平借峰会巩固国际地位，特朗普获礼遇但无实质成果 - RFI",
-   "link": "https://news.google.com/rss/articles/CBMivANBVV95cUxQSGpzQ0dCX1hIUEVPT0JKT0JYVFJIV1JSZW0wQ0p0YU9ldzY0TUFJcjFFeHY0eW5yODUyTmtMb1RucHotRjhrNnlHTEQ2WDd4OVdVdW9aQzVkN2dPYkpBLXV4azZXYmpoYUhHdEtPNG1JQ0VkOXhGcWN3S1dzSGoxNE0xOUxYSlZ3YUY3eU1rdDNyazhfNlVUX1c4cjNOVU9HLUM1WTFrX2NrWkltSEgwNHp4TmNqd3hFSmppSzJXXzhpUkVTOXlnUlAxck1Tc1BQUkl5TWV3SFRNQ0w2WnU1alBvX083T1B6blpSZzROOTBCWVFBby1sZmQwdXdjWEEwS1A5OWdpZVoxbVlnTjBJelpIQVNNMzN1Zm9hMHlfMnNIWkJ3RU5HZzlvcTQzSlZTeUNOMDRpZklzeklIZUVLNHpUbm1WQ2hoWW1xa0JLRUI1N0JVcERqb2dBX1hDZGtWMnU5QWdlMjdrOFdkanhaa3FDOG1TbzhJX1BmR08wOUFhbjVCQjVqSDBiR1JqYnEwMmFlaFhNelVYRHB4UTdKV0dxb1ZtUWY2T091Z2NuMXdsOXh2U3JQOTdiaFI?oc=5",
-   "d": "2026-11-21",
-   "first_seen": "2026-11-22",
    "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
   }
  ]
