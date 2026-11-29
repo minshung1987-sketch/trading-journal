@@ -4677,17 +4677,28 @@
   "c": "pol",
   "t": "川普預計出席台積電鳳凰城廠擴建動工儀式",
   "pl": "美國亞利桑那州鳳凰城",
-  "st": "e",
-  "u": "https://www.bloomberg.com/news/articles/2026-11-25/trump-to-lead-tsmc-groundbreaking-in-arizona-after-nvidia-gambit",
-  "n": "彭博 11/25 引述不具名白宮官員：川普下週將主持／出席台積電鳳凰城廠擴建動工儀式（彭博原文有付費牆，我只讀到標題與搜尋摘要；金十 11/25 快訊同）；台積電高層、供應商與客戶預計到場，黃仁勳是否同行未定；正式公告前的官員透露，來源為媒體轉載、非官網，時間未公布（美國當地 12/4）。同日美西 15:00 川普另有雷根國防論壇演說（台灣 12/5 07:00）"
+  "st": "o",
+  "u": "https://www.bnnbloomberg.ca/business/international/2026/11/26/trump-heads-to-arizona-next-week-for-a-high-stakes-expansion-of-tsmcs-computer-chip-factories/",
+  "n": "AP／彭博 11/26：白宮與台積電皆證實川普 12/4 赴亞利桑那州，在台積電新晶圓廠（第 5 期擴建、南園區計畫）動工儀式上致詞；ABC15 引述台積電發言人稱魏哲家預計出席；黃仁勳是否同行未定。動工時間尚未公布（美國當地 12/4）；來源為新聞轉載站（AP／彭博），非台積電或白宮官網。同日美西 15:00 川普另有雷根國防論壇演說（台灣 12/5 07:00）"
  },
  {
   "d": "2026-12-03",
   "c": "pol",
   "t": "黃仁勳出席參議院銀行委員會公開聽證",
-  "pl": "美國參議院",
-  "st": "e",
-  "u": "https://www.bloomberg.com/news/articles/2026-11-25/trump-to-lead-tsmc-groundbreaking-in-arizona-after-nvidia-gambit",
-  "n": "彭博／金十 11/25 報導提到黃仁勳「定於」台積電動工儀式前一天（12/3）在參議院出席聽證；與參議院銀行委員會主席 Scott 原提議的 12/3 相符，但委員會尚未公告正式日期與時間，來源為媒體轉載、非官網。金十稱川普「成功推動黃仁勳重新執掌英偉達」，此說我尚未查證。盧特尼克的聽證日期仍待定（Scott 原提議 12/10）"
+  "pl": "美國參議院 Dirksen 106 會議室",
+  "st": "o",
+  "u": "https://www.banking.senate.gov/hearings",
+  "n": "參議院銀行委員會官網已列：12/3（週四）美東 10:00 全體委員會聽證「Protecting America's AI Advantage: Oversight of U.S. Export Controls」（保護美國 AI 優勢：出口管制監督）；官網未列證人名單，黃仁勳出席為媒體（Al Jazeera、路透、彭博）報導，他已同意出席。盧特尼克的聽證日期仍待定（Scott 原提議 12/10）",
+  "tm": "美東 10:00，台灣 12/3 23:00"
+ },
+ {
+  "d": "2027-03-16",
+  "e": "2027-03-19",
+  "c": "ind",
+  "t": "2027 智慧城市展暨 2050 淨零城市展",
+  "pl": "南港展覽館 2 館（一樓、四樓展場）",
+  "st": "o",
+  "u": "https://smartcity.org.tw/index.php",
+  "n": "題材：智慧城市、淨零、智慧交通與建築、物聯網與網通；相關族群：營建、網通、資安、能源與儲能。日期來源：南港展覽館展會活動頁（https://www.tainex.com.tw/event/739）；官網連結取自該頁"
  }
 ]
