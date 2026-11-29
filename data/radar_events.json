@@ -1,7 +1,21 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "note": "Google 新聞標題粗篩，只是候選，確認過才加入行事曆",
  "items": [
+  {
+   "title": "習近平、金正恩擬12月會談 兩人時隔約半年再度會晤 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRcVQtRWJ5U1hSVnRSejcwSm1icmhROF9fT3FOZVY5UWpBdTRSR1djSXFpSnozMHZVZUFwRndKd3J3Ym5pNVFhSEI4TXloMWNM0gFWQVVfeXFMUGp0VVpNekpfcXNra0hMNzNSMWJ3TjNiSjRENjdyRmJzZXBWWTlKU2VPUzBiUW5JVnR1Q2d6bTZxM1hxMDBBV1NZYjNDLVhEMHIxTE5lamc?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
+  },
+  {
+   "title": "黃仁勳復職首秀喊卡？料缺席輝達GTC演說 將迎戰「國會拷問」 - 中天新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBGY25CNUN4NXZ1d2NXakh2eXpqRmVLZll1MGhraVhUZTlkUHhVaUIyTXptejdhN0w1X0ZZZ0NhVEJpb3dJSWIybVoyWGNxVG5nMnpB?oc=5",
+   "d": "2026-11-29",
+   "first_seen": "2026-11-30",
+   "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
+  },
   {
    "title": "黃仁勳將赴國會聽證，他會怎麼回應輝達的國安疑慮？本週投資人得留意這3件事 - 財訊",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15WEtXOWxKdnduRUNKaXE4aGN0enBqd0tPSlR1Q0dwc0U2ZDU5NHVCT3JrclRBSks2ajM2WUNUUkd6eFZqR1BWSUJGa251VUtSTjJmRzFST3lGZ0RaZm03ZW9HX2VYbzhaV3dEcjlrX1Fua1p4Q1JTODZMYw?oc=5",
@@ -24,6 +38,13 @@
    "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
   },
   {
+   "title": "第十届数字地球峰会在墨尔本举办 下届移师加纳 - www.itsdw.cn",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Jd0V1WDh0NEFYX0NzdXBEekN5dVR2RGZvcDBKTGh5YlRRM3prN2ZxVHZpYTRmR1VRWUN4ZkNrU0dpNmxnVnlyTEV5b2g?oc=5",
+   "d": "2026-11-29",
+   "first_seen": "2026-11-30",
+   "q": "金十数据 将于 举行 会谈 OR 听证会 OR 峰会"
+  },
+  {
    "title": "澤倫斯基曾預計北韓再派3萬至5萬援軍赴俄，但平壤至今按兵不動是為何？ - DW.com",
    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPd1BRZzVVcnRjZVNKWi1VZ2xYQmxUSEpfd2l1SFI2YktPZXVnZzhHRFBJMW9MY3F3clVUSVBac3czUmUwOGZpbFVPcWtRLWpfT19BT0c5c0VVNVliRzloS0x0djhkQy1iRTJPNDVDaEhMNFdjcWFwMG9aUHI5QWZTZTdPY1NLR1RVMHBYLWtEcHlZamllaGdMZkZYRWd5SDZyUWl3NDQ5WVRETGlQaE0tM1ZNUk5sZlI0WkVIbXN4NFRhRlRPejFHTWZwckM3SVFGNG1iek5SN3ZCb3F0Ynp4M3FrMHlIWENSQi1fZVBUMDB5TDJKSVVjUnRVb1ZvaEtoVWUxQdIBhAJBVV95cUxPd1BRZzVVcnRjZVNKWi1VZ2xYQmxUSEpfd2l1SFI2YktPZXVnZzhHRFBJMW9MY3F3clVUSVBac3czUmUwOGZpbFVPcWtRLWpfT19BT0c5c0VVNVliRzloS0x0djhkQy1iRTJPNDVDaEhMNFdjcWFwMG9aUHI5QWZTZTdPY1NLR1RVMHBYLWtEcHlZamllaGdMZkZYRWd5SDZyUWl3NDQ5WVRETGlQaE0tM1ZNUk5sZlI0WkVIbXN4NFRhRlRPejFHTWZwckM3SVFGNG1iek5SN3ZCb3F0Ynp4M3FrMHlIWENSQi1fZVBUMDB5TDJKSVVjUnRVb1ZvaEtoVWUxQQ?oc=5",
    "d": "2026-11-29",
@@ -36,6 +57,13 @@
    "d": "2026-11-29",
    "first_seen": "2026-11-29",
    "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
+  },
+  {
+   "title": "左右AI交易！国会听证会和英伟达GTC大会在“同一天”，黄仁勋下周如何亮相？ - 富途牛牛",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMWNyQ3l1X0VDRFV0cEtvRUxUNDlibVk5SjRWWWQzcF9mUkpVMkpGMk5US1k2YUh0aXhUdWFHaGo0SzFVYWwwOTB2enVIamctOGxsZlgzZmtybTJjVDgwNXRFU2NvOS1TMno2MjV1MU85Yjh5ZGlPQ3pFamFvQlBFbG9wLUNiTlU3bEczV2xCb3RQY2tZNUU5R2RPRm9TWTRl?oc=5",
+   "d": "2026-11-29",
+   "first_seen": "2026-11-30",
+   "q": "金十数据 将于 举行 会谈 OR 听证会 OR 峰会"
   },
   {
    "title": "九合一大選落幕台股怎麼走？ 法人：黃仁勳聽證會以及川普出席台積電亞利桑那州成關鍵 - 知新聞",
@@ -169,6 +197,13 @@
    "d": "2026-11-29",
    "first_seen": "2026-11-29",
    "q": "Warsh OR Bessent OR Lutnick OR Greer to "
+  },
+  {
+   "title": "Eisenkot and Netanyahu to meet Sunday morning for direct negotiation talks on unity gov't | LIVE BLOG - i24NEWS",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQWpkT0stOXlKRFpTRW9uTDUwcVhOQTJoUjkwZFNJdU5McjdFajU5OWpXLXZqdjBrOEVFdTBCMkNSTU82QVVfVlVNY2ZwVlA3eUxmbVg5czZLTk5nLWZaTkd0SFJiNk4yeklURnBWSlkxSWw1SFJIcGR6N2w4N3VxdjBtcU0wTUhRUkp0LTR3ZHMxVXRHUTNRN01ObmRYZ3hPWEI5dG1HNl9oYW0waUZvYnFJeXFNcnlobW1NcnBNOVFTczB2MVBneFNaalNGbHVnYXo1OEdmUkNiTWpPNzhpMHNhMHpxQQ?oc=5",
+   "d": "2026-11-29",
+   "first_seen": "2026-11-30",
+   "q": "peace talks OR trade talks OR ceasefire "
   },
   {
    "title": "討論牆 | 台積電亞利桑那新廠動工 川普預計12月4日親赴視察 - LINE TODAY",
@@ -556,6 +591,13 @@
    "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
   },
   {
+   "title": "UTJ rabbis said to give go-ahead to launching official talks with Eisenkot - The Times of Israel",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaEdfV1dTLUN3aXVrT2F0bG5DOUk5Z0VtSWg1c1ljU2hvU2dmYThSOHJLTlo2UWJvQUtUVmo0QktnMUxLRm5xQTIwRTZWTkRnVGpVWVNPNk1EbGpzcDFpUjFzREU5Z2xiVUs4MWFPUFlVS0YtcTJYUlZ5RS1jbW9OZUZUSEVOR3FESE5Pd0tOelRGS0xFWkQ0OXI5YkZSSm83YS1yOTJFcEXSAa4BQVVfeXFMT25oRFpVTWVVN2M2M2lzcjlKNWFTVmRmYkNmblNFSFlyTUx2Zi1zLXQtU2s4cWdKZkZiZElPbUNFUEVqZnFmZWpieC05XzBROG1DU3ptOHJVSmVvM3hPZkhsdHc3OUlXY2haUWxTa21TTVZWcGlfRmd5cWFQclJGZDd3LWZjdE9BYlhPbHhrVzhOWl91alRvc0w0TlRCREhxMFBnX0pXQ2JEMEo5d1FR?oc=5",
+   "d": "2026-11-27",
+   "first_seen": "2026-11-30",
+   "q": "peace talks OR trade talks OR ceasefire "
+  },
+  {
    "title": "UAL Leader Mansour Abbas Set to Declare Hamas a Terror Group Amid Eisenkot Talks - Haaretz",
    "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNemNKTExEa29qWGxiVHF1TFdNWTIyRWREYzNXYk1jcTI0cl9zTXFpdUh4U19DaXd3YXh3QTJJa1pDejAwc3pnRkNHSHhSOU5PWjRrbUVaU0lLSURqOWhvVzZiaWNIZ2lJNHdhVHBoMXJ6VHB5LUNWdHNSSTRHYmJteEdCdHh0aWwtSHdScnl5Wno1czI4VnFZX1RwbHc2XzBVS2JpdU9QVEtBbTZTUzhMa0xhMUM1dl96VkdHbHlfSXJTV1dVdUwxemdLWE94eEdQT0ZzMmFBR2tLU1M4MURwdGdlQy1nbzZBYmhpNkZtQVNQVnBjc1pkb0FScmw4ME4zQ0hEbThaVVNpMDMzdHY2eEY2WFh3R3FrcTE1NW9fS1g3M0JfWGc?oc=5",
    "d": "2026-11-27",
@@ -780,11 +822,25 @@
    "q": "Trump to deliver speech OR address OR ke"
   },
   {
+   "title": "Poilievre to visit Washington as Canada-U.S. trade talks continue - CTV News",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQl92NHE1b25MUWJfb3BnZ1JsbzJyM1BrazFnUnpmY3lydHhjcGRmamwwM1o2SkQ3dk5pWmJqeVFnaURKLWJtQlVEa3hib0F4WmRwNXV0RHQyVEs1X1ZOeDktd3V0SjdVU1pNeFF2NXZKMUIyMXh3ampwRURVdERaWUNiSjJHMzhicU1VTHI0bmk3VTQzY0xrczMyaDZZdm42aFBqYUlvSQ?oc=5",
+   "d": "2026-11-27",
+   "first_seen": "2026-11-30",
+   "q": "peace talks OR trade talks OR ceasefire "
+  },
+  {
    "title": "Poilievre to visit Washington as Canada-U.S. trade talks continue - BNN Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORkxTbnNnaFhYWTFGT05sZWJzbzluQy01cElYTWsyNTgxNzEwZHA3VFNrRm5DSy1uUWp4VVJFeFNkSFhFVXVIdHNaaE5FWEItLWt6eTBVMmF6OURIZ08zQzdFNUxfTVNGTDFzeC1BWXY2U3hTZXdoMWM2QWp4em10NFgwaUNmUWMtQ0J3MGxXQUFNLTg2RFdodmZteVQ5LTdkdlA4Ym5RbGg0X1kzV3RMdEpsdWp3UmszSjlWSlB3?oc=5",
    "d": "2026-11-27",
    "first_seen": "2026-11-29",
    "q": "White House official says Trump will att"
+  },
+  {
+   "title": "Pakistan To Host Trilateral Defence Pact Talks After Ratification - times of islamabad",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWTA3T0NGcUNiNUtVSHR4eTFkWm4zY0dGeDUzTTdJXzZBRkVzRm5JQjVTdkxRUXVPYmxRcXdEdUFvMGpZUlFIY29WQ2RtNEI4OXFjbW91Q3YtV1VxSUdkTUp4TmhLaFlTaHdkYkNLdWt6NGdhWkt4VU9FblJIUXFUQXNNal9kYWpRaGFpNTEybXB1d2hIYU5ZRWQwbGF6QnVKTEJ1My1kU3ItZw?oc=5",
+   "d": "2026-11-27",
+   "first_seen": "2026-11-30",
+   "q": "peace talks OR trade talks OR ceasefire "
   },
   {
    "title": "Lebanon and Israel to Hold Eighth Round of Peace Talks Before Year's End - Haaretz",
@@ -2742,62 +2798,6 @@
   {
    "title": "路透分析：习近平借峰会巩固国际地位，特朗普获礼遇但无实质成果 - RFI",
    "link": "https://news.google.com/rss/articles/CBMivANBVV95cUxQSGpzQ0dCX1hIUEVPT0JKT0JYVFJIV1JSZW0wQ0p0YU9ldzY0TUFJcjFFeHY0eW5yODUyTmtMb1RucHotRjhrNnlHTEQ2WDd4OVdVdW9aQzVkN2dPYkpBLXV4azZXYmpoYUhHdEtPNG1JQ0VkOXhGcWN3S1dzSGoxNE0xOUxYSlZ3YUY3eU1rdDNyazhfNlVUX1c4cjNOVU9HLUM1WTFrX2NrWkltSEgwNHp4TmNqd3hFSmppSzJXXzhpUkVTOXlnUlAxck1Tc1BQUkl5TWV3SFRNQ0w2WnU1alBvX083T1B6blpSZzROOTBCWVFBby1sZmQwdXdjWEEwS1A5OWdpZVoxbVlnTjBJelpIQVNNMzN1Zm9hMHlfMnNIWkJ3RU5HZzlvcTQzSlZTeUNOMDRpZklzeklIZUVLNHpUbm1WQ2hoWW1xa0JLRUI1N0JVcERqb2dBX1hDZGtWMnU5QWdlMjdrOFdkanhaa3FDOG1TbzhJX1BmR08wOUFhbjVCQjVqSDBiR1JqYnEwMmFlaFhNelVYRHB4UTdKV0dxb1ZtUWY2T091Z2NuMXdsOXh2U3JQOTdiaFI?oc=5",
-   "d": "2026-11-21",
-   "first_seen": "2026-11-22",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "象征大于实质，却各有斩获？深圳峰会后，习近平、普京、特朗普“三赢”？ - DW.com",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPM0VaSkJ0WHZYYThPeUg3SmhvRzVkbll5eWNWWlQtZUhidm5aX0dpRmI2OWhmTVdHRGd3dEhlbWFMLWtsRG13SGZkWHR0TjRIUWd4TXR3aXRydU1UUGFlczcyNm5YTDJsbnZFZHU2WDdEbGJPSktYTEdCOGN0MWxmR3BnWGc3dlYyS21FQ2ZjWWlMOVl6Q2hST2pNQU9xcUo1T2lHUWFvTTdqQkZBdGtOcV9uU1lTWnlaaVFLSmFZNjR2c2lRV05SYkpYbUQxV2d3WkF0WlFFYmEwaDdJRVhPUldrb2Rfc1p0ZEhFdHhYU07SAfABQVVfeXFMTnc3VHE4TE5rN0s2YUozSmNVeXFXMGNNVmVXWWhpWU1oZFFITHVqWjlEMVJsTVBzOE9XQ1E5bmdfdE02amU3WFRFQTUxTzhLT2RlOE1PckRTc2R2VjctZFdBaFRNVTdNb1F1V25ackliaXpMeWk1blB3VU5ESWxKVzAyaDZCaEpkYldCQkdoVjdGTmhZbGFSNlZnYTk1YkFGbV9tR1FxWkJMZnhMYUQ5c2g2TURXTUFHYjZNZzNBTFd3U0ttNnNvMGctdnRMelZEQzk3Z0RHN1VqN2hLc3NvWG9jdjBrRUNXY0RaWHViTHFV?oc=5",
-   "d": "2026-11-21",
-   "first_seen": "2026-11-21",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "视频丨“史无前例”“意义重大” 特朗普高度评价中俄美元首会晤 - 凤凰网",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1KQ1kycWtfRVYxcTR0eTV2S0pNRzRIQ0p2dmt6WVdtZ1R3Vy1XNWprZThoaV8xN1hxUGk3bVZoZlo3VmRHYlo4bg?oc=5",
-   "d": "2026-11-21",
-   "first_seen": "2026-11-22",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "视频丨“史无前例”“意义重大” 特朗普高度评价中俄美元首会晤 - 凤凰网",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1RT1pBa25YY0MyNjBoQ29iQWZTTk01dXZHcF9EQUdKUjYtVjB3RzdFRXpjRnoxaTlJS2U3YlJBRkZocl9pN1dsQVVmNTY?oc=5",
-   "d": "2026-11-21",
-   "first_seen": "2026-11-23",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "習近平出席APEC峰會 - 澳門廣播電視股份有限公司",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBeHhrd1p2YlRrQWFkTEdqc01EenhhQU95alREUEhyWUk2ZThWTW9KN3hNRXNJbjE5ZkZ1YzNLcFl2d0xaLWpmR3ZUWkh2MEtGV3lhNFRLUjlQRjgxc0JyN3ZtQUkxZlFCdVgwTTU1VXNlUUpRcmFpdg?oc=5",
-   "d": "2026-11-21",
-   "first_seen": "2026-11-24",
-   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
-  },
-  {
-   "title": "美中俄深圳峰會誰是主角？矢板明夫點名遭冷遇的高市早苗 - 自由時報",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yZHBXd2gxVmJnZi1TNXNZUWxybS1nQXlzN1JNc0k5VjEtYUViWGN6WVpKZnhWbUJMa0ktUFJQRXFaZXB5bGc0cUNwR0c2T2JDb3NzbEtGTkxuVFBtbnFuY3FtVjhuQ2hVTUHSAW9BVV95cUxNN2dGc1VIVjlETmxGdVNnMHk5WE5OSTRoaTg1UTV5QmN3T2ZmeUQ4aDhFcG5MZWJfZkF0VlVaUEZEUUJRbDNMaVlCT055WnhYTFZ1VVlFQ1VSWmhtNWJENUs0cXFVM3BYR3p0VDZSMTA?oc=5",
-   "d": "2026-11-21",
-   "first_seen": "2026-11-24",
-   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
-  },
-  {
-   "title": "特朗普：中俄美元首会晤“史无前例”“意义重大” - 华尔街见闻",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02SGZGRE1adTQ4Tm5hcHBRSkk2bWFCWnB4RF83a2tUdkxPTVdVbUpjcHFxVXJ5UFRWcDhNRk5uZkgtdDhMX2dtSGFpaVFLd0gwMzU4?oc=5",
-   "d": "2026-11-21",
-   "first_seen": "2026-11-22",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "特朗普：中俄美元首会晤“史无前例”“意义重大” - 京报网",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5JdlMtemprejVxUm82b19JdkZkOExYa3ktQVFVVV8xOFRNQ2pTYWlDSlJBVDR1bFotTUlFOG9lMXVkbm5vdzllYm05RkptUUk4UGdDR2hPZ0xPZUVPYThJWWZ4RERmLVlsTEJSUzlpbzA2dw?oc=5",
-   "d": "2026-11-21",
-   "first_seen": "2026-11-22",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "特朗普：中俄美元首会晤“史无前例”“意义重大” - ThePaper.cn",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtTlFJNXVpWDZjY0dVWEFqTzA4VHJMLWVDSnN4b0RxemNFUy13c2sxSjBhNnVpRXU2SXNoMXo3Z1JuUWJQNXMzT1V6MDJER0NkbG1pcFpFTHBWSGRTNVY0SA?oc=5",
    "d": "2026-11-21",
    "first_seen": "2026-11-22",
    "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
