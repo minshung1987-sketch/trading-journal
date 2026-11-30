@@ -3,6 +3,13 @@
  "note": "Google 新聞標題粗篩，只是候選，確認過才加入行事曆",
  "items": [
   {
+   "title": "黄仁勋聘精英律师团队备战国会听证 与特朗普私交可能搬上台面 - 联合日报",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vdDdObDRsWlYxcDJrNkFTWkZ3THdzWWtGU2RsVHNLYWtES1Zfb0praTd1RjJxazNYREk1Ty15VjB1RHNxODBlQ05EeWFzRmZiR2V1QWp2U2lxREJxalRMNWpjY3FKb09WcDdiTGZOVQ?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
+  },
+  {
    "title": "黄仁勋将出席美国国会三场听证会 就出口管制等接受质询 - 凤凰网",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XWUduSjNRdll5S0hxN3FkWV9qV1E3YXFPSUtaODR2Rlk0RV9WbmVIWlFUTWQwTGlGd3NwUXFJUU9LUFlod1VtUS1faVhsMkdWRGc?oc=5",
    "d": "2026-11-30",
@@ -17,8 +24,22 @@
    "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
   },
   {
+   "title": "黃仁勳本週將出席國會聽證會：輝達股價面臨怎樣的影響？ - TradingKey",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSVctTThSeGNXQ195SFFCWXFnQTM5UmtROTVQeGk4TmFHaWlnam16S0Y5ZFpfcHVGN0FRUGl2MXNqc2lGMmJfelh5bnVXdnZXYTY2RkwxYW1iQmRYZ0NicUNMcU5GM1dFdmliWjVMWTZ6dUd0MHJzLWlTVVBtRmRtM25FWGUydXFQRERmSFpTS2dBajBubUVqZXpOTWFRYVBwV1d5ZDZxTHBIdk96cDhhUlhvb1lsSHFVT3Y5OHRqOUhTY2JLdlAwM3F5TG9TcHBuY1Aw?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
+  },
+  {
    "title": "黃仁勳將出席聽證會 川普讚黃「聰明又愛國」 - 華視新聞網",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9sakFLMEZNMGZCYkZCSXZsZzRSSjR4cVlDR0lFaWxDUmxTdXI1QXUzNUZtWUNxT216ZWxkZUQwNVhMWno1RGFUU2c2Q2dUTW1EZ0FMT3lPYjR6NVdLV1hwdjdTSmFHVFZMVTdTRTFjX3RkYjhxYjI4aw?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "川普 OR 特朗普 動工 OR 动工 OR 剪綵 OR 剪彩 OR 出席 台積電"
+  },
+  {
+   "title": "黃仁勳將出席國會聽證會 川普持續力挺稱「他是個天才」 - 公視新聞",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9fQnhBRWQ2YVhDb2V0NHh1OC1HbG9nbkJQUWsyeDBaaXpXTFByMUpDMTRhMDBPWDlyT09GNFNONnVZZERZTzFabnZRRTFJODA?oc=5",
    "d": "2026-11-30",
    "first_seen": "2026-11-30",
    "q": "川普 OR 特朗普 動工 OR 动工 OR 剪綵 OR 剪彩 OR 出席 台積電"
@@ -31,11 +52,32 @@
    "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
   },
   {
+   "title": "金正恩傳將訪中會晤習近平 外界關注為重啟川金會鋪路 | 民視新聞網 - LINE TODAY",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLSlNncV9BRkZJYThCYUktb3VKVkEzcTNxcldXN0puSEJTYnZQOEVfQ1Nvdkw0aV96dVZzWW9qRnNoZS0xUDN2cTlLMHFMQmtOQlpZZENR?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
+  },
+  {
    "title": "金十整理：下周重要事件与数据预告——美国非农、黄仁勋听证会、特斯拉股东大会 - CryptoRank",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lRWtxV24zUmhmbVUyRkpPUTQyT2lNV05tN3hzRUtwcGY2UDFFeWFkY0JHVmR6UTJRTXR3Q2poblh0MG1oTmFZZm96SFNoNVNyWi13aDZNRkkxazBK?oc=5",
    "d": "2026-11-30",
    "first_seen": "2026-11-30",
    "q": "金十数据 将于 举行 会谈 OR 听证会 OR 峰会"
+  },
+  {
+   "title": "金十整理：下周重要事件与数据预告——美国非农、黄仁勋听证会、特斯拉股东大会 - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDeTZVTG5FWE9xNm8tRjhDbUd0eXpSekFhdDV2ZEFpcDRyaUJHZWxHeTV5OURabnBiWURpT28xSmVBcEkyc1laU1p4VEloR2JzUUUwOVRraUU?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "金十数据 将于 举行 会谈 OR 听证会 OR 峰会"
+  },
+  {
+   "title": "英伟达将推两款超越 Blackwell 新芯片，特朗普表态能否替黄仁勋听证会减压？ - TradingKey",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcWdHNUlkbVhvcXpZR1RObmxtOGp1bVJHZnhJVXFwT1ZUQk5nemlCUTl4UFlScVZxVVdoV2xkbXJNSXpoUl9EYmxJeFdyVWxqSEc2eDVENUJLUkxmZ0ZmNDh5czAxTWJVdy03RUtkcFg1Z2ExeU00eVVCaXFLUDdob3BmVHRPVDE1c0hFOVlRMUJQNHdyVWx2aWtKX2JSa3hTTVpiR0RKNFExNkdCSGJqSnNaUU1QTm4xRU1oUTZIYw?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
   },
   {
    "title": "習近平、金正恩擬12月會談 兩人時隔約半年再度會晤 - UDN",
@@ -45,6 +87,13 @@
    "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
   },
   {
+   "title": "特朗普称莫迪是“大粉丝”，形容他像天使却强硬如杀手|特朗普|莫迪|G20 领导人峰会_新浪新闻 - 手机新浪网",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04VEJOcjFmYTBMbmFGVXZfaDE3U3lnSzcwVjBQWUVWXzJKSUZFSlk1d053b0NxOGJNTEZZbC1MRzV2U05fQjI0S0dWZWFTN1lJc1pfeDRINzFCUkFKSWgtZlhXSQ?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
+  },
+  {
    "title": "出席美國會聽證 黃仁勳2場硬仗 - 中國時報- 翻爆",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObERzYzlmMWotUkoySlpITl9aUEUtdGNTcGRsdURtZTRqMXhDUk92ZGFtZUtXTnlVRlFrQ2dCWEpSbGg4TEI2U2czRDZhaUJYQjNZbm9wZDkzY1QybUR1MS15YjRFcGJ5Umo4YzA0UXRGMlIxclVZb3kyNUhXN0pybnNfZ3pwdw?oc=5",
    "d": "2026-11-30",
@@ -52,8 +101,22 @@
    "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
   },
   {
+   "title": "习金峰会：中国充当特朗普与金正恩中间人，有望增加谈判筹码 - The Straits Times",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMzdSVFlPV0tKRlF4ZE85YnVROXMycEZlWU5MMnNoYjQtaGN4aXgyZUFwWHhrMkVGNVI1UmhfM25Ub1N3NjY3SjI5NW1pY0lLcE9oNDBiYW1QeWxIblpkNkRuNVVvQ0p0Q1k5WnlpcTlUUWVBdXRkNGlza3F6bkd6NkdVYWhVR2Y2ZjhJS1NEZ1VZeG5UMVJHdV9NZHV6Wk1XYjE5aEVveXVXNTNfUGJHTzd2bTRaYjFzMWx4dkRsQkZORllrbDdqTw?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
+  },
+  {
    "title": "习近平出席APEC峰会 - TDM",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRUtyd3poNE1OX1VuMk1iZmhVaEl4Rk1lM25SNGppajdWOXlhMU53NnFWZDUxNE5YanNXZ2pFUDkxRWFnUzg2WEhzSjdBdW9MekU3MU5GLXF6Z3BiU1kwNF9LNVpLSkY2S3NNenpjVlhJWFpRRG5ESnd6NGhncDdsQm1Ya3JRclFDM0F2ZHdlR2RjZVV3Y3c?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
+  },
+  {
+   "title": "为什么黄仁勋出席国会听证会至关重要 - Mezha.net",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTzBoTXU0TEhFNUhFemZzemZzQVhhUkpPVGY2UU9NemlBMS1oYnFiYmFwRlk2LVdXMXQ1S0owcmVibG5Hd0FwcklqcGdNd1Nld3lnaGtzd05wSDM3UjNwYUJzdUxXSzdRTWhkOEc4cWk4cXFJa3JCUk1RbzhSMXQ2Wm9rUmp0ZXQ2b0NoRFNYYmxkNDdlXy1jR1N4SVAtdG03SFd2YQ?oc=5",
    "d": "2026-11-30",
    "first_seen": "2026-11-30",
    "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
@@ -66,8 +129,29 @@
    "q": "Xi Jinping OR Putin OR Zelensky to meet "
   },
   {
+   "title": "Pakistan PM Sharif to visit Russia this week, hold talks with Putin - Arab News",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMjRIUnB1cnJNOXBHYU05eHVBLThqc1VvU3ZxcF9IRE5yYzBpWmJlRUZ2emJaSUxVTE9jcDhOdlVFYnBOdktYVDJYekFuRkJuV29KVjRVNnk5bDcxaDVWY0VFV2ZwYk9BeU1nSDlfY3g0VHdsR3U1cjlkNWxiNGZGOXFoOVRuVWItTVFMYkpEcm9SQTM3b2JYZ1ZpcWJobGNXc2tQNTNXN3M?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "Xi Jinping OR Putin OR Zelensky to meet "
+  },
+  {
+   "title": "North Korea’s Kim to visit China for talks with Xi Jinping - Punch Newspapers",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQk5BUW5SM1hieTZHaVU0eVJON2hXcEYzTm00alY4ME9vS1FEWmg1WWVvanIzTjg4V2V0N01seDJOOWhIVzRnS0pRQnFvMm9QRFNvS1ozUnMwYjRZcW4tRklwNkdXSWdoQjVMbEM1bU9xbjNDTGhnUld1N1BOTHVrSElfQ00?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "Xi Jinping OR Putin OR Zelensky to meet "
+  },
+  {
    "title": "North Korea’s Kim to visit China for possible summit with Xi - The Japan Times",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRkItSFdPVjl6LU85Mmp1SWxHOXAyREJkWHNxREJtYm9PUjhoYkt1aUxfTGp3M1RwOU5SQUxDVjNJQ1RnTTN4VDhGaXFoMmxFNjVDSjlkR0tieTQ5UXZ3QzM4WlNpT1RJUkJMX0FGaGJCSEtleUxEX2F5cFlCRmkwT1REb2l2UXZfZll2Ui1BMXp4MFNWR3dJMA?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "Xi Jinping OR Putin OR Zelensky to meet "
+  },
+  {
+   "title": "North Korea’s Kim to visit China as ties deepen, Trump speculation grows - The Spokesman-Review",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLTJUYWJPSUdZV2ZocWpqQXl3M0gyMkhPTGtvNUpDa2pMLThyX0ctVGpZaGRWNnZkUW9aWDc2TjdmbnVBQ2pMd2dNY3pNTlYtcVd1ay1yNVdPYkxoeENtV1lVU3puQzlvWGZxNDNjSDRhV0c5TkI0dHRZOXNyQ3FObHp4REF0SS02TXpyNTJUUEgzX25lZDVCRGtENFBlUQ?oc=5",
    "d": "2026-11-30",
    "first_seen": "2026-11-30",
    "q": "Xi Jinping OR Putin OR Zelensky to meet "
@@ -80,11 +164,53 @@
    "q": "Trump will travel OR visit OR meet OR at"
   },
   {
+   "title": "North Korea’s Kim To Make State Visit To China At Xi’s Invitation - i24NEWS",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM3drcDEtSFY1U0piUllLN2NoX2lyMlo4NXU3OGZPRHJDT1V2SExtWUZZcXJVOTl3VW04UUE1a3ZPU3lpUlVTMGpEUFRYbEcwREp1THdHUjNLOHdIa3laSkY2bHBRQ1JCVlkzVjViVnQtVDhxLThUREt5c0ZCMHVpa28tWHlyZnVZQkJJdEdIZnUwWUt3c3BYenNkR0tVbmU3d0plZnlpMW10SHY1amFPaTFlNlhxQVl6eWNiYjNYNXhSNVFqc3pz?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "Trump will travel OR visit OR meet OR at"
+  },
+  {
+   "title": "North Korea’s Kim Jong Un to visit China for probable Xi Summit - ThePrint",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWU4wMTF4YVpuY2NLbkpMWjhWUzdSUVNYOTEtTDZoR1dNNmcwbE93MXF3YmRHUEpsWDhqWkc5VzRucm1CX2hGUmhyYm1VbjVfVXljcDdmcnkyb1VvbGxGVC1FSHRqT2c2TEs4ZVFDSndZRlVsenpBR0lkQjhrbGhWLUFMTGJGajBzQ1pvbXdEb1VnTjV6MG02NGcyZ25ZUdIBowFBVV95cUxOWmgzME5xNjFjS0pwcFVOVTU3Q1lVMDgyYjV4VHh3NE1Ya0R6Rzh4REJScU85Mk5vOTh1TV9uYWhCSkZHdHdsRkw3Z2tmYldrel9laTl1aFlVbjFiUW1OMXlJbi02cXkwVFFDTG9EU3ZZUGtSajhpSkxzZDVmRFFsZmNoRldMaGxqWEpUc1JTZXpCZjFvZnA2d1M4c2RxdWV2OHJV?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "Trump will travel OR visit OR meet OR at"
+  },
+  {
+   "title": "North Korea’s Kim Jong Un to visit China for Xi talks ahead of G20 summit, state media confirm - The News International",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaGRIYzhPLVNlY0w3Z2pFTVF1Q1VTWkRka0FRd2M3d2JKTWQ1eEU1czJwZngyc2c4dlRpT2tsVkNMZ0hyVU5NZ0lDX2xBazdXbktkaUR6WHBCWWNvbEdwN2o0YWxTTEI2SUNaWHE5b1hSbjVSQ2Z2R192VnFQNlM5bDZSb1YyVnZuWVZacHdvQ182TW9YTnFhV3VGMkNEck1nc09JRGtGY0wwd0tvTmtpLXJFZjQ4RVRMMjZTUmZkRzUtMjB0Mm1vZ1hGYWFzeUnSAcsBQVVfeXFMUHRDXzcta0F0RUZRczE2ZW8xMGstSDhadWlGeXBIRVdSak12NW92OHpDZkktSVdGaGdQb2dyaEJHQjBwTU1QTHVNLThXRy1VQXZoQTktTFVRVnNnVGtvdEJWY1ZDcDN0cUJ4UmNaR2t4aFdoa1RiSjZPNnZXaWlDdDZxczhtam91eEM2MGpaRGFLRjIzblZZdk9yM3JudVZrcjMyVVRXang0bzlvNW1KT3VxTlVWSy1SS1R2VHdWVjhzVFA3MGFTdU1LZUU?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "Trump will travel OR visit OR meet OR at"
+  },
+  {
+   "title": "North Korean leader Kim Jong Un will travel to China at President Xi Jinping's invitation, state media in both countries reported on Monday, without specifying a date. Link to the full story in the comments section. | via ANC 24/7 - Facebook",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWlh6anNhVHpBTjM3ejFSUjkzdGg4ZnY3NktJTnB3YkphbXN4anR1Z1VHTXltbkxxc3BtRUVmSnllTUkyQkxKUDVMQlRkSXVucFd3VVdSNnkwS0hFeGt6a0pFUktyeEhLb1Z6Nk5yQ1ZuS1JORlJnYVBDRlY1bG9ib3R4ZFdZNXh1QXJyd1J6SktZQ1EtSjY1YjZKLWhfX2ZRRGJUbnpleTBHN25rOXlhbVE4U3cyMXZNMXJUdlVTMHRQM0V3OV9JX2lZYW9VUGI2RHFHb0Z0U2w?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "Xi Jinping OR Putin OR Zelensky to meet "
+  },
+  {
    "title": "North Korean leader Kim Jong Un to visit China: State media - The Straits Times",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaG5tYU5HVklBc3BWUlJrWWtMS3NrcUVMWTZvbnd0czlPbnczSEpEY2Y3OWIwVDZGVGt1N2FEY1U0TFB3RGJ0ZXdlTUg5cFpUaFdtTE9XRXkzbFVMV21jb1dyZ3BhekczRlE2bTR6MVQyZDJhVm1ublhFRVpjOHFhZUpycnZkZnNLa1hLUG01X1dReGR3SkM4R0cxZVdXOHloazNV?oc=5",
    "d": "2026-11-30",
    "first_seen": "2026-11-30",
    "q": "Xi Jinping OR Putin OR Zelensky to meet "
+  },
+  {
+   "title": "North Korean leader Kim Jong Un to visit China - CitiNewsroom.com",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVlNvNURFOHoyT1hwNlRUMktiYXVES2FObDVFdTdrbmo5bk9VRTRNalNueUdBcWR4VU5XUFFQX0lQSjJfeVhWTnIyVDJTTnc2ZjJLdFNwTi02cWJQdFFmSjBNMWxaVmNFeFkwT1Y4RmRaaWFHeGYxdXd2c3BCTHAzNklGZHR0c1NmZVF1VQ?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "Trump will travel OR visit OR meet OR at"
+  },
+  {
+   "title": "North Korean leader Kim Jong Un to visit China \"soon\" on invitation of President Xi Jinping - Malaysia Sun",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVDhTRTh4ZTVwQ0dqQWtVV2NRd0ZwNjV6WkJRb0g5V3ZtTktxZW1RcFdGWHZUb09HNXNUaTZNY3EzTE4tOTZEd3NPdHJ6MjJjRUtxcHdYM3FZSDZuWUxhTzhZeXBONmdpRWtZZEhzNU45a2V4RVM4bTVabnJOcGQxX0FiTUxnak5ZSVdxQ2xQYVptU1BXdldxWWRBT21tNWE3SUxLclg0aUdDVEdXMENORElqc1VQU3dTX1ZpMElFU25WT3pTUjd4RVJxMA?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "peace talks OR trade talks OR ceasefire "
   },
   {
    "title": "North Korean leader Kim Jong Un to visit China \"soon\" on invitation of President Xi Jinping - Dailyhunt",
@@ -115,8 +241,36 @@
    "q": "Xi Jinping OR Putin OR Zelensky to meet "
   },
   {
+   "title": "North Korea's Kim to visit China as ties deepen, Trump speculation grows - Dunya News",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMW1GaEVLdzFGbzJ6VkcycGtKOVE3cUllRmU1YThuREZKc0toNVNwX0J3Nmc2VDQwaFJhVXJxYW9MR0pOcEU3SWdybThtUXdERVlyRGxVTjlKX0Q3S3Z3QnZHcnJJYjN6RFpJcjYwZDFtUGVsaWdvNENIRGtkUDBLc1VTcmVCZHBvZHNRTzJ2a3VJVEdsdVRSZF91LXVTaEhOUzBIc2tNSmPSAVZBVV95cUxQRkhKUlN0QkR1RFVZcEI3RThXbmRnZDZLMWlVeW4wdkM1eXNvQ25XZ24yeUNnUnVQb3hCS1NmdUlPa2p3aHhVZktuYnZSb09UT3JpMWRlUQ?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "Trump will travel OR visit OR meet OR at"
+  },
+  {
+   "title": "North Korea's Kim to visit China as ties deepen, Trump speculation grows - Business Recorder",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IT09CMldNN1ZsT0hqdDBLSDhWSmpRb042SmQxZDhTT2ZpbnJKUlFVNWtDc2tZNnFGSnVhekN5Smk5eG9CR0NDeWRFNlBWVHM2SHdERlR30gFWQVVfeXFMT0hPT0IyV003VmxPSGp0MEtIOFZKalFvTjZKZDFkOFNPZmluckpSUVU1a0Nza1k2cUZKdWF6Q3lKaTl4b0JHQ0N5ZEU2UFZUczZId0RGVHc?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "Trump will travel OR visit OR meet OR at"
+  },
+  {
    "title": "North Korea's Kim to visit China as ties deepen, Trump speculation grows - Awani International",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTkpRVEZUdnJrd2NqWmtTMF9NTjBTZE56ODhsd2tBSC1mbXlPZm9PUDNEdmY5QWF2eXVUY0xCWkc1ZHN4ZXdTTXZKRnZGSXVhQ1U3bm9BYzVRZXNQYnQwUFZSeE92aFRkNmVnSzlZY3Z5bnRWbzFIUHdjSWI3TFlqb0VRWHYtTnBvNUlsVHpMY3JLOWp6MkxuZW1vZzdyRlRTc0loMVVCeWpIUVFEM2liWENFam9ldw?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "Xi Jinping OR Putin OR Zelensky to meet "
+  },
+  {
+   "title": "North Korea's Kim to make state visit to China as ties deepen, Trump speculation grows - Devdiscourse",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVkozODhNTU1QNnh4c01Sazc0U1dnZURuSjZSVHJpUWR0ZFZyeDZxcjJFeXlkMFRTUUNpSVNuX1VYVDBldGtxV20yMWhKNXlHeXhZblNRamZVMDd3cjg2cHBlSE5uUVdyVXpLQi1EOUtQM3RkaElUcVBMWjF6Sm1SczlPVjlNZW5oZnQxeUp0UDVVeEs4WE85dVpMWk5YZjVhblc5TlktN0ctRms0ZkYxSy1RbFB3aUR3cnVIQmdTNDlSTkdBNVZTdEFjVUMyRUJNd25FQ20tdF9idmhxamgxMNIB4AFBVV95cUxNVkozODhNTU1QNnh4c01Sazc0U1dnZURuSjZSVHJpUWR0ZFZyeDZxcjJFeXlkMFRTUUNpSVNuX1VYVDBldGtxV20yMWhKNXlHeXhZblNRamZVMDd3cjg2cHBlSE5uUVdyVXpLQi1EOUtQM3RkaElUcVBMWjF6Sm1SczlPVjlNZW5oZnQxeUp0UDVVeEs4WE85dVpMWk5YZjVhblc5TlktN0ctRms0ZkYxSy1RbFB3aUR3cnVIQmdTNDlSTkdBNVZTdEFjVUMyRUJNd25FQ20tdF9idmhxamgxMA?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "Xi Jinping OR Putin OR Zelensky to meet "
+  },
+  {
+   "title": "North Korea's Kim to make state visit to China as ties deepen - Saudi Gazette",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORlFTM2htSG1LTG5HVHNWRlI1WE5vSkJsc0x1R3NvdjZsYzQ1MUoyUHVZbVRpcTg3XzZVWmhNMDdUX1NhVmEyRUFMREhfMTZFVjlYR2tFM0FwS0lZVjBkNXYxR1FrYmFRRFBrT1RVMU5FX1NFaTVQZk41Z1RGZGU0c1NIaDUtUnBFak4tV21ucTRZVnBVUUJhTWRiWFpLakNXWE1haUtBZjZieC1XS0E?oc=5",
    "d": "2026-11-30",
    "first_seen": "2026-11-30",
    "q": "Xi Jinping OR Putin OR Zelensky to meet "
@@ -136,6 +290,27 @@
    "q": "Xi Jinping OR Putin OR Zelensky to meet "
   },
   {
+   "title": "North Korea's Kim Jong Un to visit China for the second time in months after snubbing Trump - The Journal",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LbjNjV0oteThRV0NIRXEzbWVmc2pIVk5tdUF1dzNjUW1nUUZXUkN3cW9RTi00LU9OV240RDJYOVg1QmYxWGhfejNTejJWWFZZNG5ReG5udzB6YUFURW9MMU1OSzU5dVZNZE5GZ0JmWEhXZDhW?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "Trump will travel OR visit OR meet OR at"
+  },
+  {
+   "title": "North Korea leader to visit China second time in months - Yahoo News Singapore",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5sYzdaV3AtbVEzUDlRRERPaVZTWFI4czZCMlNNb2ZIbk9uRFFDemRsS3ltaEZBcGs5VkY1UU9WbmNnb3V4TDZmOGxpbXBqalYySDlVS3JOWG0yZ2JJQ1RSRzFDVHRpbmhPem9XUGR6Y01LcE5ZTFR1RA?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "Trump will travel OR visit OR meet OR at"
+  },
+  {
+   "title": "NK's Kim to visit China ahead of Xi-Trump talks - The Korea Herald",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9xQ3pBMHVDUEFTdlptVkZON2JoREx5bGdObVEybjFJODdacHg4UGFRcG5HWnlKY01sMGMyQnZ4eDNwUzU0NTgzcDlHb01GWnh0TzhzcVBtSQ?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "Trump will travel OR visit OR meet OR at"
+  },
+  {
    "title": "Lawmaker Urges Lutnick to Testify on Chip Sales - Wisevoter",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMk1aYlA3dTdVT2twYUU3SXc3VERlVEF1cm82WkZXajY1enBOclpqejlQd0FNZ3l3eHRmTVRPZlRodlVDSllRSWEyLWtUZk5hc0paenJpT2tJOEZ1TWp0dm9NUGhLSU9YRFVHQmF2MXpXekpNWDdxRk53ajljTkJiVDZoV2hmVjQ0eF9XVXowakxDUQ?oc=5",
    "d": "2026-11-30",
@@ -143,8 +318,106 @@
    "q": "Warsh OR Bessent OR Lutnick OR Greer to "
   },
   {
+   "title": "Kim Jong-un to visit China as state guest at Xi Jinping's invitation…Summit meeting after six months - 뉴스웍스",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sOEYzVkQwdGxsX3hDS1RxblV6YnlyQXc5aWlvRW8yUjVCLXdzNGxfdHk0Tm51X2FZV1VieFFRTnBIT3FBRU56RTB1V1k3YUNvaFR5c3EtaDZPZnRuWUxyaFlkbEZnQTVmUHN6TA?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "Xi Jinping OR Putin OR Zelensky to meet "
+  },
+  {
+   "title": "Kim Jong-un to visit China as prospects for US talks draw attention - Chosunbiz",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVVgzcDlMN0tFWkwzb2drQUt3WXNyWkFkY1QtZldmMlhzUnVmVUJhZjUyQ3AyR1d6eWRENGpMTi1sVElmTTRMT1ptSXJEYm95MmowdXd5MENIeDdaNkpjZE5CM19BTU1nVFZmdWlna2NOTnM0aFRESlloRUtjOTdCd1o2aW16akdpZXBJR2ZqT2hadWdtYTVwcHBkX3DSAZwBQVVfeXFMUFVYM3A5TDdLRVpMM29na0FLd1lzclpBZGNULWZXZjJYc1J1ZlVCYWY1MkNwMkdXenlkRDRqTE4tbFRJZk00TE9abUlyRGJveTJqMHV3eTBDSHg3WjZKY2ROQjNfQU1NZ1RWZnVpZ2tjTk5zNGhUREpZaEVLYzk3QndaNmltempHaWVwSUdmak9oWnVnbWE1cHBwZF9w?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "Trump will travel OR visit OR meet OR at"
+  },
+  {
+   "title": "Kim Jong-un to Make First State Visit to China on Dec. 1 - 조선일보",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcnZhWGZtc0hhSzdqeXlNa0tYXzBfc2xhWVNCQjJtejNMejFWVVZRMU9rd1ZrbzVlUV9kcmZnWk1aWlNYeC1TNDQ2RExJWWF1OUtqOThWR1dKVEl1RHNMSHp4OGlzaVJCQWJkeEFpWVdDZlJ2anJSbTJfQXBUbGNsblUwS2Q?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "Xi Jinping OR Putin OR Zelensky to meet "
+  },
+  {
+   "title": "Kim Jong Un to visit China, says state media - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xWFlQUWlwX000MEd2RjY5ZGNVM1g4N29yUndHbksxcXI5T3QtLUpvSmJxVnVrNDkxbHBJa3N3bU0waTZhM3RsX0RFN3BwTHBKVVh0WlpxZkx0Rmkxck53WXNSdzJtYjNJdkVFSTdQeUtCMXd6UWc?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "Trump will travel OR visit OR meet OR at"
+  },
+  {
+   "title": "Kim Jong Un to visit China for talks with Xi Jinping - Operativ Məlumat Mərkəzi",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWGhsbFZxMmN0cGxrMWV1S1VLVnY2STFVdUwyYWh2bXlkLWVHN2ZXbjBHWm5PQ1ctRFFPZGtrWmZyTzdJUjJFcUJzczF0UHNkU2NaUkRkY3doTWs3dzhKcWRKTGFkcDJ6WVhfZzd5M19XUWI5azlCSVJBRGZpbEJzbFVXODBwTXNMMjlQQkItYkVtdw?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "Xi Jinping OR Putin OR Zelensky to meet "
+  },
+  {
+   "title": "Kim Jong Un to visit China for talks with Xi Jinping - Nepalnews.com",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc0Y0TThrUkxSQWJrWWRLY0lXQ290LUxEdE9qTGpuazdPWFJlMm5MdEg2Y1ZPOGhaUHZIS2FRVThqa21PcldWbUZFdEJKdExoNnpIY21iZVh1V0hRVTRZeGRWc0FGb3I4cldJU2NNSFhtTmFfOVdOZk15VmR2eWtsNU11akk0WFBXWnVQQlFsT2RWaFMyOVpB?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "Xi Jinping OR Putin OR Zelensky to meet "
+  },
+  {
    "title": "Kim Jong Un to visit China at invitation of Xi Jinping, state media says - Yahoo News Singapore",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vNU1CRHByOHFjMEJTZllGS3E0MHAtRUhYM0dUeUVnTXRDbEkza1VfdGcwQ3ZJbldGUW1NcTRfY0VNdm0zaFBFZXlUd1hCWWtCZEFjTHJrM1RROFZEY2kzbEV5Q0p3R3BPcjJxZGl4RWlXdw?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "Xi Jinping OR Putin OR Zelensky to meet "
+  },
+  {
+   "title": "Kim Jong Un to visit China at Xi Jinping’s invitation - 5050 Markets",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4SkpJc3oycFpZUHlkM1Z6YjRGenRNZ1Nfck9KYTY4anVQdkxSTlNEdGhrWkFISXdxTkQ5TFMxYnVLUG1ySDZ4MHYxeWlWRjNoQWluYk15X0lRNkJHc1VzMjRXVlh2Zw?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "Trump will travel OR visit OR meet OR at"
+  },
+  {
+   "title": "Kim Jong Un to visit China at Xi Jinping’s invitation - 5050 Markets",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3QTMzdjRqdEpWZ1gyZkJwQzV3cGw4c0VxRzRFVXd2ZXV4dFlJN3RTa3hHTFFpRGQ0MXozeTNmdnhUS0hMX3hDNWY4LTdndEFuZktSN05uOU9DOUZ0Ym9DYnZXOVhqdw?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "Xi Jinping OR Putin OR Zelensky to meet "
+  },
+  {
+   "title": "Kim Jong Un to visit China after resisting offer to meet Trump - Egypt Independent",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNalZTYjN0OVJCVE82a0dvY08tRkNHc2ZLdGhuaGcwdExORUdUVnpZbEFZYkV3Rl9Tbk5VOUVjMGZsREY3MjFMNGZyMDVVcTdqcFlPUTNNQ1E2Ty05UHVkOWlDZThtaGFKNEN4dFRqcndzOGV6UXpwVDg4enBRdEhCbllpaVY3cWNCamF0MzJ5bWtKbFl1cFh4QzNwdFE?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "Xi Jinping OR Putin OR Zelensky to meet "
+  },
+  {
+   "title": "Kim Jong Un to visit China after resisting offer to meet Trump - CNN",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPT3Vta29MaHA0NWwwbThXMTJsTlNSOUdhN3dSc3FoZ3dFaEJlVEo0MFdSNV9zbjVEcXVYMlpJMjlnbzg1ZmNCVzhfTmpNbGFoV3ZZZHVGbXJhUm1nQ0FmeXFHa0w2bzZuek5WZmRhYkFrNGVqcDlFTEhYNkt6SFBVdTJJZmhTSkZuandEWXp4bE1EempOZm0wWV9lY3hyZw?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "Trump will travel OR visit OR meet OR at"
+  },
+  {
+   "title": "Kim Jong Un to visit China - Sri Lanka Mirror",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBsdFQwbVpnc3NqSzN5T053MDVSR3UtRnFqc2Vhb0hkVldpZlFzNVZiRXQ1UWlFUE9JMmZieE1Hck5aUjlMUjBZMnc2TERoSjFDLUNOTlhBM01kclI2ay01NzN3Znc1cVhfODc2YzNZSEhUN0dGeUxIRw?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "Xi Jinping OR Putin OR Zelensky to meet "
+  },
+  {
+   "title": "Kim Jong Un to meet Xi after declining Trump's offer for talks, second China trip this year - WION",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZV9yajF0YnA5bEdpOWx4SjFxMXltUmFRM0QwUmpPY2VFX2wxVkVSSzRkdVdCX2tkOXoxbmd1X21jczJLYkVTU1NZbTlFaDczNDhBV1ZfbkdtWF8wdk83NVZBRzFfbUY5VVh2X1BYNFRiVDloNk4zQXJpaW9kVDViQlQ3QTUxckRIXzdPVXdsNHBoUlBqcUJFdjk2NW11N3NBSXV6RWk0djZneUxoYjdvY3NtTmwzOEtKdXNlNnVreGpBeXVyRDE0aVV5N2lCM2vSAdQBQVVfeXFMTmMwY3czVlY1ZExrWWxzQlpMSmUycjYzT3M2ZUJRV2hFbThhUDdUME05LW5XaW5zNmtzdUgxUmpMWlJNVzllUmQtUy1BMHM0YlMyaWxsc2RJdC1sc21hVWZpY0dHa2Zvc2JDRko0Z2dodElKVEY3bWJxeFIyU1dMLVBvb3p5dWh3YTEtUDd2dk13bnk1QTdMbUdPbFdEQWVQWW9uR3ZfUWhnWnFZYTRTZVBuS2Rfc25kRHlKYzNYb1AtcndiZGxueWt0aUxiMzBPVUlwem0?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "Xi Jinping OR Putin OR Zelensky to meet "
+  },
+  {
+   "title": "Kim Jong Un to make first state visit to China as Beijing rolls out top-level welcome - شبكة تواصل الإخبارية",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aSWRQX2wtX3RFMDRJRkVGWm5zTXR1SG8wbVFGc083OGJXZ1E5UmdMUGctV1ROZ3FkR0lUMGtSM0l0MHFnVi1jblhBWm1PQTVIVmZz?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "peace talks OR trade talks OR ceasefire "
+  },
+  {
+   "title": "Kim Jong Un to Visit China: What We Know About the Planned State Trip - Around Prague",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeTlDYmlKcThMa2hwbzJTT0ZRRkJjZUVkQkM1eDlsYzIxRkFLVTRiUmFHS2hXRTRyYkZ2V1RLdjR0clhvOEVGUEJlVVBwZTNRYk5kVXJ5OW5nTHYtRkoxX1liUkU5QWRPcngzNDd6Y0VoTE1JQXZDY3puTWxsZkJJTWRZWElJczdrMjVxZmJIX25CaHlTUk9SNzQyZUUtWkQ2RGI2a3BaUjJJdw?oc=5",
    "d": "2026-11-30",
    "first_seen": "2026-11-30",
    "q": "Xi Jinping OR Putin OR Zelensky to meet "
@@ -157,11 +430,60 @@
    "q": "Xi Jinping OR Putin OR Zelensky to meet "
   },
   {
+   "title": "Kim Jong Un to Visit China at Xi Jinping’s Invitation, State Media Reports - Aviamost",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMTZ1YmRYX3A2NGI5a2Q1ZEhKeDdnOG1VZUswNlJhUUk1RlI3RU5QX0NXZlpYWmVkcE93dUlWSkpGbzFicWFaV2tocUozYlhjdDhiU0ZBcjlRN1pSUGw5OU5BaFhreWc1TW00dl9oUTJTTWZiVnZxMUNuSDRpY3I0bWJxNmtOU3BVT2UzZjZ1eG82RlVIaENKTA?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "Xi Jinping OR Putin OR Zelensky to meet "
+  },
+  {
    "title": "Kim Jong Un to Visit China Soon at Xi Jinping's Invitation to Strengthen Ties - Open Magazine",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdF9ma3Z1bjE2Mi1hNmdsZFVwbWVMc1J6VGhtQTZDSzRnakpzSURJTmNDdGNxVFdqaEJHaG5VbWh6dUVTOXpzX3l2Qm9TVzRpWlhULWR2NWI3WTdiUmJ5RDIxYmZyQldaS3NHQWUwQW9LVjdpUWducDM3Y1RxMGFjdXlCekFMQWx5d3ZFcDNpV2RSSHpjdGc?oc=5",
    "d": "2026-11-30",
    "first_seen": "2026-11-30",
    "q": "Xi Jinping OR Putin OR Zelensky to meet "
+  },
+  {
+   "title": "Kim Jong Un invited to visit China - The Jerusalem Post",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51UHJXTXJZdE92RHlnSUcwcHNOQ2FMczExcC1RbU8xUkZrSmxYQXdXazR2T2VrODlTWGF0d09JcGZVNW5LYkZMcVZEU3c4LUtlbnpOM2xFVzVrMllycVlB?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "Xi Jinping OR Putin OR Zelensky to meet "
+  },
+  {
+   "title": "Kim Jong Un To Visit China As Xi Strengthens Ties With North Korea - TVC News",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTWNaVU9WUHBzaGxLSG80d1UybDh5QkxGSTRxN0kycU9TV0lOR3M1ZXpwaFBMSFd5UUkxWjJpYWtEdmt0WnBnTFNGYkNfTUtNUTg3Y185RTN4endLRWQ5Z2FOTmplZ2cwU1JGNVVzV2dBUGpIelR5c1BkNkIzRHVIU3R1ang5Z2pUaXlGMzRNb3M3RnY5?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "Xi Jinping OR Putin OR Zelensky to meet "
+  },
+  {
+   "title": "Kim Jong Un Heads to China as Trump's Offers to Meet Him Go Unanswered | The Daily Letter - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1lbThwX0lqZWRvNzZzVndySlpkQWNEZkw3Mkhrb3p2cjZCRDB3Z1Y5TlN5N0U0ajB2ZjN3?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "Trump will travel OR visit OR meet OR at"
+  },
+  {
+   "title": "Democrats to Call Trump Cabinet to Testify in 2027 - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORnRFMWwxZkFTRExLQXg5aURnOVQ1c1FFU2pIblY3alFFbjVEQXc3dVUzT2tuSmt4ZmpqbWRuTmdISkFBLUU5OVhlM3dpTl9VSEhLTEt6YV9IRERUR0RmLS1rVjZvbkpYaTlQQzdUb2NBSTFQOHRnNlctVkN2V2NOWWlPdlZiOFNfaVczSHpB?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
+  },
+  {
+   "title": "China’s Xi Jinping to host North Korea’s Kim Jong Un in state visit - CFJC Today Kamloops",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWnY4aWM4ZnRvZWtOaTdhNFE1OG5QeUkzMnlVTXVPaFBNVjdzSGkxR2tydHFfYWdIWkhVVGszbWVDNTRuTUZvWHdVTWRRMTJKVzljRUVuam1QUUd6ZFhrMlBLTVpPc2NOd3RWa1VPUUR1Zk01UUtKMHNrQUxMZ19sSW1CSjZDN1h5SDlEelRPYnhja0pNNnBneG02NWlNRk41ZmVydw?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "Xi Jinping OR Putin OR Zelensky to meet "
+  },
+  {
+   "title": "Azerbaijan to Host Next Round of Armenia Peace Initiative Talks - Caspian Post",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeU5uajI4U0VhN0EwaTdfdFdibFc2bFFPeE5rcmxsdjlZd3AwZDdyNHh6ME56Vm5TdFpjQlppSTgwcDNhZTc5QVRKZlZPWDRuMmVfTUdZVkVkLXpPaS11eGgzMjE3OUwta3JMcFFXOGdNZEhRVXZNRWYyRHNqRllWVzVFY20wMEVpZi1TNjVvV0RMNVdwelNNNXlRVWoyYlE?oc=5",
+   "d": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "q": "peace talks OR trade talks OR ceasefire "
   },
   {
    "title": "黄仁勋本周将出席国会听证会：英伟达股价面临怎样的影响？ - TradingKey",
@@ -267,6 +589,13 @@
    "d": "2026-11-29",
    "first_seen": "2026-11-29",
    "q": "Trump groundbreaking OR ceremony OR fact"
+  },
+  {
+   "title": "Trump to visit groundbreaking for semiconductor manufacturer that supplies Nvidia: Reports - BorderReport",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNE1LSU9WRXMxQmxNMnlTanRzaGE2cUFIWTROQ2FVYXhMZTRmSW14dC1hSkd3WFpyWW9zTEwtb2JwU1R4MkVhZV9McldRMHZVcnNPbE5YOXk5Q3ZqRTNoNzJHSkhSRHdZQ0RUeU8wN21FVDY3WGpiLXhBNF84QVJ0clBCQU1HTnREZUtqVExxWjhkdkRmenJEUnJXdUM3UklfMTFwb2hKTnR5SG5CRnRzYWcxSGZOLUJ4cEEwMTc1akkzVUhPTW5RWFhIcWNLdmZ5S21Rb0EzSlZkQ0U3Mml0QnQyd3p4UjhBWFhjRGdRSdIB9AFBVV95cUxQN0tTSXFWcndNb3lYX0FrdWVGX21NeDA4OVB5LTNld2phMnFMN2xqX0JYMDBwR2RaV2ZKMEV0Y29LUURIMDhWb2lyLVM0LW1ET0xZZEhGQ19BQV9GZjg5cVBRWFhVX3pxakg2THVuQTZjZFRYQy1ZR052QkRrSnhNM0VkLXhyYjJSRXhIRmpWd2NTZFNBRUpsSTlyM0RCRFY1eC1EWnlMS1plWlBRUEFzMENVeXpvLVpNWkkxVWZrbXAxcjQ4Ykl2ZGtTWTF4N1dNYkZDc1hyVzE5OUlaWURBRHB3SWtrMElrQ2tiUmk4YmE4MmM3?oc=5",
+   "d": "2026-11-29",
+   "first_seen": "2026-11-30",
+   "q": "Trump to deliver speech OR address OR ke"
   },
   {
    "title": "Trump to meet Xi, Putin in China for nuclear arms talks; Ukraine off agenda - Todayville",
@@ -395,6 +724,13 @@
    "q": "peace talks OR trade talks OR ceasefire "
   },
   {
+   "title": "輝達股價下周有望觸底反彈？ 華爾街分析師喊「準備雙手買進」 - TVBS新聞",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxclBTcnJqTkZHa0VGLWUwVXF4dVJUd1V5RnBmOUxlTlFjZHJJNHJmMFBxNUFNNGNQNnpUNWpsTllSYXNhbTlZeVl3MTFlMGc?oc=5",
+   "d": "2026-11-28",
+   "first_seen": "2026-11-30",
+   "q": "川普 OR 特朗普 動工 OR 动工 OR 剪綵 OR 剪彩 OR 出席 台積電"
+  },
+  {
    "title": "討論牆 | 台積電亞利桑那新廠動工 川普預計12月4日親赴視察 - LINE TODAY",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE53U2xRZXBQLWl1Qmk3ZzlTb0dBR2pNQkRWZWs0REo1MWNBYkxndHJYUG94SEdYQ3dpOVo2eHREX2JjSC1iX0N0aWtJVDY5bEVvOWFRaW8tR3laQk43SldCR3prRHM?oc=5",
    "d": "2026-11-28",
@@ -493,6 +829,13 @@
    "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
   },
   {
+   "title": "Trump to visit groundbreaking for semiconductor manufacturer that supplies Nvidia: Reports - WRBL",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX3lmckhoNU1IX0FqZFVEUTVUYjZqbUhmUlg2R0tYVmpmM2V1RTJ2REFfUDE3XzNZeVIybzBISjFkQXMydHNueU9SMHo1NVJjMGt6cXVQTmNwczlfdWFUX2d2UjZCWXRqTWRyX3FGRTdhckRjU0Y0bFVyV2lod1ozNlp6ckpQM0NmY0E3cjVmRUpQZDdkQ19YemN0RE5pemh5dHFKV1Zjdmk2TzRrOUtoZG9TQV92YkJtT2Z2WEV5MThHUXPSAcgBQVVfeXFMUElSM2ZzWVZlUGdJVFNaYTlYRGxueGJval9PYkx0eHJqcVRGZUFISHZvdHNURTdodUVnTmMzV3NRQlBEOHI1UkhpLVNTUUhVY19WNm5tVTA2cE44cFc4alpTVG1KM3A4bUZUcHZ0M0pVT3d2VUV5Z2NESTV3aUNCT3doZWU5TFRaYmx5MHpmd0RqU1A5X2RXNUZicXo3VkxLc2dsZkVXY1RqUVZHeURmajFKNEpQYm1QSnNDbkwtU1NxcHBXVXhEN1o?oc=5",
+   "d": "2026-11-28",
+   "first_seen": "2026-11-30",
+   "q": "Trump groundbreaking OR ceremony OR fact"
+  },
+  {
    "title": "Trump to visit groundbreaking for semiconductor manufacturer that supplies Nvidia: Reports - PHL17.com",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUVBrOEZ0QjNCck5IOVRsN2tRYWhwTW5zQXN1TVFzX0xUeExSc2pQQ3RpTllucWZDUFhBYzdvUFRfaTRKMF9VZ3VmVGg1M3JtV2VMRVNtVkM0bGhwb2t5QTVxR09RSUVpUmdqc0Mtb1NuRThwLTNRUGdJbms4SnBNOXJHNTRTby1sYkN4T21RaUwxV2QybGhWTUwyWGl6eEdZc1FjVUdwM3ViOGdyNTZ6bUt3?oc=5",
    "d": "2026-11-28",
@@ -547,6 +890,13 @@
    "d": "2026-11-28",
    "first_seen": "2026-11-29",
    "q": "Trump groundbreaking OR ceremony OR fact"
+  },
+  {
+   "title": "Poilievre heading to Washington next week as Canada-U.S. trade talks continue - Automotive News",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Fb0dMSTdKVDRrQnVGRWFtNEJ2QzZiNDlQenJCQUhOVnk0VU5YSmlQT2t6VVBnZjViQldWYVYyZUlfS0JQcXY1eFRIMk1lZkpqN0RiNlJCMExNdjZoM2I2YjVMcHllYVpFcFY5b29EWkU4TENQcWlEVA?oc=5",
+   "d": "2026-11-28",
+   "first_seen": "2026-11-30",
+   "q": "Trump to deliver speech OR address OR ke"
   },
   {
    "title": "黃仁勳出席國會聽證會隔日 川普將參加台積電擴廠動土儀式 - 民視新聞網",
@@ -2451,356 +2801,6 @@
    "d": "2026-11-24",
    "first_seen": "2026-11-26",
    "q": "Xi Jinping OR Putin OR Zelensky to meet "
-  },
-  {
-   "title": "Nepal PM Balen Shah's first India visit on November 23, talks with PM Modi on agenda - The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNldjeEkzclV3OHhaRFE5T0d2bm40dXhUUXVCQ1NzTFFHZnN6VVBIVVJjV3VpNmlLREVPdF9vYkF5cld1YmhTR1FUT3lTWVhEZG5CWjFGRHQxRjVkMW1ManFmUS1Sb3hJZWZBMmRYTEV6T1FyRm1MT2NxS3dMTUhpcU5wSkR5MGxSdWhDSEQ4Z19JeF9CQ3BqendNTnBlRmdNUUJQb2hoQnQ1UkF6cGJYd3Nfb1lmQzQ0YUNkMkRaOGpDa3lXYUh0aDljbzFaRGRRdGg1TDRlbWp5MXVZUXVtVjJQaETSAeoBQVVfeXFMUFFQb1h2T0k0ZWlEelAyTnpINjlVSkRkbmJTTGR5SndURHZfWE00bERrUVM0MDBGZU5XZFA0NUtEdTVMblhETmFITU9yU1d0clgxZ0FfVlFLcWs1VGp5R0FVeW94WGI2cEJyV19lZWpjTzd1NF9Cb3did01QT3VmMF9INy1ia3BnX1R6SkRjNHlOOXNGSnYyaGdMX2ZBSkN6X3N1SlBWSWdYaVZJYXZWNm4wYS01OU13MjgyQTBNaFlXUUZUVV84QzcwZU5xb0FQeTdIbmhNXzU2MFo3aWdOVEpZZEVOX29pU2lR?oc=5",
-   "d": "2026-11-24",
-   "first_seen": "2026-11-25",
-   "q": "peace talks OR trade talks OR ceasefire "
-  },
-  {
-   "title": "Lao Prime Minister to visit Viet Nam, attend CLMV and ACMECS Summits this week - en.baochinhphu.vn",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNU3NoN0tkM3ZyclYxbk1RODdMb1RRMVhNXzNQNkNBQVJTMG9teWJLVmp5c3FJYWY0NHcwdXVBTE1leWJtMUhRTTNpZThQTXNjdUFGVjh3Y3dpNktLbTJOay1iaEM0ckxDeVE5b1VGVzdKZ3pjWWZ2Y0xMaGFnZW0xSWI4QWxjMG52VmNMSlVwSmhMenhucjlkcExlaDhybmppdGtWQlJhbEphb1EzRWdycWNPMlh6eUQxczh5UTVvNG5ta2R1?oc=5",
-   "d": "2026-11-24",
-   "first_seen": "2026-11-26",
-   "q": "Trump will travel OR visit OR meet OR at"
-  },
-  {
-   "title": "Kremlin spokesperson: Next round of Abu Dhabi peace talks has yet to be scheduled - Apa.az",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR1dNcFBpYnQyOW5ySEloU0FVZFJlQS1ZeHFNQy1LZTJtdTNiZXpoZEJpOUVtV1JiLUswdmR3V2gyY3pkakhCZ3ZwQVJfeFlQNmhBdF9HeVdWQTNOWWtiaU14YndOdFZNNEFqWEw5b0RUeWUwQW1CaVVlN2NCaUxMQXJsdjdOM3NmYTZqcDBjelEyTjZ2VDdxR2FxWkowZkJnMk9fYjM0TTBEUkpRbTlKNnhiYk1xT3dPd1JB?oc=5",
-   "d": "2026-11-24",
-   "first_seen": "2026-11-25",
-   "q": "peace talks OR trade talks OR ceasefire "
-  },
-  {
-   "title": "Jensen Huang scheduled to testify next week in Senate following reinstatement as Nvidia CEO - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdFJQZmdaR0xOZWIxSGxsUExQTkFjcURFUHpGd3FYRGVFX05LbFhDZDNEQjk4UlllMDhjUGZXX2VtVWNtMWRBeDc1N1dqZThhU25INEtRNW5INVIzZXl6cVRsYXNta2VPTFY0MjluWG9ObEdTTUpyS254T25NclRCRG5MVEthSVF1c1NURV9talJ0SWhaeGwyRWhMN1M?oc=5",
-   "d": "2026-11-24",
-   "first_seen": "2026-11-24",
-   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
-  },
-  {
-   "title": "Fight to chair the GOP tests Trump’s clout after midterm wipeout - The Washington Post",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMTl2bk4tSzJhT1NrSjJTY2dnY1RSaDU3MXJwMDNyOFV3ZlU0ZjJOdUZkTzRQS0daTUVsYy1RaS16V1M1Qi03d1dmLXN2d1YzbGtoekVzWEZ0RklLMUNjaFg5SWdrZ09ybElsRFhXRDd1SzZCSmRNbW5TQmJkZEdlVnN3dC1GNlBGYVVjUmVpMVBoS1NYXzc5WnBERWQ4VHhzM1J0R3NaRHpSSHo0LVE?oc=5",
-   "d": "2026-11-24",
-   "first_seen": "2026-11-25",
-   "q": "White House official says Trump will att"
-  },
-  {
-   "title": "Fed's John Williams indicates higher interest rates likely 'over time' to address inflation - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTEpFREZWNnVpcVBFY3pxbHBnbkFJTWRxZjlBOHNLdFkxb1JEVWdUX2VfWlJhU0dwZEFJc0RUY2w2THFBaWVjbkxpSGRubWxQdHdSYWJFdmc2VVhUX0F1S1gwYXYxcUlsQUY0T0pIQnhhNkNFRXFCWHA3M2xVZWRITtIBhgFBVV95cUxNN0wxOFpVd01FWG9EWlppMC02d1RtcG5wZ1V1a3N1bklHZGFHWDYzUk80cnMwa00yblpXZUdfQV9SMk1fVVRrM0c0OWZuSDlGWjQtN0hUWW1mMTNHVTZObmhSeTllcDZIUE85S2duamlXdE5hNExsamtsaDU2LUJveEF0Q1ZIQQ?oc=5",
-   "d": "2026-11-24",
-   "first_seen": "2026-11-24",
-   "q": "Fed president OR governor to speak OR re"
-  },
-  {
-   "title": "Donald Trump will deliver a keynote address at the Ronald Reagan Library's National Defense Forum. Read more below. - Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOGRyY2FrWVZYRHIyZDFnamRxU3lVVEVXYkszZElMN1hqb05kZV9wSTA0aW5VQm9ydjRSMVdaNjFpOGtvVklFYTJTSGlKcmo5MktqcHptaVh0RmJLNGl5ZzUzWGtncHJ3TlpGcXlPUE5qVy0wV01kREhvRTExOEVpVTBMbjMwamVkOFdXRFRldlhzck1LYl9EczF1Yng2UjlMdkpad2h3MVVmMVBtOFZMNXplalhjV1N1NnRmWTB5bmlCbkYyS1UtaDFzbTZ6R1ZTdVVmYkFn?oc=5",
-   "d": "2026-11-24",
-   "first_seen": "2026-11-24",
-   "q": "Trump to deliver speech OR address OR ke"
-  },
-  {
-   "title": "DoD CIO Will Be Nominated to Lead White House Cyber Office, Official Says (Nov 23, 2026) - VitalLaw.com",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNDN5OXFESkR0dXZuaEhwTy1GMjdFN3FkeVUxOG5Ma0d4cnZ4ekVEZzJXOUlmNW15bFZ6cktzdW1UZUhPQXdEUWZ3VDBJOFI5SnZFX053XzR0WkROZFFTR2tFeW9NZEhGUzE2TWgtVkJ1enR3Vjh2a2FoemM0MXd5bFA1YmdDMU9UeDJXcmlGZVduVnVxc25uZGp6TDQtVVE1RHk1WEFNZkdiWGlwc3JneVJIYUVXQ3lkRC0zb3ZibUJzTnZ6YjltYWN4TE16Yy1vX1lfMi1DVUY?oc=5",
-   "d": "2026-11-24",
-   "first_seen": "2026-11-26",
-   "q": "White House official says Trump will att"
-  },
-  {
-   "title": "BTC 超卖却受制于 AI：黄仁勋听证会成关键变量 - 富途牛牛",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWTd4emZqOXYyWTFjSzBGNkEwcVRzekZpQUUzQ0MzMVUxNVRET0RUNEdkSkZiTUdhOWlib3Vha3Y5VEJHeXoyd1d3a2hFa2M0TmZZeWcwNUV0X3h1aXZvajdnOUp2c0VEa1BfTXBRQjBFODhCVzRvSmUzbUthQVhBQnkzRFhIZ3FNRV9xa3d4RkRaR2VEdHA5REE2QmpWQQ?oc=5",
-   "d": "2026-11-24",
-   "first_seen": "2026-11-25",
-   "q": "金十数据 将于 举行 会谈 OR 听证会 OR 峰会"
-  },
-  {
-   "title": "金融時報：克宮推動美中俄峰會後發表聯合聲明 - 經濟日報",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IMVRkNjhOSzlPUWVEbDJoUUpYdHdNUjNHa3B5bmJ5MHc1WWJhS3g1dmFBMmc5TGJoQ3hVVlZ6RVJFQUV1bG80eklneGdNVTBvZlU5b2NVd21zd9IBX0FVX3lxTFB5Y0tLNlJJYkt3RF8zYjQ1LXJNc1JxbDVpUktIQmw1VjhOX28tWDFMamplcUhJeEc2WE5FQVRhVzNMVVNjc3JhQVd0cmxBYWI5dWEyZXU2V1F5ejROMElV?oc=5",
-   "d": "2026-11-23",
-   "first_seen": "2026-11-25",
-   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
-  },
-  {
-   "title": "記者編輯部| 【梅花專論】深圳中美俄峰會並非雅爾達2.0 台灣應防被邊緣化 - 梅花新聞網",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zSE9DNk5GcWFnX2JJR2ZTd0dlLWVhRFcwN3Ftd1JkMTN5Yk9tUnhEdTV0M1k5VVBRRFFjSGRpVXotMW5ocENOMmFVVjdIVF93WkJBX0cwQXc?oc=5",
-   "d": "2026-11-23",
-   "first_seen": "2026-11-24",
-   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
-  },
-  {
-   "title": "習近平出席APEC工商峰會開幕式/習近平：中方支持深化灣區交流互動 - 澳門廣播電視股份有限公司",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSTdDS2ppSU90aVNGU3l2NnBMR0h6eWtJUGtvWi1xUkRnY3J0d1RTSERER2wzdkJ5c2wxWUdSUENfUG03WEdwSTN2czVnUHlaelB5US1GMzkyU0RvQW9BR01vekpBaU9EVnhjUXFPekNITk1LWjJNeVJUcDE0MGdfQU1sZ2xLdzVPSFEtNFpvNE01dGlCVUpjVzdB?oc=5",
-   "d": "2026-11-23",
-   "first_seen": "2026-11-24",
-   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
-  },
-  {
-   "title": "美媒：特朗普亲笔信被退回，朝美首脑会晤因朝方所提条件未能成行: 中国·国际 - 韩民族日报",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44MDZQWV8wOWNVV0hTU0kxdnViM3o0c256em9ZREUzSS16TXlzMmRMblNsaWgySFgyZld4ZW1tWG5yMjJMd1Z6cm1VbHdYQWplQ2JTeTRTX0htaktwSHZUZHRHdG4?oc=5",
-   "d": "2026-11-23",
-   "first_seen": "2026-11-24",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "美国总统特朗普将于今......_7x24快讯_新浪财经 - 手机新浪网",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WX3BEaDZIbk56MncwQnBRQ2dIc3VPa1paVHNfS28tOWtTRFB4T2FBM1VjYW1WLWF1Tm8tSW1tazlLdGNHQkE3MFpQQQ?oc=5",
-   "d": "2026-11-23",
-   "first_seen": "2026-11-23",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "美国国家情报总监：特朗普在会晤时称普京为“朋友”完全恰当，在乌克兰问题上，普京绝不是美国的朋友 - Sohu",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeEhrdzJFSUUwdmhhUzFwUmdCT05BV05hczQ2dW9BSWZDaV9oY1kxQlJsOEJTQWlnay1HVGhVQXNKaHJlLU5QMEpZbF9FOTlpVENNSzNLVW16OWo2WEU3ZU14UG1rT2VtWHo3M0c5d3hJa196Uno1eFdyTkZic2FaeVQ1ajl3NVZhUGg3VA?oc=5",
-   "d": "2026-11-23",
-   "first_seen": "2026-11-23",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "特朗普：预计所有主要世界领导人将出席下个月在美举行的G20峰会 - news.qq.com",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1RFh5V1EwMU9sbldCUm9ZRjdobU5UNVRRRzFtSnRMeGFOVHlBMFRkV09Ya195VjlieGZWWGhIaXdxazBXYkZpRFJ0bklpcDBTZ2lsRUNB?oc=5",
-   "d": "2026-11-23",
-   "first_seen": "2026-11-26",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "特朗普预计，所有主要世界领导人将出席下月在佛州举行的G20峰会 - Sohu",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMl9NTkduY0ZBR0xmNnhXcUxyeHlEUzVrQksxTnNXSUZvYm14ZnlSOHhRdi1iblpNQ0dpbDJTRHAxZ2J5eExQYXJHdWtsR1lGNTZPSWQtaGEySGRBbExYNEMxUG1HTnlTbFMtV0xmQ0lremZ2VjN0STJ1N3BFY1pLUkRPd05mMGRvLUF5dg?oc=5",
-   "d": "2026-11-23",
-   "first_seen": "2026-11-23",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "特朗普计划在司法部演讲中批评纽森 - Mezha.net",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQelg0cTdQbmZpdm1ITG1BaGJkRUhaenFnMTZkeVp0U09GSmVod1FEeVAyTm55eWlWY3RhVC1keGN5RUEydWFWSnJMREIwR0EwSlpreG14V3BjU1hhZXNIRFNwSmoySzEtRFl3Z0dYOGNidUtFai1yaTAtU29rTUpNYVJ5emtjOXF2bm84VjFIUUVCVDhGUm9Z?oc=5",
-   "d": "2026-11-23",
-   "first_seen": "2026-11-26",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "特朗普抵達中國，為習近平、普京的三方峰會作準備 - pathofdemocracy.hk",
-   "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQQ0lwemhSN0Y0QzhQYlJxOGdlWVpTUDNOWmVTNGFNSXBsaF9kNW8tSHNueGVVVHZ4bUxJODVKNjNaMGVIcm9CN3dBbVVtSjRzNjBLLW5hcVFEamVnS21RNGo2V1R0QlRtb01BZGRxcUplMWtyVW9pU1ZudEExRkMtcmVPSW9NcXZJOGpoWHF6NXYxaWFNVHZMX210NDhKY3BVcDByV19CZHJhM19iUEVYQXpQWHp4Y2lGUjlLRzhxVmd6aTVHMmJjNkxIWjI1UXBsOFFMY25LTTBtVDAyaHpBOFF1aWJnSmVpanp5YmJpaXV3cEhKUHM5dUtNTEpJSjg2UUlBT3g2V3RBTjdEdHE5RlN0MlIyajVJQ1VTS3hhaFFrS1pEd2IyOFpZRUw2cWhtRzNFOERIZlNhRFFKWWFaNEE5N2t5MlA4T2c?oc=5",
-   "d": "2026-11-23",
-   "first_seen": "2026-11-23",
-   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
-  },
-  {
-   "title": "深圳APEC峰會與美中俄會晤｜新聞事件整理與重點摘要 - Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE12N2dSbl9mRU5CVUJaNHBycDRJcVJiRUxVRDJMWmFlTm93M3hFMmlWc3UyOFJfZjN3N191OEJULUZ0WWVfOWM0eDFpcHItaHF4SmlxdWRxMXhIM1RtQXpIejdmRW9hWFFxV1I1ejRzOEdPWGMyYUptMWVaRXFtQQ?oc=5",
-   "d": "2026-11-23",
-   "first_seen": "2026-11-24",
-   "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
-  },
-  {
-   "title": "普京: 俄中美元首會晤歸功於習近平 - 澳門廣播電視股份有限公司",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPX2FTRUxuTl9fazVQNlB6YzBGUGNmSm5sV3p0WTdoNUpLSFdrV2NES1V5LUMtMkdaNTZKcUdXaXNpTzk5SjNHZVdHTk9IQmZtMm01TWlKOUVQTFhxTkE5SWNYX0tzeE9BaHRKY0NBYVBsOGpkUFNvOEJoaXZEMEN0R3RxWk5rUmtxZDJ3em1hR0xEOVhGU1E?oc=5",
-   "d": "2026-11-23",
-   "first_seen": "2026-11-26",
-   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
-  },
-  {
-   "title": "巴媒：巴基斯坦总理将于12月3日赴伊朗出席地区峰会 - 富途牛牛",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY3dFMTFCOE1sdGsyVmRtbEJSTVBBbEltMDNYQnQyZHUxUWpHcmloNkNDWk5IRF9mNTdodS15eVNBSlR0VTV2YWNyRUR5X2REUjVicExRX09yTFFsaUV6OEVUaFVMUWRCVllzeFZlLW1lbGlaSGhpNXBWTjhBVjg1dGpnV3ZRam9SRUE5elVtRUdBRFhvRDF2SnNpcU1ZR3lYZFFHNWVoMmI5am5kdlJz?oc=5",
-   "d": "2026-11-23",
-   "first_seen": "2026-11-24",
-   "q": "金十数据 将于 举行 会谈 OR 听证会 OR 峰会"
-  },
-  {
-   "title": "巴基斯坦總理下周訪俄3日 與普京會晤 - 商業電台",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SdXdBd0pOY3N1UUo5djd6ME13clpsRUgzMWpWdHdtTDVBckhEeHBPYXZQM2NRbDdhM1djdzhJeGpzWlBDMl9sekw2MkVRMTJsQi1OS1paeHgtVUtNT3fSAWNBVV95cUxPRFhzRlJqSkkxLWItaUZHYzlfSjlzYlN5Q05SYXFyd2FUWTVra0Fxc2tGZnBDbWE5Y2Q5VTRVSWVOd0VZa092MnhSSEFNOEZTbzJVQ2h1dDNvN0U2ZGxicXZOWEE?oc=5",
-   "d": "2026-11-23",
-   "first_seen": "2026-11-24",
-   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
-  },
-  {
-   "title": "巴基斯坦總理下周訪俄3日 與普京會晤 - 商業電台",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9EWHNGUmpKSTEtYi1pRkdjOV9KOXNiU3lDTlJhcXJ3YVRZNWtrQXFza0ZmcENtYTljZDlVNFVJZU53RVlrT3YyeFJIQU04RlNvMlVDaHV0M283RTZkbGJxdk5YQdIBY0FVX3lxTE9EWHNGUmpKSTEtYi1pRkdjOV9KOXNiU3lDTlJhcXJ3YVRZNWtrQXFza0ZmcENtYTljZDlVNFVJZU53RVlrT3YyeFJIQU04RlNvMlVDaHV0M283RTZkbGJxdk5YQQ?oc=5",
-   "d": "2026-11-23",
-   "first_seen": "2026-11-24",
-   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
-  },
-  {
-   "title": "大國協調？ 美中俄峰會與台灣的課題 - ETtoday新聞雲",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9wQzFqM0k4Yzlzd3ByaUNWOHNJcGtkdENPNHFaTUlMQVluTWpLU1RqSHdLaU9VRVl4UXBLRGFSLS12V2lqdHJTbDdQbDdtSmfSAU5BVV95cUxNRWRpN1p5S2NXWnMyVW9RaG9SbUVaNkI2VU80N0tWck1ZckR6cUdOaGpVS3FJNzdqdjFQYUVOTXZNZGM4TjlCSi1EQzNVdXc?oc=5",
-   "d": "2026-11-23",
-   "first_seen": "2026-11-24",
-   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
-  },
-  {
-   "title": "国际纵横 - 张伦：中美俄深圳峰会非雅尔塔2.0 特朗普是“失败者” - RFI",
-   "link": "https://news.google.com/rss/articles/CBMioANBVV95cUxNMWZBSWVwYXl3QlhxS092eFhqU1h1TXZCbnBFN2RzVWs0UEF6RGRGSktBOFFyVVpRMk9vNEZ2Z3dJMlVvSV96SGlEaDJPZ3dvcEI2OFhrY0dTbGlncm9VQWF2TDFKeElnSXNqUWJEQjlONm1fVFNHZ1FKdjZNc2J6cE81c3c2OFp0eWpvejlacTFqTGFERjhvYW5nanZVMFVTTE1BWVhaeThFWkFBcXVXUUJSR2ljY3ItZ3VZNHNUQTZTZVhyZG9QcC10U20xMHJNUzNadnY0QjQ2bnBlSGdRNGJIOFN0dTBHUEJvbFNJMzZ0WHN1M1FOeFlYQ01kYTFYTHNqdjVCNFFCVmszNVFVMWNSWmhLd09fWFV6YmppU1FkbG9OUnFkR2gyS2NsTTdJc3BGQkNvM05mUTN4dkRxdmM3dV9NXzB1OHV3cjU2Rlp4ZmFQTXNMMVpneENfRWppZjFOVGFYakF0U2FpUm50LWJadUhtNEZpc2IyWHA0VnRaSGFseG5CVjROQ1FOQk1xbmtNTWIyekpLTUE1YzE4Xw?oc=5",
-   "d": "2026-11-23",
-   "first_seen": "2026-11-24",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "〈社論〉APEC美陸俄三巨頭峰會，各存私心！ - 中華新聞雲／中華日報",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YdmtGX21OMmlaa2xreDBaZ1NNT1FBVkl6NGN1cm8tOGdtR3JpRHF4bmJGVzJ1RHMyRGZrX3FKMkNBSnpuTk8wR1VyZ1dNc0hza0E?oc=5",
-   "d": "2026-11-23",
-   "first_seen": "2026-11-24",
-   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
-  },
-  {
-   "title": "‘This Ain’t Yalta’: Hillary Clinton Warns China Summit Will Give Xi Jinping, Putin More ‘Control’ Over Trump - Yahoo",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUGRiX0dZR2dUbjdZbGpJNWFVbm5QVFNleV94MEZzUTVHUlYyNlgxaXA4OFBMRDJnX0xVbVd2dTRDV1JFWEVVYlVhSTZfSm5HMFd1MVh4TW5qeDVwTGhBbm5KcWE3dnFZSGtFTkIxUjUtUFVEMExHQm9zNXJxOWVFbXI3R2tHMXFwdTZlYU9BZVc?oc=5",
-   "d": "2026-11-23",
-   "first_seen": "2026-11-23",
-   "q": "Trump will travel OR visit OR meet OR at"
-  },
-  {
-   "title": "Williams to give keynote before Fed blackout period begins, Tracy Shuchart notes - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPODZIN1Uwa0VaOEdoeVNjdlE1NWZHb3NUMF9VbkRPYkFYRzVQUTc2ODRGdGFMZ1ZfX2VJeE94S2JGT09YMGU5cERielBhTGdTbjM2eDlIS19FcFRsekdlZmxCZ0s1ZGVLQTR2S2VxcmIwUHNUU29jb0QzSDg4ZmJaTFN3QXZ5RWFsRC10TG1HNkI?oc=5",
-   "d": "2026-11-23",
-   "first_seen": "2026-11-23",
-   "q": "Fed president OR governor to speak OR re"
-  },
-  {
-   "title": "Venezuela to Join G20 Energy Summit as US Aims to Tap More Deals - EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOXVRcV9CdmtxTlBRSWRpVkFjUGJaZGIzUTkwZlBEY3NBeHViTzBfQWloanhhSkk4OWVLYTEyX002cVg2ZTVqMWxaT3RFOVBXRC1BS2drb0JiZXJCVWxzZzQ2RkdvczFRby1GbE5YNFRYeGxNWkc3MndpMnZPTnoyajBLOGFXSGVHSFFidnIxWlRLbjdBWldPdmlVTQ?oc=5",
-   "d": "2026-11-23",
-   "first_seen": "2026-11-25",
-   "q": "Trump will travel OR visit OR meet OR at"
-  },
-  {
-   "title": "US to hold new talks with Ukraine, Europe, and Russia on security guarantees, Kushner says - The New Voice of Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTmUxMlYxcnJDbU9XbkZqNVZQVVhQYmE2bGRwX045STQxYjQyeWFiakQzM2dYUUpRRlZLNUVWaE4yNUFZSjd6Rng1N2pzMnBxWGMzZkdSZE12SklNODRFeFVUSHBFS2hGbU1CdS1IakdQNEVDUWNUbE1FblF6dUY3VUdXcU52dEpRNWxmMW1CNVNfS0FPT3kwRkMxTmt5cm82WGJha1A3a0RBVG9Uc245RVBYbXhkYnlPZWwzRVZ1SmtZaG5EekxpSTlFTWvSAcgBQVVfeXFMTmc4ck1sV1hPSzhPb3ZQR3RhckxzVnpXRll5SU04TnlwcDNYUWV6NnlsM0lwc0JNTU5RQTJSb2FaeThhUUNyYkNEMThMWmduXzBqamFIa0g3NFFlMVlLYXlkdEF1U01rXzBnY2hFakhuLVJoN0ZzbzJGS0FzeHhMMHllNkdORVZvM1hhdUxHY2VPVDdTVEFmVnFMMU5jUzhKSTVJU2ZQM3hkSEpPY0NVMVREUGFRejcwNWo5MjFjcGw4V09ubFpUX1c?oc=5",
-   "d": "2026-11-23",
-   "first_seen": "2026-11-24",
-   "q": "peace talks OR trade talks OR ceasefire "
-  },
-  {
-   "title": "Trump to host NATO’s chief for Ukraine talks after calling Putin his ‘friend’ - MS NOW",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQb29pazVlRDFzUnFMNE9NcGxqTFZGenlpTVNqYkoyMWJrdndEYkw4VVNZRUJRajZXWUNPT0VoUGh1YWd3VGN6eG1vekJMRGxISFp6QTZoelNaMGxhYThjRTE2Q3Y5bGZfS2dGTWtzRk8zdjZyRktkQ3E3Y2w5dGVCYU15cE1XVWZxSWd6VUJBTQ?oc=5",
-   "d": "2026-11-23",
-   "first_seen": "2026-11-25",
-   "q": "peace talks OR trade talks OR ceasefire "
-  },
-  {
-   "title": "Trump To Speak At Reagan Library Next Month - WBZ NewsRadio 1030",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaG5OTDJlMWJ4SGl5MmZuM1lJSEdYdTJNcXpmYXViT1JYd1lpejdudFlSSzhtUnNtZHFjQ0JQWlJwSXB2UDVka2tqSThtTjB6R0VTYXd3M1pLWmhDQUxwVEtLY1VTZFZSRDVXSmh2b2dsbjdXdWI5aTUyY1pxTUltVG9zM2FrOXR5VHM2VG9ibDRRNmFMelJJTDA5QQ?oc=5",
-   "d": "2026-11-23",
-   "first_seen": "2026-11-24",
-   "q": "Trump to deliver speech OR address OR ke"
-  },
-  {
-   "title": "Trump Taps Pentagon CIO Kirsten Davies to Lead White House Cyber Office - TechRepublic",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbnM3V0RBNEM1aXFxRzNxM0xvcjdWWm4yMXpRQ0RuN3B0dDUtTm1fTVI1eXJ0R0tVNlZUNkFpd1oyN1hqTnVvSTg3TFBrb2NXeWx2bUZwZm5mTHNRc1V4SU91d3MwaFJTSktFZ2c4WTIyY2NCcVdXQ3gzeEVMUWoyUmdQRHRBWm9STTh4cHZNNV8?oc=5",
-   "d": "2026-11-23",
-   "first_seen": "2026-11-25",
-   "q": "White House official says Trump will att"
-  },
-  {
-   "title": "President Trump Coming To Southern California To Speak At Ronald Reagan Library - theunionstar.com",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWU9KUWhaeHJIa2JYam00WE85T3FadnBaaDItWkxwRTNfaTZHYi1vbERudUJiTS1kNWUyRTZwbzBEXzNKb1Q5RWQ0ZXg3SElOYmZwWGx5MS0xY0dYY001ckp5TWtkNjRlVVY3amJ5LTZPSC0tcFo3VkZkQVRFTGs4Q1BNU0VQd3JwSG4tdHdPSkFXS0lwZ0tYLUIwX0tQNnNLLTJXVi1oTVF6LVZjdVE?oc=5",
-   "d": "2026-11-23",
-   "first_seen": "2026-11-24",
-   "q": "Trump to deliver speech OR address OR ke"
-  },
-  {
-   "title": "N. Korean party cell leaders to attend conference - Yonhap News Agency",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE92LUNrZWdHMGpfdjlHQW8wM0RVaXJtUXJMYmNKdEtfOEI5MkRrSWE3ODQ0OWRYSjJPdkd2VUR1aFp4b3lyZVI2WU8xYkhsZ1dtS1ZWbVNLQ01RNmo0ZG9zYmEybUloOG1sZDJGWHFnUTZvLTlWZXZF?oc=5",
-   "d": "2026-11-23",
-   "first_seen": "2026-11-23",
-   "q": "Trump will travel OR visit OR meet OR at"
-  },
-  {
-   "title": "N. Korean party cell leaders to attend conference - Yonhap News Agency",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9IQmRxSUI0OTNSUFVaamFETmk3RHB3RDZmNzlQZG1CVHpGcWpHVUJIZEpwcGkwVV9mcUJORlpSSUNaWkpSTEVGaC16T1JxUGMwNWdfbzY2QWNhdFRMUzlvUk5kajlaaU1FM1hxRTFYNTZEdThxUy1v?oc=5",
-   "d": "2026-11-23",
-   "first_seen": "2026-11-25",
-   "q": "Trump will travel OR visit OR meet OR at"
-  },
-  {
-   "title": "Intelligence chief Jay Clayton to lead White House cyber office in interim capacity - Nextgov/FCW",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcU90YTBOSDJTM3Q3V3F1TjBidGVSQzFYdW5ZLVk5OTdqSEtNODlKZ2hlUURrX3VLQmtSRFJUWXFocS0tQU9zNHZOOWxySExSa1JQc2w4b0Flc0NuNC1rc0VjOEdWd09pZzYtdVQtSjZ4RWFzNmtVVUJvR0hmU2VSYzA2cFlHWE9iMGlPU3ZDNEFtOGY0eDdaaFNUQlUyQzdiSUJIRXg1dFpPYklVSmp4UGhVVjNLYzlvX2xQVzRQQTUwdmpyR0xHbWYtaw?oc=5",
-   "d": "2026-11-23",
-   "first_seen": "2026-11-25",
-   "q": "White House official says Trump will att"
-  },
-  {
-   "title": "EC to hold talks with political parties ahead of UP elections - Daily Sun",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVHJqT0ZyQmVxbnd2SkdKNkFLcjV3VHBsdl9VRllTU1kzbTZZTDJDeVVpT25wS0tCRVhwNG9CQS1aT0ltTGZnVG1pcnVFV0VaZERRbjBnTnYzYUV2V1BfTkdiZE9vX0Z1OElza013OVF2bmVDd2pDYWF6UFA4VHJzLTZXakdMaXcyRG9kM2NEMHpQZ2xXREJfSjBMRzBWVkRXR1hlMVVZM1o?oc=5",
-   "d": "2026-11-23",
-   "first_seen": "2026-11-24",
-   "q": "peace talks OR trade talks OR ceasefire "
-  },
-  {
-   "title": "EC to hold talks with political parties ahead of UP elections - Bangladesh Sangbad Sangstha (BSS)",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBLa2JYRkJtOVFCeEI5Q2NUQVZnRi1WdGdKejltWGZFQW9aYTBLenRNblNkT25EVnZkb04wMUE3OGsxaWZzUjY3dFpIUQ?oc=5",
-   "d": "2026-11-23",
-   "first_seen": "2026-11-26",
-   "q": "peace talks OR trade talks OR ceasefire "
-  },
-  {
-   "title": "Donald Trump to Deliver Keynote Address at Reagan Library National Defense Forum - The Chenab Times",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT28zNDJ5ZEo2ZEJSWW8zTnY0YkpOV3d3M2dERmY1cTd3VDJsZkFzSWNoTldMMF9rTldUdzU5Ny1zZEY3dmxnZnFOSVJVMzJPZXpBVWNJbmlFWG40cGlRX2JkbnRENXJfTmp0ZHE1ZlBnV3cxWW1UQThyU09WQ0tBbW5wWkRVOU1SemZUWEU1Sm9yMVZEaW9SSkNjZk5GUUxNR3BRekxlS2M2QUNORlFzaXJNbGpEMGJ4YThJ?oc=5",
-   "d": "2026-11-23",
-   "first_seen": "2026-11-24",
-   "q": "Trump to deliver speech OR address OR ke"
-  },
-  {
-   "title": "China-US ties tipped to hold steady in 2027 despite ‘confrontational dynamics’ - South China Morning Post",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdno5aG5QNDZLU1hkdkF6M1U3WTI5UE8waHRkSjRFbjh6YkZ6R18zRUpfV2kycGdsNVZhTE1OQ25oUnE5Y1JIaWRtUmw3MHFEVlJqcjBaX3dZNWJreGlSeGhjX3lETXh6UktYN2xlYmdRTk1POGZkVC16RkwxckNLVzhVQjJnYVY0dWcwS0dFYVlPdDFXN194VzdDX182dTR3MnQyZngzV2FEVThUcEJjZkl0dTEyeDdFU1Z6VVZXWXV1OVl5N0ZMRTZB0gHKAUFVX3lxTE85bjRVUVVsTzk5cVdzY284ZGowS1NnQlpXQVJIM0R6ZHJkcnM3WVdKSDc3eFR3Y19ycXRRaHFMb1ZGU3ZZNlpqRVIwRUh5TW1yZEpWeGRtRzBSdWRIZkJHRUxhNFJxVWFObGh4RERiZWc5TzR5VmhORXJCaWQwekVSN1VhM0VjQWpYWWJvWUpic0h1dnFWem5oQVBoTjA4WU43cGp0cFVsUEhwWFdIdGtrUjlLTmliQXVfR01kWFBPNTM4WDYybHJDTkE?oc=5",
-   "d": "2026-11-23",
-   "first_seen": "2026-11-24",
-   "q": "Trump will travel OR visit OR meet OR at"
-  },
-  {
-   "title": "APEC峰會後美中競合座談 陸委會示警中共持續加強對台施壓促統 - 蕃新聞",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TcVc4X1I3TkhHUWtYclZ4dExYbm1RTkpSNklLX1lraE1EaUFoVWJCS2lsaDRFRWRGVHhVaUV6eEJ2U3BfdjFpQVE1eG8xb0xYVlE?oc=5",
-   "d": "2026-11-23",
-   "first_seen": "2026-11-23",
-   "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
-  },
-  {
-   "title": "APEC峰會後台海情勢 陸委會：習近平極權統治強化促統 - 自由時報",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4ycEdBSDlaYWZLR0EzWHBYNC1ZbldmMDMtUUZyTjd1N19MVmFKOGtCUkZGQUd0bXFfeGdhSmEtWmI5Q0thUEdwQXRnOXVpX2NidkNRQlVvNy03RkhXbHo5Tlk4NDcxNHFTM3fSAW9BVV95cUxPdVZqSF9LWjR3a05YZ21abFNrR0pOZ3JGaGE1TEZlRXA2WmIxRjJNeC1aV3dMZ1dvcEpaLWdERE91Q19aZmotVXdyQkhCMHRFME1rUEpreldxcGgyYUxSWm9RNFJVRWplYVVyTXAwYzg?oc=5",
-   "d": "2026-11-23",
-   "first_seen": "2026-11-25",
-   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
-  },
-  {
-   "title": "要闻解说 - 台学者郭育仁看中美俄峰会：美总统完全掉入中国设计好的陷阱 - RFI",
-   "link": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxQSDUxd0lYb3Y3bE5zV3E0cElvaXRqZ1pYRHA1emt3TmJuRmM0TXNfaVV0M2Z2aWFobjJjV1dob2VycTA2QWdGR0dLeWo1REx1T1diU1BMb3dYTjNNa2VkRkpXWXpTR2VuM0h5TUtCdFJsYUFFMlhoUVFtV01jQlo3Z1ExSjRfcW5wUUdXMjlUaXc2TldOUWdlS1pEYUExODVIWm15ZEItNFdRcGRRRVo3aUdDYmJwMVV4UWRHd0VDS0VJNjZnNUFKVU9NbDcwb1l1aGluVy0zWjZvdVdfX1dFMmtxRmFkOW1GbVFNSHZDcXNuVHNodlhNQmRJdVdFdFByTk5JeURjblZYRlA1dzlZWGM5LXpkTGFWMnRkbHhkVEg3Z0pCUDkweXFMSWtEdHI0dlhvLU1mNTBhWHlKbElKQmh3WlBzSUFfWHhkQk40ZVhucEp6ME9QV0ZEeTItb1htX3dIdnlPdTVRdExlVzdJQnRmUGRUNUtJcVRIT2ZxLVhrTlBKbmg0aGF6c0xwdzF6ME41T244M1pqQ0lwaUItdTQ5RnltZHlOTzFKVTQ3cVQtLTlrc3htLXNBbkhjbFJaaEx5YklJVkJhT0hIMHJyT01qem92UnBhTTRGRVpxM0ZJYjF5cXlDc25EMnpXdw?oc=5",
-   "d": "2026-11-22",
-   "first_seen": "2026-11-23",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "要聞解說 - 台學者郭育仁看中美俄峰會：美總統完全掉入中國設計好的陷阱 - RFI",
-   "link": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxQR1E0QzVLeEdhOUUzNUtoNktwNllqWi03dFpOOUpOdkl4Wm9kWTg2aVhDS1lwS1pxU3RBdDRrYlBrV2ttckN4bzdKdFMxMUpjMjg5Mmk4WTQwem96bmxYalZTOTh6YWp6dUREVzZxZndwLTRRNVE3cUFIZF8tYmMyN0JGMzBjQUExNVJaZ2xZNjNtNVFWeWE5NTEwMER2eTQ2dVpzMjVoNmhmcUFsLTh2QmdVQWY3TmI3MUhxMmRaX2lmWE5SQUNIOFY2WTNMWlBjMFR1ZFZwSkNDb2lpeVNCUVZyUFJpSS1TX2d3NzROVkhYekhMOVVJSUV5Z0JWd1ZkMTFkNFVvZU1xR3AzMURUdWxZR21GM3NyTXU4Qk9DLXVlRjBVS29UYXhGcGlmaHFLV2ZBakZXTEhjcTJUUUFvU05La3NLS3dFMlVnRXc5V0FUYUdXclJrV1lhNTFqMDMzVk9ZN0ZNcW5DWlk4bzMzNHVVZkZ5cklmRG9JeTNTTElVMG9QNlpVTGxOdmhlMTVIVXh6NUhSMnVTcl9ndmNHdjhHbzh1WmhmT3ZmVmlWbjhQUHdfMmpUcFVWQUtsSk1Ya09vZHZkcUFNNGJvbjRwVWdMQ0RYdzZpQVZfT0VmR3ZXbGtWTmE1ei1aZmN0QQ?oc=5",
-   "d": "2026-11-22",
-   "first_seen": "2026-11-24",
-   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
-  },
-  {
-   "title": "習近平出席APEC工商峰會開幕式/習近平：中方支持深化灣區交流互動 - TDM",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5fbzdNZXdIM2hKS2dMNklkNDNWZk8ybVZwWkRSdlFnWVFDalI5MHRwdGVOU0FoRE5uNHZISnp3alFjZ2FZbDN3TWJWN2lRTzQxNUZfWmZMMHRlOWRzaWNWVnR6djBZRXVoRUlSZnVIUlpRb3RVa08wbA?oc=5",
-   "d": "2026-11-22",
-   "first_seen": "2026-11-23",
-   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
-  },
-  {
-   "title": "美中俄峰會／川普、習近平、普京發布4點和平宣言 未提烏克蘭 - VOCO News",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jNjlMWXR3VW1UcEdvaWlwY2lrNkVNUzhQaUlEVWlGalRJN3NSZURHckJuY254ZldUclFKUGk4RXBybU9NemdKRjVIekp2Z3dMM240SFZzclpod2FDeHpNQ3hwT3hnWVZFOGk4MGR6bkFXVnNxbHVR?oc=5",
-   "d": "2026-11-22",
-   "first_seen": "2026-11-25",
-   "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
-  },
-  {
-   "title": "美中俄峰會之外 加拿大日本另尋經貿與安全合作夥伴 - Taiwan News",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80cjE2MXlvMHJ6VGs4ZU11TjBBVjRZS0k2bkoyTGVvX3dSTDM2enB3ZFB0d2c5R09PRkdwRk8zWlVQOE1COWNWSXJiQURuWGFlRHlsYzZNUnA?oc=5",
-   "d": "2026-11-22",
-   "first_seen": "2026-11-24",
-   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
-  },
-  {
-   "title": "特朗普点赞中俄美元首会晤气氛“热烈”，是“多年来最具重大意义”的国际会晤之一 - 中国新闻网",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wQzhzRTVndTV1QjA2cjYwNG1FNjRVZXlhMG84MDBNX3VqdE1iU1lVSWpteG1aNTNMS2RrdUlINjZRRGY3c2VtUmhBVjlwNF8tbVlGamxsb0I4aDlyZ1hYTUVYQk9SXzdn?oc=5",
-   "d": "2026-11-22",
-   "first_seen": "2026-11-23",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
   }
  ]
 }
