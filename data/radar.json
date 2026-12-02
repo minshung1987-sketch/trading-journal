@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "note": "公司官方部落格 RSS 的標題粗篩，只是候選，確認過才加入行事曆",
  "items": [
+  {
+   "src": "NVIDIA",
+   "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+   "link": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+   "d": "2026-12-02",
+   "first_seen": "2026-12-02"
+  },
   {
    "src": "NVIDIA",
    "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
