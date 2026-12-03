@@ -1,12 +1,96 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "note": "Google 新聞標題粗篩，只是候選，確認過才加入行事曆",
  "items": [
+  {
+   "title": "【即時新聞】川普擁輝達(NVDA)股票上看5800萬美元！黃仁勳出席聽證會否認事先知情 - CMoney投資網誌",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWGtkaTRkMlNEVzhYbkJuUUduSlpSQ3pfdW9VMW1Bd2Y5Tklycm16QlA5SXVzZUpSR0dqX2hKb0VaY2g5YVFHaVl3bks3MTJpbDlqMVdsVFpIY3VaRU5DZlNiMkJ6ZXNjOXpsQU1tZzZRYjlOTjVHT1ZmRTFDajhXRHNHM0tCTGhBeWJZWTBQbTY?oc=5",
+   "d": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "q": "川普 OR 特朗普 動工 OR 动工 OR 剪綵 OR 剪彩 OR 出席 台積電"
+  },
+  {
+   "title": "Watch: Senate authorizes subpoena for Lutnick to testify publicly - Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcUxlb3BMVjFKTi1pQjFjSTRRU1pOemU3SWl4a2dIZC0tdTJnNnkyS2p5b2VCaThQSW8xMGRyWkg5MzUxRjNaRHM1eHNIZWQzeFU0WU9OYm5EbElzZkxZWTExTVR2YnktLTRPQXhPVlE5UkRIM19qbmRIdGxJRW9VTGctbDhNU3EtbVdlMm4ycEMxSUE?oc=5",
+   "d": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
+  },
+  {
+   "title": "Watch: Senate authorizes subpoena for Lutnick to testify publicly - Modern Ghana",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PWjJzNUhZSVQ0b0VPcGpMWmJoX2JiRHNBc0hTZFdCR0lLcGhoUi1rQXRXbXJIVHJ6RjVuajRITzBoTk85M3M1Y24xTjJ1cDVpd3VvMS1OUVI2SUta0gFcQVVfeXFMTk9aMnM1SFlJVDRvRU9wakxaYmhfYmJEc0FzSFNkV0JHSUtwaGhSLWtBdFdtckhUcnpGNW5qNEhPMGhOTzkzczVjbjFOMnVwNWl3dW8xLU5RUjZJS1o?oc=5",
+   "d": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
+  },
+  {
+   "title": "Watch: Senate authorizes subpoena for Lutnick to testify publicly - CBS News",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVlE5ZVppSzBuV0RFRFZLTmxDcnhyMlQ5eGt5YkNRdGJ6M3VfY1B4NUxrWjl3X1F0STVmOEN4dmNlQ3ZVODVFY2dVX1ZSVklEZHcxSEVPZFAwZmR2WWczekN5dW5IRE1LZ0xENEJoZWNkNXVSS1M5eGdPMzNsX0wycmJXM28yODRDSjRZSEJpazZ0UjJYcHp2QUhIQU4wSW9QNDU0?oc=5",
+   "d": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
+  },
+  {
+   "title": "US Commerce Secretary Howard Lutnick agrees to testify before Congress on Nvidia - www.thenationalnews.com",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQejloUTM4M1R1SUp0TkJEQmtiaHN2dE9XOWZBeWwtT3gza1htTGJjajBGQi1BU1pud2pDcmpyckRDTU9YX3drMC1xVFRSVGxzSE1abUw4ZmZMTjNXUFdiYWNqdF9tbEtxZlpldTlQbHp0am1JRXZiNXBaZXJ3X2RYNVRqc3pHX3lCQ001eG5R?oc=5",
+   "d": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
+  },
+  {
+   "title": "Trump to attend groundbreaking of TSMC’s fifth Phoenix plant - WYMT",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbW1CVjg5SW5VZ3JyQTFfMUh1QjBqd1BrTE5jekZySElwZTZnRmpiZmRwenlxZGJRN3dDZ2dwaDJTbFJLLVJ4Q2Y2RnRRVTNWVllpVXNHempGYUFscmVNM0tGQkJ3VndXTXduc2ROT3k3aTBvRklXMFhKaE1jalJxazNSa1FKV0JmZ2NaZGVDb9IBowFBVV95cUxPS3ZjbXhSLTVQRGdLdVJlWV81ckhsbmdndFhxVldvUkctUEpjRi1jdXl1eVgwNDFrMjhFWUtyUXBQWDVsNExWdGFPakNoeWdHSkJwNlpxZ1lCdDBxODM2ZXNZVlg0MFJ2THE3Q1h6U18wZVJ0aXp3TEczWWRRSlNpc1RIOW5VRkJMb2U2T082aW1QcWV3U29YSjNkVG9pdUtlS3k4?oc=5",
+   "d": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "q": "Trump will travel OR visit OR meet OR at"
+  },
+  {
+   "title": "Trump to attend groundbreaking of TSMC’s fifth Phoenix plant - WTOC",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNzc2MDhjUU5yNWlnT29CZkg4WGUzXzM2Q1lvbER6SEhjc0hyd09lTTZOLWs2bnRtSkFQa1ZCcWdMS0dtU19JV1dMU0QzbTV2OS0wd0NyVHFvUWJoRDZNemVoZDIwQnRScjY2bTh4Wm9XaG02cW9iUjNLcWpzQnA1eDU2YUlPT3dlUERnUU0tdEpiM3QyakxN?oc=5",
+   "d": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "q": "Trump groundbreaking OR ceremony OR fact"
+  },
+  {
+   "title": "Sen. Thom Tillis moves to force Trump Commerce Secretary Lutnick to testify on Nvidia - Cardinal & Pine",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONXBMOXQwQ3phUXpfbmtqb1RxWXJwaC1vV1hrX0JBMmRZd2JnQ21QTENEREFncGFCQ0hZX0ptM0w5Y2RQOXpPYll0a1RIWHRuZ0xqNU1aZzdxSkYtQ2l1cE9RcTNjUXZiMXgzclphbGVlMDIxS0hYaGJOUTJBSjVpM3RB?oc=5",
+   "d": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
+  },
+  {
+   "title": "NEW: GOP Sen. Kennedy wants Rubio and Bessent to TESTIFY - Modern Ghana",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JYmpCVnZPMW5YTDlWRXhEc2RPTVBBLWMxcGgtRFFFenJoWThDaE01cndtNnFpb0hyUEdqN0pNT0p3S19LN0RRTmZEOTRyYXJ4T3dGZDE1VUdLWDZv0gFcQVVfeXFMT0liakJWdk8xblhMOVZFeERzZE9NUEEtYzFwaC1EUUV6cmhZOENoTTVyd202cWlvSHJQR2o3Sk1PSndLX0s3RFFOZkQ5NHJhcnhPd0ZkMTVVR0tYNm8?oc=5",
+   "d": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
+  },
+  {
+   "title": "Live on Dec. 4 at 7 PM ET: President Trump Delivers Keynote Speech at Reagan National Defense Forum 2026 - NTD News",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZ1M4ZERjbGQyUmdQU2p0Mm9jY1lxaFF5SzR4UVk2T2lGWDBSNk4wMUVlNm9lTmp0UFhPaFBLTjhHVThJWktTblREV3Vod2NtU01tY3RCaDdHMmxlNGQtcWdBZnZVOXdfeTdERTRWc0UwZmc5b0loaHNIcFZvWlAxUDRXbnNkQUhWVlJSem1EbkhkZHlsVXAzM013aWx6T2xTTHpiUWRfZG5IckxZbnc2a1ZJQjU4Q0dCSW15Mm1wX3h3Wk5OZ2xaZGlvODlVYkU0bkktUWtRUVZ1OGs?oc=5",
+   "d": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "q": "Trump to deliver speech OR address OR ke"
+  },
+  {
+   "title": "GOP Sen. Kennedy wants Rubio and Bessent to testify over Nvidia fallout - MS NOW",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYTVDbG9TeU5kOHVNX1hyTlE0c3BNUHFVZEVlY3BROXRxTENfMWs4eGpTdXFDRE1yRUF5TGt1T2NIbU00YXpFMVdNRWR3eW9rMlRmekJKSWpOZkN0dkxaS2FDU2FEVGs0Mk1BTkJEdDBWQjRiaVRyM0ZRNVNLSTV2cW41cE5DZkJMcG9RN0J2Y1d3bjkzMG5sX3dwZ2t2d3NsWGJ2QWtxMEY1VlpPaG9yYzRBcFQydk95OUVoeEwwMG8?oc=5",
+   "d": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
+  },
   {
    "title": "被问普京是否会出席G20峰会，特朗普：我不知道，俄罗斯会来的 - Sohu",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWU41d1JfTmtTMUtfZlE0eUVfXzZMczA5QjNmRHJGbFVyU2FKdlVhZFM1TXU3dDhrcEdOM0dndGpsRFVyV3dyMmZMb2tGSWxVb25xQXhlZVFMUjdTM0VqbHh0YjZydmJteEljVWlQbWRjQ1dncDlMLVp1UDdLOTI4M3M1cTc1UHVkaklQSQ?oc=5",
    "d": "2026-12-03",
    "first_seen": "2026-12-03",
+   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
+  },
+  {
+   "title": "英伟达总法律顾问泰特赴国会山接受闭门质询 黄仁勋同日现身并将出席参议院听证会 - 凤凰网",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5HUWVPWTktZXRLMG1ETUNzU0RrQUo2VHJTRGhtMjBjZjV3UmVJMm52TXFHZ1BES24weXhwMXVXNDUzUk56T0haYURyeHpraWlxSUE?oc=5",
+   "d": "2026-12-03",
+   "first_seen": "2026-12-04",
    "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
   },
   {
@@ -71,6 +155,13 @@
    "d": "2026-12-03",
    "first_seen": "2026-12-03",
    "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
+  },
+  {
+   "title": "快新聞／聽證會表現定生死！台積電擴廠週五動土 傳川普擬同台黃仁勳出席 - 民視財經網",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9mUEJ6S0pkTDN6d2FJa2NxczZsNTUzUFgwMnB3bmVuZENTTUl2MVluRHBFNDlaaWU4MWZxYV9VRHRpQ0RXR21ZSWJJTW5ldzh5UENLN3RLTmNWQWZuR0Ytal9yam5GQQ?oc=5",
+   "d": "2026-12-03",
+   "first_seen": "2026-12-04",
+   "q": "川普 OR 特朗普 動工 OR 动工 OR 剪綵 OR 剪彩 OR 出席 台積電"
   },
   {
    "title": "快新聞／聽證會表現定生死！台積電擴廠週五動土 傳川普擬同台黃仁勳出席 - 民視新聞網",
@@ -178,6 +269,13 @@
    "q": "Warsh OR Bessent OR Lutnick OR Greer to "
   },
   {
+   "title": "White House confirms Sec. Lutnick will testify about Nvidia - 2 News Oklahoma KJRH Tulsa",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOHRpcHdzVjgzeHJnVUotMlFsdVJYYXpxODVGREZ3RkRPVjl3OTZMSEtRZmNaUVVJRktZNHZta19JNlhvZXFfRUxUSDBYQ0R3YjR2Zl84UFlNdEI0WGNKaGNDQzl1Uk1IclVLcVU4dGxzOTZzVEw2R3U2d0tDNGYwaF9RNWNocTF1cy1GbE04VGVSZl9YN09v?oc=5",
+   "d": "2026-12-03",
+   "first_seen": "2026-12-04",
+   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
+  },
+  {
    "title": "White House confirms Commerce Secretary Howard Lutnick will testify on Nvidia chip sales after subpoena threat - Plataforma Media",
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQlVMQUtNOTRQVURYdlBuelVRSEVKT3ZqVkpVS2N6dmg5LWkzQkxLTGdYVzBucEM3T0F0VVROY1duZ2d6aHpRU0Y2Z3oxUDczWE5UUktNTlJjOS1odm5pLUVSYWY4RUQ1aXNJQ3l5dzdmVnFmNDF2NU0yZTVKN2s0M1VfbFNvTHhlOXIwdWtUOHY0QnFfUlNpSEl6Y294Zk9ZZmxsdF9xLXJXWldVUENCcVplOC1OSUtDU1VhTlp1R3NOOEZ0Y0huYjJvZzBwSVJhclhhM2xUTDlxU3EyQ2JGckZSVUNiVU81UWwwS1NR?oc=5",
    "d": "2026-12-03",
@@ -206,11 +304,25 @@
    "q": "Trump will travel OR visit OR meet OR at"
   },
   {
+   "title": "Trump willing but not eager to meet Kim Jong-un, Rubio says - Chosunbiz",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSTViNUt6WHpyV0I4SlZ5YUtQS0FKS3RVUW9FQWp5Q3d1eVA3TGNpdkVnR2Q2cmZGMVRZbG91dF9RN3VzamlRVnkySlNLd3k5QlN2Ym85M1RkN212NGljZlNzVVVtdFB3aXNGS2RkZkY2RE5GQVBtQTBXU1ZXV200QXAtYzhreFRH0gGcAUFVX3lxTE9jR2czN0JPNTNpVmROejlHRlYtcno0ME9EaEpIckhRQnAxYWdxUmZ2dE90bGc1WFVWNUZ6MHdxWUJlNXdaOUF3dVRqNndBbWtZdEtnWlJRRllXS09zQlNiTWQyYVR1UG5tc2JIRzdPVHpJamI2MlNNN1NjUWt5a0hmUlZfeDVvbmNQaFNkZzFiTVY4VUU4blRzTU9MTQ?oc=5",
+   "d": "2026-12-03",
+   "first_seen": "2026-12-04",
+   "q": "Trump will travel OR visit OR meet OR at"
+  },
+  {
    "title": "Trump to Speak at TSMC Phoenix Groundbreaking Friday - www.tokenpost.com",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzS0Eyc0xQck1Jb1kxVHVzQ3hnYS1pVF8tbDRxblFGSmMwUkNkWEN4UWJUQi1LZEhHX1R6eU0zZFJtcC1KSjZhdFEza2F0cUJPRnB2ZTJpMTY?oc=5",
    "d": "2026-12-03",
    "first_seen": "2026-12-03",
    "q": "Trump to deliver speech OR address OR ke"
+  },
+  {
+   "title": "Trump says Lutnick ready to testify to Congress in Nvidia scandal - Al Arabiya English",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUkk5S3lINVRwZi1nVU5aTkVienhBT3h1UHFuZC1hQ1lEc2ZobmRodzVncWlxWG1rSXJPVnZUUnVHM2t4ZGpZTnBrNzNZbDBTY0xfNG1BTlRneG1RcllkRTJDM19GWXhFUmdvSTQ3emhseWdmbzFadEJlb2V1Qjl3bHpYbkVBUGQ0djNmamx1R0VaWmg4c2hKdEsxS2ZYZmtMOXBDNDJydGl2UnhqaFRlMXlRM2VMV1NZaTJZYVdUUnMwYzZydS1TZmVn0gHKAUFVX3lxTE1SSTlLeUg1VHBmLWdVTlpORWJ6eEFPeHVQcW5kLWFDWURzZmhuZGh3NWdxaXFYbWtJck9WdlRSdUcza3hkallOcGs3M1lsMFNjTF80bUFOVGd4bVFyWWRFMkMzX0ZZeEVSZ29JNDd6aGx5Z2ZvMVp0QmVvZXVCOXdselhuRUFQZDR2M2ZqbHVHRVpaaDhzaEp0SzFLZlhma0w5cEM0MnJ0aXZSeGpoVGUxeVEzZUxXU1lpMllhV1RSczBjNnJ1LVNmZWc?oc=5",
+   "d": "2026-12-03",
+   "first_seen": "2026-12-04",
+   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
   },
   {
    "title": "Trump does not know whether Putin will attend G20 summit in Miami - Українська правда",
@@ -220,10 +332,31 @@
    "q": "Trump will travel OR visit OR meet OR at"
   },
   {
+   "title": "Trump Official Lutnick To Testify To Congress In Nvidia Scandal - NDTV",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbmJfS2tBdDdzSW9wSHo1N2s1MzREWFFBeWZtT2dzSXRFWERTaWloLTNUWXAxaF8tTWhRQjl3anppVzdaV2kxOFp0cEExT3JTclZYVWhJZUk2LUowaS1udjJtUjBIdW40Y2ZWd3NXaFRVQlpJWnFhYWlzTEtCMzFRY1RzZHBsMWVLR1JIX2k4dTRyM0l6ZmdENGtxVXZ3RTFiY3RaZVRvOFJMX3hWYnfSAa4BQVVfeXFMTW5iX0trQXQ3c0lvcEh6NTdrNTM0RFhRQXlmbU9nc0l0RVhEU2lpaC0zVFlwMWhfLU1oUUI5d2p6aVc3WldpMThadHBBMU9yU3JWWFVoSWVJNi1KMGktbnYybVIwSHVuNGNmVndzV2hUVUJaSVpxYWFpc0xLQjMxUWNUc2RwbDFlS0dSSF9pOHU0cjNJemZnRDRrcVV2d0UxYmN0WmVUbzhSTF94VmJ3?oc=5",
+   "d": "2026-12-03",
+   "first_seen": "2026-12-04",
+   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
+  },
+  {
+   "title": "Tim Scott spurs Commerce’s Lutnick to testify in Nvidia probe, breaking with Trump White House - Post and Courier",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRXI5NzUtLXpmYW03MzZpMmdYRmluQjRTOWpRZ3VxenNMcFV3U0U4ZWkxcUMzaEdueXBOYUJ3NFNHN0RYV2RPMjhuUkk2Z0xQOERob0JueFNxZlhnN1QxUXZPcWNTYzhfdmhvaWtEQzh0THIzd3dQaGl6NVR0U2dyNG8yRWhEd0JfZlJ0R0UtOV91UWV0U2l5ZGdvWGRYVDQ4alZMeEpWYmhCeEhDTGUxWndKcjFicUU1cVdKTlNfRFhnZlp0Qmc?oc=5",
+   "d": "2026-12-03",
+   "first_seen": "2026-12-04",
+   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
+  },
+  {
    "title": "Tim Scott spurs Commerce’s Lutnick to testify in NVIDIA probe, breaking with Trump White House - Yahoo",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV0J2Q2s1b0JET2dkUUhhQktyV1lLT2VaZDBTcmRvVnNNYm1lcEpHTGh3cVNWN1Jrcm5uLUhqR1lBb20yQ1YwWjVMNHA5LS1xLWpCZTliR2I4bWdzU0xWS1hNSVhjRl9xaEc3NEwwa281VGpnUTJONGY5MjFGejg4WnpIMnFReVIzSGlMZFNCSEZ3bmpLdzdF?oc=5",
    "d": "2026-12-03",
    "first_seen": "2026-12-03",
+   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
+  },
+  {
+   "title": "Tim Scott Presses Lutnick to Testify on Nvidia Chip Exports - cwibc.co.id",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDclFOam9NVWJ2UlljSllGWmRwcWRvQk1ONnBPQTBhUktxZHR0bXRaZVBfZlRJVDlaellZUG9KNzg4TWVzYjlMMVFrTFlXVlREd0k3R3RFZzY1OUJrNUcwMkkzaw?oc=5",
+   "d": "2026-12-03",
+   "first_seen": "2026-12-04",
    "q": "Warsh OR Bessent OR Lutnick OR Greer to "
   },
   {
@@ -276,10 +409,38 @@
    "q": "Trump to deliver speech OR address OR ke"
   },
   {
+   "title": "North Korea-China Summit: Both Sides Secure Gains... U.S.: \"Trump Is Not Eager to Meet Kim Jong Un\" (Comprehensive) - 아시아경제",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCTlYxbmpoMU5HNVJ5blZkMUFWNGlUaDJRdlpMNUdpSm90WXJCZEpPRzBHcEJnZEduVDJxRjFOVlI1azZrYmdFVC1aWUdCckJIa2J5SVBpOVpqN3JaMzgza3lYdk00am5XTHRaYlJwYl9qeDhjUWE0?oc=5",
+   "d": "2026-12-03",
+   "first_seen": "2026-12-04",
+   "q": "Trump will travel OR visit OR meet OR at"
+  },
+  {
    "title": "Lutnick to testify publicly on AI chips after Republican backlash - Semafor",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQVFvMURpdTBsclZBY1ViXzJBc05iYWF1eVNVajc2ZXV2MzNnS1JRaXd5T05pU21NMmx2TDBkR3IyMHB1cHR2RWxwNkc4SW1zMTZxa0Y2T0xwalBRTzVLUE12Wm5QSVhaYjRneTJlRUFialhvM0o0YWFvWVRKU2g4Z0loOEE0SldzUHlqYUYyRFh0SUdQV295aEtsdFRlYkxkaC1nYnBVSEphdXln?oc=5",
    "d": "2026-12-03",
    "first_seen": "2026-12-03",
+   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
+  },
+  {
+   "title": "Lutnick to testify publicly Dec. 17 on Nvidia chips - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaXJ2eUE4QUJUWXlRZEszXzMxUkN0QjBMd0h4N09sTXFkUnRPTk1mT1pFaVgzV3BxVGxENTZLVHpZZTV6Tk42eDB5dkowWW9lWlNmTGxEaEx1R29zQVNwSEhYcVozNW16TzhuMl9JSHotelNDYTNuTFZTSWNxcjhRQ1ItZUdaNm1IakdRc25oeVB6dw?oc=5",
+   "d": "2026-12-03",
+   "first_seen": "2026-12-04",
+   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
+  },
+  {
+   "title": "Lutnick to testify before Senate panel on December 17 - The Olympian",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdEtramtyd0dSNlhqdEVRQmNUQk9UYWJTZ3BqZ0FJZk9POXJEX1ZUeU1PalliZkN4aC1IZnhUNURMT0M3bXcyZUZ1dDItQVg1cU1jaFFOeXh2NHJFQkpsUnJIVDMyNzlWY1k2WXk4NHBMNEZsNVNRSWtPR0JZTzlFaS13?oc=5",
+   "d": "2026-12-03",
+   "first_seen": "2026-12-04",
+   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
+  },
+  {
+   "title": "Lutnick to testify before Senate panel on December 17 - The Lufkin Daily News",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObzBTZUlBUGltaElTQU8yYWU5aGxyZEtUczZ3M3k2TjlSOUtwQ1dPMWZNRGNTdlRuSUFCaThCOERZdjBBZ0NjSlNxRmVOSDY2VE1NRUllZVZUdVJRLXFxNUdGaGp2U3cwVE9zd2trcWxXYU1OdVhOSzVYU1QwcHFQbkFrX1VTeFVTSE5yNUJLcFlGdmFCVE41OWFOajNsWGs1WXo1cV9VUG5OdWlVM21objFoTURvelR4MDZkT2NXWUJ6Qloyb1padGl1czFLeXJzaU5VX3FPRWllZ3dJb21rUGtYYllPdU12?oc=5",
+   "d": "2026-12-03",
+   "first_seen": "2026-12-04",
    "q": "Warsh OR Bessent OR Lutnick OR Greer to "
   },
   {
@@ -308,6 +469,13 @@
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMi00VkFMbWxldEMtVHlobE1kNTh0LW9oNGd3cXY2dTlmRkhScHlYenItRWtIUnhiTmppdWhEUDBNaUtRVWE2Zi0wbExMTWlzZGVoc2YwbG15ZzdDdGEtTmJxNFdLR0pIUldZRkRxOWljSFctbDl6bWF5b0ZqbHctYmxHZFRmWFlNV1NwY1I2QlY2ZU1lOWg0VG8zd25LN28waHRtNUkzUExHSmVlZC02eTVVS3lYSFJPc3VHekNhR2hfQnp0VTMxamtXN2I0a3Vu?oc=5",
    "d": "2026-12-03",
    "first_seen": "2026-12-03",
+   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
+  },
+  {
+   "title": "Lutnick to testify before Senate Banking Committee on December 17 - The Lufkin Daily News",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOQjRnNzMwTmw2T2tXdkhPdGNWS2FvcWU4bGFzYTZjRVpOcnpwSmhvblc0WmlnZ01seGhJRlQ0VDlLVlVScmFsaDIxb1NfM3VEUkpJUlhMUE5XMWZRcW95a3FhOHR5RnJiV3U5QjVuX2JqbTVJRDctaFh5eW0wdGpIRDZIbmgzc2c5S1BkaTlzR0lYWVdlemhkNWl4d3FteUNTTXA2d2llOGpmTlNEUkRSbE85SXBrRWFRUzVMUW9DNVBjTDJxcmxvcnFHenpwcXl2aVA3c1BfZXJJcGF4enhEY3p3dUxNRmpmTVZFMURwWjBIUEN6NzZ6dw?oc=5",
+   "d": "2026-12-03",
+   "first_seen": "2026-12-04",
    "q": "Warsh OR Bessent OR Lutnick OR Greer to "
   },
   {
@@ -353,6 +521,13 @@
    "q": "Warsh OR Bessent OR Lutnick OR Greer to "
   },
   {
+   "title": "Lutnick to testify at December 17 Senate Banking panel - The Lufkin Daily News",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWTltUGdqZ2NqQzRYRmQ3X3B0c1AyejJfRjlqS25kcGtkTkEzblBtUy1UR25XY2dvaDJ1bWpWMjRZdldGRndaOHhqUVBlblhHTV81WmUxeW9yNFd1MktBb2FMenFBZnFMeUhZN0pCRHBFdmp4OWh0ZlR0Q1N2RnVYd2FYQ2lDWWcxbHE1NXdSSDJ0SERmYnF5QzBqN3kyZ2ppaW90X2tvLXo5bjFOb09kbmM5TDdJUHRUZ1hYRFJLcC1BazFuLW9WZm5MT3dJTVpLRDRwLWtGZ1lWd2FvZ3I4cmE3Y21VaWdSWWc?oc=5",
+   "d": "2026-12-03",
+   "first_seen": "2026-12-04",
+   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
+  },
+  {
    "title": "Lutnick to testify as Congress probes Nvidia exports - Briefs Finance",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQLVFIeHdNblBEbTJOYlJfQzFDbUc2ZnBFODQ3YnUxdDV2Q18xVEZ6aURUVi1GMXRRNEV1RHl6N3dMYUV3SU0yMHRMTkxVY1c3QkNsVl9qVF8zV2dhTTNwa3lENVpNUHFKTGhDV1ZibUEzU1FPbHptejBxZkYzcUw4aXFTdnpYMmxyTktUbGZwRVJQUQ?oc=5",
    "d": "2026-12-03",
@@ -367,6 +542,20 @@
    "q": "Warsh OR Bessent OR Lutnick OR Greer to "
   },
   {
+   "title": "Lutnick to give Senate testimony about Nvidia on December 17 - CBS News",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNHFscHRWWmdoWndmM3hhSFE1ZU9LcHF5QlpyMjBPLUNGUlJZX2JGSXkzTmE1THFTRldnNjBxZmN1Zm12c01hRWh4Uy1hQ19GME5nMDBncVVIN3B5OGJjZWZEbjVFV183RGJrODU3dFpZV1E4OUdydnphWmJCcU9TY0ktdFg2c0FnQWlZaGQwZEFSUQ?oc=5",
+   "d": "2026-12-03",
+   "first_seen": "2026-12-04",
+   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
+  },
+  {
+   "title": "Lutnick to Testify Before Senate Banking Committee on December 17｜Daily News Digest｜2026-12-03｜web only - 天下雜誌",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83ZHU4ZDJoa3A3M3l5ZXZfZFFiT0o1cjFQRUFxSHBOSkYyX25YMnRPaFdEcWUtZTY5Z3lrNmNEOW9rT3ExUDhxSkJLV0xBU1d4WFdvMklzRzEybV82OEZqYXlYUTJXUDg?oc=5",
+   "d": "2026-12-03",
+   "first_seen": "2026-12-04",
+   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
+  },
+  {
    "title": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’ - CNBC",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMzlIM2p6NTJhczJxSVI1dl9sY0ZjU2pMY0xoWGNRMV82c0FNVURoWktpSVNoM1VlaklhZmlxT3dRU0hwam5BNTlrZDc1aXlRYUlZcTNIS0FickNkWGd4UnUtM0ZoLVNQaHhSQVdkM1duRE9JN2VUM0ljZnhtNWVmWjVINFN6QdIBiwFBVV95cUxPajI3MkQ5M3luVFFtS0l4NjlKMm1FcWgyWl9HdWotY1BoamhIWEwxWkFjcGs3LUwydkpVeXBGcG94SHBHZW01SHQ2Yk9seEg3UXRRZXducW1qRHdzYy1pWUNscHNrN1g2RjFWTG1BeHR1aW1icDM1TzFjWGxzZmdOM1FVd0hYdF9zTFg4?oc=5",
    "d": "2026-12-03",
@@ -378,6 +567,13 @@
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQU53NzAzTnE1OE9Pa0ZKbjMxUl9ibVI2WE1PZXktZmJSMkFwbVRCTWpMR1VNV2s4MUhHTDNTc3c1X3NYbG5KWW5pUmdYc3JPektsTUxZVURZeUhwYlJEWTktUEZZN09XM0dKTXJQMWloRXFmU2E0dkkzYXY4Z0ZQSmNvUmZrS3RvUHoxTWRUc3ZDZXJx?oc=5",
    "d": "2026-12-03",
    "first_seen": "2026-12-03",
+   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
+  },
+  {
+   "title": "Lutnick agrees to testify publicly on China export controls - Chosunbiz",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdFdjbGM2LWJ6RjcyblhqcWtiWEFCT1I0dlJ6RU0zbWZTVXpBYVh3cUd3X2oxQlhSMVZXMEpmZHNBUVpORXJoVGdTVF9iTXAzWTh0YjAyczhfb2Y2SVdXUmh2eEFMMFdaTUZhT1ZsX1otQXlJV0VtS2NDSE41T3p5WDdjM1V3SnUz0gGcAUFVX3lxTE5LelpwOGZablBONGh4bDRZZ29hR0gxR0M0NUxYQ1JLeHBxRVRIcHdEWXo3YkxTaGFSajN5Q2lreDNvcmJIaGhxV3RnV1NxdHowc0FRNHNJNFZlVUhZRzMzbTlxWkptbzlXSUJZNkdmQU0zekZ6NHM1aUtTbjhZMFdacHJkaGlON2E5eUxJeFRqVmU4Uy1wSlc0M1JpNw?oc=5",
+   "d": "2026-12-03",
+   "first_seen": "2026-12-04",
    "q": "Warsh OR Bessent OR Lutnick OR Greer to "
   },
   {
@@ -444,6 +640,13 @@
    "q": "Warsh OR Bessent OR Lutnick OR Greer to "
   },
   {
+   "title": "Jeffries Says Howard Lutnick Will Testify Under Oath ‘One Way Or The Other - Newsweek",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSmQyMlowemk0TzF5Q2oza2wweTI4alhFUzFWUzhRcmcwN0RubWhhc2N0TFpRWnREOE02Wkl1UGlwM0JhUHNRb0Fpdl92aTFTZVpxbzdpQktIYVNPRUMtR1ZUOUtNLWFDVW9WQ1ZFazlBNlhWZTNLN0FoYTRWcWVUZWZDcWl6WFBCMWdFeHRvYndNZThBazhoc18wNEhjR2J4Sm9aSXlKX1o?oc=5",
+   "d": "2026-12-03",
+   "first_seen": "2026-12-04",
+   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
+  },
+  {
    "title": "Howard Lutnick to testify under oath in Senate probe into Nvidia controversy on December 17 | Hindustan Times - Hindustan Times",
    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQX3k5Yl9OYnhwNEszcWpneEFjd1pCNnNKX0tWT1pURkZLeXRTU0hwcS1KWWc1WmsyVFllUjJ5SkZtWTdubF9PSzczazJMZFFQbGFpRXNBelJMZzZZb1pncWt0eUtaV281VDRWRGVfTFdnNzNSWDlUYXJDRXE4RFpaNll6XzNGZUFWQW9ockI0ak1ETmR1NmxyYmhuRWU1alcxZkZVUmNteWpabmh6SFVmSlZlbW9Kc3Q1QUplYmVld3R3bDZRRmtrX0xXNF9GYnIxX2FRNE84MUNtVWJ1OWo2MmR0SWN1Rm5jRGd0SDRNNkw1R1hw0gH6AUFVX3lxTE1aNkNXUmxfbHZCYURDQ215LXhTekRXeUJyWFcyWU1lWHNha1BKd2pRV1FDUlQ4RnpaUmYwdUJJTVVFYmw2aTgwZnJLTE9ENG1tT21Eci1XVlE4MFN2ajRlbHJHb0tIb29RU1BVT085M3B5eEN2alZoMFlmZWlDZS1TM0ozcFFjLWw5cG1jSmhMRkNDZEo5MFBRYkVJZHg0b0x3c0hlbDFHWG81TnNncVdncjFEQU9lTklVTVJmeVhVY2ZJQldBVkE3ZHM4a2NDMEk2U2N2cXdVOW9iTXpZcFFmT2kzMk9FTTBoajNDdlpOd2NQSGhTaWNMZHc?oc=5",
    "d": "2026-12-03",
@@ -493,6 +696,13 @@
    "q": "Warsh OR Bessent OR Lutnick OR Greer to "
   },
   {
+   "title": "Arizona Leaders To Join President Trump For Multibillion-Dollar TSMC Expansion - AZ FREE NEWS",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPekFiOWo0ZGlMZUk2WWhEQVh0WlVuZC1mRG5BOXNJMWV5SmozVjIyZWNRNnJzVWJmcnhDMUxEdzhIQlFVTDVOZVo2dFZiSU5GaXdqVVJIREFpM1pxeXJ6bk5PNjdYSU1tY3NTZzhOVGlGT2VSWlVCR21UWlUyaS1aSmdxejBIeUlsdmVOVW80NDhoWHAyLXkwZ21fMGZuTXJEaG56R0pZRGxVTXlzbXc4?oc=5",
+   "d": "2026-12-03",
+   "first_seen": "2026-12-04",
+   "q": "Trump groundbreaking OR ceremony OR fact"
+  },
+  {
    "title": "2330 台積電 - 美媒：川普黃仁勳考慮同台出席台積電動土典禮取決於參院聽證會- 股市爆料同學會 - CMoney",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZazZ2MWZkMTRzcTlMaXR4QUtiRVFoXzU2d3ZzTVVTQmMzNm5ucnhtek9MLVI2ZGZlcEZraWlOLWN3dkVNZ3I0UTNOUThfU3hjYzFFVUxYX2g?oc=5",
    "d": "2026-12-03",
@@ -511,6 +721,41 @@
    "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQSmNuT012RHhIN0kycUN6ZVVnU0pwRW1kMUpTeTVENTFNMG1uYmxUOVZIUE5CcWhtTnNxQlVKcnZGekpiUWVva0d6bU16SzlEWGs1ZlJaTXpoSHN1eTZvOGZ3MkwxNlB4VDBvZ0FBbklZYzFjTHFHalRtY084RmtNaWNERDc4N1Y0alJLbnpPeVI3MFRBUEpFYkdrX2lnaVpEbFdMaUJaYUJwa0N4Vng0NlRJU3o3TXNzenJvN0NUX2RnVjhuTURDNE41UTFMQ1lLQW5UYUxXSE1ZMmJ1aURYWXpydDhaNEtfZFdkTnVuV0Y1VTlxYzd1enB3bzN3ZkNHSEI4RmxEdXM1QTdkakI5TmZYVUtQSUpNaXA5dFM1MFJkT0ZrNVJSWXg3UDhILVJEWXNKYmUzUzY0TnNnaGxHREk4ZmEtSW55dUZqRGRRV3N0UjM2ejdEag?oc=5",
    "d": "2026-12-03",
    "first_seen": "2026-12-03",
+   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
+  },
+  {
+   "title": "'LFG!': Secy. Howard Lutnick agrees to testify in public before Senate committee - WXLV",
+   "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPd2tQemRMQWZtM2lrM3g0ZDhVTDNxNC1lZ3owMkdkQ29UQUF0VUlhU1NtWDVTM051dVlleTU0X0ozczI2dFBnOVppQ0MyMHpjNWttR0pWbHBTbHNJWllubkt6LW85by1xZ3k2NVZkQkliTWwzY1hnVXJMYlVGcnZyNy03UVZ6c2JQS2poYzVpVjI1VmV2bnBSTzRlQWg0dW5kWW1rRlhobmNaZDBaTmQ1dGNuZkl2eFNuaFkwSm5vTFZmaHVjaXJlR0FvdHU1YU9SZWNOQ0M2Nk5kYl8xQk13OHJnelF5WmI3YkFXVy1INF9vWDZSaFVlUGRpRzdBcWNtcHFUTU1qQjcxWjRrNWtvYUdfOV9kWHhiS3dTSDdMamZST2F5OVlTM1VsVG1UeWtJdFpKN3RyYU5XYUdXWlZmT2daWTAySTBiYkhCTGhINURRTDZvbjJ4dA?oc=5",
+   "d": "2026-12-03",
+   "first_seen": "2026-12-04",
+   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
+  },
+  {
+   "title": "'LFG!': Secy. Howard Lutnick agrees to testify in public before Senate committee - WWMT",
+   "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOZlZwQzBqMHJIUWJ1cGVfVk9VM2luVGJnZmUyVUo4V2dHSlZoMURZcGhTWE5JWE1IdnVsVlpMZ3FKbFAyWXhSQllYMEZDSndmNW9HODN1OW90eEF6cVc4bk93di1YNU5Mc0kzVVpZYkV2c1pkYzJwNnk0eDI1X2RUbHV3U2l3cmJTMzFJd3VLSHJWd1Q0a1FCSS1sMzdjakRRTjdPTjFNTjhHVnZRazFYY2xzUWJBNnJCeks2b1EtUG9xc3cyZnZ4TTJJMUhzMWpUZGdJWURBWnR5VjdjcVhSY0xiM0dqVTFoVExickp2Y2dSUmJBcTZkUkprNDF3d0Q5NTNibGJLTnJxcURQNXU4elE1N3lqWUtxbnBmUTZrRkJ4UmtNNkVEbXBmYnVSX3FCS21ySElyWjFfVDVSMmxyal9zSVdpR0x6aks3bg?oc=5",
+   "d": "2026-12-03",
+   "first_seen": "2026-12-04",
+   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
+  },
+  {
+   "title": "'LFG!': Secy. Howard Lutnick agrees to testify in public before Senate committee - WJAR",
+   "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQSGdRQ0R0LTVDT0VzWHlfNkxWd0FRc2ttSm1la00yZjdYcklaMkxmckczSnlyeWpySF9WVWNTQXhBcFJZSFFmdXlmTDIwcndEM3NnZWtQRWhnUEI2NlQ0bE1pdGFLRVpUeG4wQUhralBNdTh2QlZYcXd5Sk8yYlNWRXZMaTB2TzF4MUt0elA0TnlRYlBFWVpnMWdqa1AybnRyU004d1FrRzJGRXhIMWh1djdzQkVIRzI4RWZrRmlndVJUMXVnbmtxUFdjSmROR05aallFNHQyWUJPdWRwTXI1eTJ3NTNxSVF0RV9SWktLUnhKZUx5QjdwTC1KRUxGTGxCY2pqUE5sMUVoNUE0Y1IyREhuUUk0YlZ2WHRNT0kyU0lhR2hIVTMtcm5kOW1taUczSDlLX1lsQzhldG9QWkVvMFhoX2JxTHJwTkNDby1TOUxtZw?oc=5",
+   "d": "2026-12-03",
+   "first_seen": "2026-12-04",
+   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
+  },
+  {
+   "title": "'LFG!': Secy. Howard Lutnick agrees to testify in public before Senate committee - WJAC",
+   "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNSVRwTDVLLW1JX2NoLXVhXy1sM3FSTHpYWFJ6d1FsR3RVajkyQ3pEdFNlUkxVUFdHTmN2T3FWemQxQTZzZ1FLelI2bW9MZkItMmlHLTV5a2M2QVBqRGJhVTktOWpJdUw5bmQ1Z0dTXzJCVTFQemdrYkNIYkVKYm0zLWZTZm5WSXNJeTltX0ZmX3dtcnZxc2Y3ZHhrTW5ncU9nMmdOTnBFbEhlV0dqaHhNS0lTTmVNRmJOTW1TenhrT2Q0NjhvdWlTbndKUGxLU0ZiUkhlN29YbW5maDRVQXZDclloQmtIUHRMSVlyeEd2RTBlLXVlVDhVWDdXSXY4UW4tMXZLSkczU2VvQjhaLU9zVHFYaUVOeHNJVjFhcXdTcklrTW1BYVhkSEtTX0xqelJTeC1JSkNPWUk2Z0MwdVNfYkt3Vjd4NHlwMUZRNE5GZw?oc=5",
+   "d": "2026-12-03",
+   "first_seen": "2026-12-04",
+   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
+  },
+  {
+   "title": "'LFG!': Secy. Howard Lutnick agrees to testify in public before Senate committee - The National Desk",
+   "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNWU1sSFhwMzZKNTY5Nlpjd0tqNFZ6VHJZYlM4UXJyZ05GdDZtdjNFdW0ybHZUandNYW9FZUVoVm9pQW5sMzhsTHY2aUJXSGk4X3NwNkd0YWxoNTQ5a1d6WklrS2tmTmZDRmx0RU00RmRVUkJqbEU1OXRZblNwdW1lMktxVDB6dFdtZElTZE1WY05uSjR1TzhpWUtkT0ZyWGxMNHZoTFFOcnRMQUJrVDFfM3hJbTBsd0dWYlNubTRnb1g5cFVxNUxTT254WUF1ZlZ1UnZaZmZfb0RxNERQRS1jUFJURG52RDh2NVowOXo4WjMzcVM1bnliRU1sN1dRWC05ZlNzczRENXYxUm1ET1NNT1U0RjBITVROWUpYSjV1anpuUm4wUXZtWjY0TVUtMEVOR1JTZU91YzRfdEt3WjZWS2I3cmdOREt0ZGI2Z2xtdkNrLWNMeTNIV25yNXNvT0ZSemc?oc=5",
+   "d": "2026-12-03",
+   "first_seen": "2026-12-04",
    "q": "Warsh OR Bessent OR Lutnick OR Greer to "
   },
   {
@@ -666,6 +911,13 @@
    "d": "2026-12-02",
    "first_seen": "2026-12-02",
    "q": "川普 OR 特朗普 動工 OR 动工 OR 剪綵 OR 剪彩 OR 出席 台積電"
+  },
+  {
+   "title": "历时约12小时，黄仁勋国会闭门听证会结束；英伟达借GTC力证AI 是美国经济支柱，CFO称财务前景没有改变 - 富途牛牛",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUUNGU2FkQUtBcnVicE9lZzgycXM5VzYxdHdGUWdyUVFWNlpGY2QzTVhDRzlGaFd4NUR1bE9YYmVzYlpGU0ZpTkVHeWJYQld1dEJCZ3R1WC1hVjkzd0hPdWRKTGVPaWUxa25hb1lfcjNwUk1JQVFaZFZDaXZCVkJ0U09wdkdsUl9DeWxlT1NDbWZ2cHNmZEd3b0RsTHY1bXV0WVFV?oc=5",
+   "d": "2026-12-02",
+   "first_seen": "2026-12-04",
+   "q": "金十数据 将于 举行 会谈 OR 听证会 OR 峰会"
   },
   {
    "title": "伊朗试图打破外交孤立！18国代表团预计将出席德黑兰峰会-市场参考 - 金十数据",
@@ -1053,6 +1305,13 @@
    "q": "Warsh OR Bessent OR Lutnick OR Greer to "
   },
   {
+   "title": "U.S. Secretary of State: \"Trump is not eager to meet Kim Jong Un\" (Updated) - 아시아경제",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FS3k5XzVjN0pFUzJyeTJNNmI1WWpiY2xHYkp5cC05bHBaYjB0M3laV0pOSFNtby1mcDg0UTlrQlhHNmRURXVyaE55dHFzWUt3VHU0QWJrRXpGN1o4ZFQ0Vm9vT3g?oc=5",
+   "d": "2026-12-02",
+   "first_seen": "2026-12-04",
+   "q": "Trump will travel OR visit OR meet OR at"
+  },
+  {
    "title": "Trump’s planned TSMC Phoenix visit on Dec. 4, 2026 - NeoTeo",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9iZzNxN2lXWjFORGdkbW5TdGtHMFQzZFA4SmhMb2F4NjU0ZFF1X3l1LWlmcEJvNk0zc18yUWNxblViQjMyRG5abk9Bck1qYlV3eGtvMFQ4S1ZMVlpDT1ZldU9FVDlocExEeHk1NFBEdW5OcTh2S0tXWjdLS1BkQQ?oc=5",
    "d": "2026-12-02",
@@ -1198,6 +1457,13 @@
    "d": "2026-12-02",
    "first_seen": "2026-12-02",
    "q": "Trump to deliver speech OR address OR ke"
+  },
+  {
+   "title": "Rubio: Trump Is Willing to Meet Kim Jong Un, but Not Eager; No Meeting Is Scheduled - 파이낸셜뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBkbWZ1b3RsVW5wUFZYYW16WHZfZXNpN0pvQnpYLWhXeVlqeDF1YUhUM0pMdDIyZl9HalBWb3Yyc19STl9SbU5BWEx6TDJHWndyUkJVUjIyR24?oc=5",
+   "d": "2026-12-02",
+   "first_seen": "2026-12-04",
+   "q": "Trump will travel OR visit OR meet OR at"
   },
   {
    "title": "Rubio says Trump 'not desperate' to meet N. Korea's Kim, no meeting scheduled - Yonhap News Agency",
@@ -1494,6 +1760,13 @@
    "q": "Warsh OR Bessent OR Lutnick OR Greer to "
   },
   {
+   "title": "Commerce Secretary Howard Lutnick will testify about Nvidia - NBC News",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUFpRWHFEMFBYQk4wUExSTjJ0N01PQU9OSUVGRE53VjYzMHQ2MjFLN1plR0g5Y2NFRjNaVDRRZW1aU3NzaFVIQ2NWY0ZhaDlQTEh6SWxNYzcxZmVlMUZZQlNBV2NwUV9zdHNmY3haRW53R0xWMl9xNTJLT1FiRkd2R2g5ejFmNVNtX3lfaGp1SU1WRnRWODRaeENmOHdfYjlsMTFneG5CSHN5NENtS2tPZWw3WDh2YUwyUThmZ1lsVk93R2pWX1BZeF9WSGNCUQ?oc=5",
+   "d": "2026-12-02",
+   "first_seen": "2026-12-04",
+   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
+  },
+  {
    "title": "Commerce Secretary Howard Lutnick to testify before Senate Banking Committee - NewsBytes",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcXpMdmJLblJ2RHlFeFZDd2dCc3cxcjVQM0VtNTZXdGVmZUowN0hTZ3JGQXQwWlJ1TDVIRFJBb0dyZnZzZ0VNMnhxbnJ3aUdOSlg5WEZKQVo3bGhhUWE3b0tQWkdSYzZqOTlyZkpWamdzRllzVDk2cmVKNFlQaVZHMkloTjY0dlJKYTkyWl9IMWxpMThFWnIxdmtrbFltdEVjb1lna1RtaVRockhVVWh5Z3VBeEFST083Y2JaNDNn?oc=5",
    "d": "2026-12-02",
@@ -1646,6 +1919,13 @@
    "d": "2026-12-01",
    "first_seen": "2026-12-03",
    "q": "金十数据 将于 举行 会谈 OR 听证会 OR 峰会"
+  },
+  {
+   "title": "美国总统特朗普与俄罗斯总统普京预计在APEC期间单独会晤 - VOV World",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPd3UwdXFHV0g5QlZSOGlxU3RDTVBiRDhoVzVvNWZNRVZmczJlbnVxbF90dlA0ZmFZTnBzVkEtVlhkLXFBSV9mYmRTcTQ2V29wY254SzZtREtOOU1uM0dSaEFad2RlXzg1bXZwQ25IckJHT1VLRC1Nd1ZVaW1oajViM3RxLUpDLTg0ZVhOZUpzVl92NzE2djV0UjUyS3c1VHlKdXMxTjZ0NHVBRW1YbV94eHZScVFFOWpm?oc=5",
+   "d": "2026-12-01",
+   "first_seen": "2026-12-04",
+   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
   },
   {
    "title": "特朗普将于周二在白宫椭圆形办公室会见阿塞拜疆总统 - 新浪网",
@@ -1848,6 +2128,13 @@
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdTR4SzY1ODZuZjZQbm1XZlZNSUllV2RrX2VvQ3JSRW9ETmJqajk1Z2FtQWctMENvMnE1cVpLRGhFbVU0a1o0bEhmS1d3Mlp6LWVrYlVEcFJMMURIZE4wcmYwdkZPZW4wNUY1SWZ4dnRMMERoUXlMUEs5YzJLYkZlM0tkMVVpbnU3NnNiRU94bGI0bU9PYzZKX1ZvMXhwMHZXZGd0dURqX3hNVXhpN0psT3NWa0JRc3dGTG1lVXNTOEE?oc=5",
    "d": "2026-12-01",
    "first_seen": "2026-12-01",
+   "q": "Trump will travel OR visit OR meet OR at"
+  },
+  {
+   "title": "North Korea: Kim Jong-un in no rush to meet Trump as he deepens ties with Beijing - Brisbane Times",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRmZxdmxiUU4zRnpJU19oYUtaN1JSVDM2NGxMMUgtc3M1T0Ewc2pnVW1xVGdYbW8zSjdZeXc1YlhyOHRBOGV6QkhpRUp3UlVnN0lyUGVVVkFVdjc3a01GS0M5a1NxR1kxQkczUFMyWVhxOENKUGhfQ0FfTjhJZTVzcEFvTTdBRkFtN1RXZ3pfQ09CbXJiY2FJMjFMa0xubzNMVDQ3MHd3VU5MdDJWYktZN04tSS1LVTlENmE1TlFOOThKcUNxYWZpUE92WmZZQQ?oc=5",
+   "d": "2026-12-01",
+   "first_seen": "2026-12-04",
    "q": "Trump will travel OR visit OR meet OR at"
   },
   {
@@ -2514,293 +2801,6 @@
    "d": "2026-11-30",
    "first_seen": "2026-11-30",
    "q": "Xi Jinping OR Putin OR Zelensky to meet "
-  },
-  {
-   "title": "Kim Jong Un to make first state visit to China as Beijing rolls out top-level welcome - شبكة تواصل الإخبارية",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aSWRQX2wtX3RFMDRJRkVGWm5zTXR1SG8wbVFGc083OGJXZ1E5UmdMUGctV1ROZ3FkR0lUMGtSM0l0MHFnVi1jblhBWm1PQTVIVmZz?oc=5",
-   "d": "2026-11-30",
-   "first_seen": "2026-11-30",
-   "q": "peace talks OR trade talks OR ceasefire "
-  },
-  {
-   "title": "Kim Jong Un to Visit China: What We Know About the Planned State Trip - Around Prague",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeTlDYmlKcThMa2hwbzJTT0ZRRkJjZUVkQkM1eDlsYzIxRkFLVTRiUmFHS2hXRTRyYkZ2V1RLdjR0clhvOEVGUEJlVVBwZTNRYk5kVXJ5OW5nTHYtRkoxX1liUkU5QWRPcngzNDd6Y0VoTE1JQXZDY3puTWxsZkJJTWRZWElJczdrMjVxZmJIX25CaHlTUk9SNzQyZUUtWkQ2RGI2a3BaUjJJdw?oc=5",
-   "d": "2026-11-30",
-   "first_seen": "2026-11-30",
-   "q": "Xi Jinping OR Putin OR Zelensky to meet "
-  },
-  {
-   "title": "Kim Jong Un to Visit China for Talks with Xi Jinping - UG Diplomat",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdGt6WlZMZ0RyUS0zaG5ld2M5RW4xdEltTEdLNUt4dU1zdEQ1c0ZlYjVXZHE5TWpfbjYwaXlJbDdmaHZ5T2dhTGptc2dvNjVFdGFDcnNyd25hdVhMVmhLa0hnd2YwM0N0STNTVThkS00teGJuQ2k4TXZGSVNOU0lHWXVn?oc=5",
-   "d": "2026-11-30",
-   "first_seen": "2026-11-30",
-   "q": "Xi Jinping OR Putin OR Zelensky to meet "
-  },
-  {
-   "title": "Kim Jong Un to Visit China at Xi Jinping’s Invitation, State Media Reports - Aviamost",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMTZ1YmRYX3A2NGI5a2Q1ZEhKeDdnOG1VZUswNlJhUUk1RlI3RU5QX0NXZlpYWmVkcE93dUlWSkpGbzFicWFaV2tocUozYlhjdDhiU0ZBcjlRN1pSUGw5OU5BaFhreWc1TW00dl9oUTJTTWZiVnZxMUNuSDRpY3I0bWJxNmtOU3BVT2UzZjZ1eG82RlVIaENKTA?oc=5",
-   "d": "2026-11-30",
-   "first_seen": "2026-11-30",
-   "q": "Xi Jinping OR Putin OR Zelensky to meet "
-  },
-  {
-   "title": "Kim Jong Un to Visit China Soon at Xi Jinping's Invitation to Strengthen Ties - Open Magazine",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdF9ma3Z1bjE2Mi1hNmdsZFVwbWVMc1J6VGhtQTZDSzRnakpzSURJTmNDdGNxVFdqaEJHaG5VbWh6dUVTOXpzX3l2Qm9TVzRpWlhULWR2NWI3WTdiUmJ5RDIxYmZyQldaS3NHQWUwQW9LVjdpUWducDM3Y1RxMGFjdXlCekFMQWx5d3ZFcDNpV2RSSHpjdGc?oc=5",
-   "d": "2026-11-30",
-   "first_seen": "2026-11-30",
-   "q": "Xi Jinping OR Putin OR Zelensky to meet "
-  },
-  {
-   "title": "Kim Jong Un invited to visit China - The Jerusalem Post",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51UHJXTXJZdE92RHlnSUcwcHNOQ2FMczExcC1RbU8xUkZrSmxYQXdXazR2T2VrODlTWGF0d09JcGZVNW5LYkZMcVZEU3c4LUtlbnpOM2xFVzVrMllycVlB?oc=5",
-   "d": "2026-11-30",
-   "first_seen": "2026-11-30",
-   "q": "Xi Jinping OR Putin OR Zelensky to meet "
-  },
-  {
-   "title": "Kim Jong Un To Visit China As Xi Strengthens Ties With North Korea - TVC News",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTWNaVU9WUHBzaGxLSG80d1UybDh5QkxGSTRxN0kycU9TV0lOR3M1ZXpwaFBMSFd5UUkxWjJpYWtEdmt0WnBnTFNGYkNfTUtNUTg3Y185RTN4endLRWQ5Z2FOTmplZ2cwU1JGNVVzV2dBUGpIelR5c1BkNkIzRHVIU3R1ang5Z2pUaXlGMzRNb3M3RnY5?oc=5",
-   "d": "2026-11-30",
-   "first_seen": "2026-11-30",
-   "q": "Xi Jinping OR Putin OR Zelensky to meet "
-  },
-  {
-   "title": "Kim Jong Un Heads to China as Trump's Offers to Meet Him Go Unanswered | The Daily Letter - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1lbThwX0lqZWRvNzZzVndySlpkQWNEZkw3Mkhrb3p2cjZCRDB3Z1Y5TlN5N0U0ajB2ZjN3?oc=5",
-   "d": "2026-11-30",
-   "first_seen": "2026-11-30",
-   "q": "Trump will travel OR visit OR meet OR at"
-  },
-  {
-   "title": "Democrats to Call Trump Cabinet to Testify in 2027 - Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORnRFMWwxZkFTRExLQXg5aURnOVQ1c1FFU2pIblY3alFFbjVEQXc3dVUzT2tuSmt4ZmpqbWRuTmdISkFBLUU5OVhlM3dpTl9VSEhLTEt6YV9IRERUR0RmLS1rVjZvbkpYaTlQQzdUb2NBSTFQOHRnNlctVkN2V2NOWWlPdlZiOFNfaVczSHpB?oc=5",
-   "d": "2026-11-30",
-   "first_seen": "2026-11-30",
-   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
-  },
-  {
-   "title": "China’s Xi Jinping to host North Korea’s Kim Jong Un in state visit - NPR",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1GY01NQjY4Y1c5R0haUGIwU1pHNi1pSEFKeXNjVUM2dWpvbWdwLU04Y0piWWRaUUpBWlp6WXhXUGRhd0xhZUM5amFPdWhsRzNqN3VjTjI4d2tMMXlZQ2lGcV8zLWRObmtiM3FFQ092WDRZQmF0YVh2WUpRU1k?oc=5",
-   "d": "2026-11-30",
-   "first_seen": "2026-12-01",
-   "q": "Xi Jinping OR Putin OR Zelensky to meet "
-  },
-  {
-   "title": "China’s Xi Jinping to host North Korea’s Kim Jong Un in state visit - CFJC Today Kamloops",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWnY4aWM4ZnRvZWtOaTdhNFE1OG5QeUkzMnlVTXVPaFBNVjdzSGkxR2tydHFfYWdIWkhVVGszbWVDNTRuTUZvWHdVTWRRMTJKVzljRUVuam1QUUd6ZFhrMlBLTVpPc2NOd3RWa1VPUUR1Zk01UUtKMHNrQUxMZ19sSW1CSjZDN1h5SDlEelRPYnhja0pNNnBneG02NWlNRk41ZmVydw?oc=5",
-   "d": "2026-11-30",
-   "first_seen": "2026-11-30",
-   "q": "Xi Jinping OR Putin OR Zelensky to meet "
-  },
-  {
-   "title": "China's Xi Jinping will host North Korea's Kim Jong Un in state visit - The Week",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdWFBOUJPaExFVEhkZTRhV05fX3pzdjRXQzVIdF9nOEVhcW92TVJ6R1I3QVQ1UUozLW9qcEVoWlp6MVdJdklHN2kxRVQ3czhFSEE4QlIzUElwWmx6T0JQV19URC1tZzVKVzYwVV9OcEZXSF9YNkZ1M2JZUkpvcU1SQWJuRlNWSTRBSkNqcThJaE5uRlZldVFwcUhIcUNtVmxSOEhxUnoxVnZWVllOX3RFbG4tajRINWVUX1NIMDRtWjVZNDdock4tZXRnbkFMQ3VQd0tRYjlR0gHWAUFVX3lxTE51YUE5Qk9oTEVUSGRlNGFXTl9fenN2NFdDNUh0X2c4RWFxb3ZNUnpHUjdBVDVRSjMtb2pwRWhaWnoxV0l2SUc3aTFFVDdzOEVIQThCUjNQSXBabHpPQlBXX1RELW1nNUpXNjBVX05wRldIX1g2RnUzYllSSm9xTVJBYm5GU1ZJNEFKQ2pxOEloTm5GVmV1UXBxSEhxQ21WbFI4SHFSejFWdlZWWU5fdEVsbi1qNEg1ZVRfU0gwNG1aNVk0N2hyTi1ldGduQUxDdVB3S1FiOVE?oc=5",
-   "d": "2026-11-30",
-   "first_seen": "2026-12-01",
-   "q": "Xi Jinping OR Putin OR Zelensky to meet "
-  },
-  {
-   "title": "Azerbaijan to Host Next Round of Armenia Peace Initiative Talks - Caspian Post",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeU5uajI4U0VhN0EwaTdfdFdibFc2bFFPeE5rcmxsdjlZd3AwZDdyNHh6ME56Vm5TdFpjQlppSTgwcDNhZTc5QVRKZlZPWDRuMmVfTUdZVkVkLXpPaS11eGgzMjE3OUwta3JMcFFXOGdNZEhRVXZNRWYyRHNqRllWVzVFY20wMEVpZi1TNjVvV0RMNVdwelNNNXlRVWoyYlE?oc=5",
-   "d": "2026-11-30",
-   "first_seen": "2026-11-30",
-   "q": "peace talks OR trade talks OR ceasefire "
-  },
-  {
-   "title": "黄仁勋本周将出席国会听证会：英伟达股价面临怎样的影响？ - TradingKey",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMW95cGIxdFpZc1o1TUNlczZrOFJMS29STUVFWi1CTjhFQ21qd250VlV3SFVMM2lrWDkyNWZZSVlEQkxDc0o1U2ZzOExVRG82SjRUSlpmemMycU5BVVctcG5Ca0hpVHFCTHZmeDE4R0wtT3hldFEwdXFZejZhS1pkYm9Vb1VMSXN1UFozZWdGN24xeGhOaGVZV21kdlR2VlNXNl93RjlOaVB4OHI4N3hVZHpGWGwwMzJiTWM4eXNOcFBIOWpfV3NQNXY3Snh0a0pibmJF?oc=5",
-   "d": "2026-11-29",
-   "first_seen": "2026-11-30",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "黃仁勳復職首秀喊卡？料缺席輝達GTC演說 將迎戰「國會拷問」 - 中天新聞網",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBGY25CNUN4NXZ1d2NXakh2eXpqRmVLZll1MGhraVhUZTlkUHhVaUIyTXptejdhN0w1X0ZZZ0NhVEJpb3dJSWIybVoyWGNxVG5nMnpB?oc=5",
-   "d": "2026-11-29",
-   "first_seen": "2026-11-30",
-   "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
-  },
-  {
-   "title": "黃仁勳將赴國會聽證，他會怎麼回應輝達的國安疑慮？本週投資人得留意這3件事 - 財訊",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15WEtXOWxKdnduRUNKaXE4aGN0enBqd0tPSlR1Q0dwc0U2ZDU5NHVCT3JrclRBSks2ajM2WUNUUkd6eFZqR1BWSUJGa251VUtSTjJmRzFST3lGZ0RaZm03ZW9HX2VYbzhaV3dEcjlrX1Fua1p4Q1JTODZMYw?oc=5",
-   "d": "2026-11-29",
-   "first_seen": "2026-11-29",
-   "q": "川普 OR 特朗普 動工 OR 动工 OR 剪綵 OR 剪彩 OR 出席 台積電"
-  },
-  {
-   "title": "金正恩傳12月初訪中再會習近平 李在明正面看待：中朝峰會值得期待 - TVBS新聞",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1zMWZwRDRMVmY3SlhaSXB6MU04dTRqR25ra3pOeG13dDBYQ3hrdWdHQ2F1enlTaG1yV3hEU3ZDVDkxV25Zbjd2R3ViWUIyRFE?oc=5",
-   "d": "2026-11-29",
-   "first_seen": "2026-11-29",
-   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
-  },
-  {
-   "title": "金正恩傳12月上旬訪中會晤習近平！ 丹東鐵路橋突架圍欄 酒店停訂 - VOCO News",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9nbnNPaVl5VExzTFlBWHZGeVRPcDFiZUpOTWVxcnRWX1JDSmRIZWk3YURLaWQwTDdOU3NkMTZnTjhRQldrTmFrMjMzdEE2N1RTQ3pJZW9nYWIzZDl6RUhPbzBMWm5BcEhJRV8xR1BzUXI1ejJzRHc4?oc=5",
-   "d": "2026-11-29",
-   "first_seen": "2026-11-29",
-   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
-  },
-  {
-   "title": "第十届数字地球峰会在墨尔本举办 下届移师加纳 - www.itsdw.cn",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Jd0V1WDh0NEFYX0NzdXBEekN5dVR2RGZvcDBKTGh5YlRRM3prN2ZxVHZpYTRmR1VRWUN4ZkNrU0dpNmxnVnlyTEV5b2g?oc=5",
-   "d": "2026-11-29",
-   "first_seen": "2026-11-30",
-   "q": "金十数据 将于 举行 会谈 OR 听证会 OR 峰会"
-  },
-  {
-   "title": "澤倫斯基曾預計北韓再派3萬至5萬援軍赴俄，但平壤至今按兵不動是為何？ - DW.com",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPd1BRZzVVcnRjZVNKWi1VZ2xYQmxUSEpfd2l1SFI2YktPZXVnZzhHRFBJMW9MY3F3clVUSVBac3czUmUwOGZpbFVPcWtRLWpfT19BT0c5c0VVNVliRzloS0x0djhkQy1iRTJPNDVDaEhMNFdjcWFwMG9aUHI5QWZTZTdPY1NLR1RVMHBYLWtEcHlZamllaGdMZkZYRWd5SDZyUWl3NDQ5WVRETGlQaE0tM1ZNUk5sZlI0WkVIbXN4NFRhRlRPejFHTWZwckM3SVFGNG1iek5SN3ZCb3F0Ynp4M3FrMHlIWENSQi1fZVBUMDB5TDJKSVVjUnRVb1ZvaEtoVWUxQdIBhAJBVV95cUxPd1BRZzVVcnRjZVNKWi1VZ2xYQmxUSEpfd2l1SFI2YktPZXVnZzhHRFBJMW9MY3F3clVUSVBac3czUmUwOGZpbFVPcWtRLWpfT19BT0c5c0VVNVliRzloS0x0djhkQy1iRTJPNDVDaEhMNFdjcWFwMG9aUHI5QWZTZTdPY1NLR1RVMHBYLWtEcHlZamllaGdMZkZYRWd5SDZyUWl3NDQ5WVRETGlQaE0tM1ZNUk5sZlI0WkVIbXN4NFRhRlRPejFHTWZwckM3SVFGNG1iek5SN3ZCb3F0Ynp4M3FrMHlIWENSQi1fZVBUMDB5TDJKSVVjUnRVb1ZvaEtoVWUxQQ?oc=5",
-   "d": "2026-11-29",
-   "first_seen": "2026-11-29",
-   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
-  },
-  {
-   "title": "澤倫斯基曾預計北韓再派3萬至5萬援軍赴俄，但平壤至今按兵不動是為何？ - DW.com",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNU3NlZ0RXNnU1ak1LRWpUaVc2REhpak1zNlJqZnBvNGVuMy1wRUNwMWN3OXE1cmZoellvNzVTSkhWa2QwNDUtalE0V0hlMUtKYWNMLUc2MW9vZXUxR1ZrTGFQSlBIYlIwZDBmTjhHRnZ0TjV4cWxrWjZFUGVyQ3JtS0JsZld0TGRBZmxFTVh2Y1JvLTdBMDdmdFhCbm5KZlRocVc3TzE4RmJOTTVReHhSSEpEYlNVajdXbXAwYUhTTmphLUtfTTBUQXVQNjZNUEJlSEFvMXFTNFdEclR0TURkdjNOLXkycUVkZmN3UjF4ZUx1MWIzWUtiSDExSXZBOVpNLWp2etIBhAJBVV95cUxPd1BRZzVVcnRjZVNKWi1VZ2xYQmxUSEpfd2l1SFI2YktPZXVnZzhHRFBJMW9MY3F3clVUSVBac3czUmUwOGZpbFVPcWtRLWpfT19BT0c5c0VVNVliRzloS0x0djhkQy1iRTJPNDVDaEhMNFdjcWFwMG9aUHI5QWZTZTdPY1NLR1RVMHBYLWtEcHlZamllaGdMZkZYRWd5SDZyUWl3NDQ5WVRETGlQaE0tM1ZNUk5sZlI0WkVIbXN4NFRhRlRPejFHTWZwckM3SVFGNG1iek5SN3ZCb3F0Ynp4M3FrMHlIWENSQi1fZVBUMDB5TDJKSVVjUnRVb1ZvaEtoVWUxQQ?oc=5",
-   "d": "2026-11-29",
-   "first_seen": "2026-11-30",
-   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
-  },
-  {
-   "title": "日媒：金正恩或12 月訪華會晤習近平並將訪問中國多個城市 - 巴士的報",
-   "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNQ01aUTZsQkVyTWc0UVBlOU5WVFNEQ1p2Y3BZT2ZISVRuVlk3T3BobDlBUHBGLVZCUldGd1JtdGNSVldMdlJLV0ZvT2pKOGVScVVVTF9sV3c3Qlh6YkJUNDBEc2k4N1E0SmNDdmNLZkY2TGV6Vlg3a01QcXB0QnlaMkNMUDdSWW1MeGFWOHRvdk5yMTlyaDl3aVNqa2w4NDgwU2NJQVNyUHVhRUh3djlXbEZWLWlyY093dHBSSVhBdjJncTBGd3I4Tm9IMm5qekg2VnZjRm5PX0dBRVBpS0pweHlxRjhMSk1TZXFwVjNLYXpTZ1otNVExYUktTmllaUpaQXFINUJjRFNEMmZkVkRmX2ZLbVdySjdIYkh6UmdVQmE4OS1LY2VzWmZnT2VZQVdueDZ3SXJ6eGtob2FhNG55N1BUSWRtQS1OeUJ0VU5TX1NMbzRIRmF2N09jZFFFYk1Pak9OTFdR?oc=5",
-   "d": "2026-11-29",
-   "first_seen": "2026-11-29",
-   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
-  },
-  {
-   "title": "左右AI交易！国会听证会和英伟达GTC大会在“同一天”，黄仁勋下周如何亮相？ - 富途牛牛",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMWNyQ3l1X0VDRFV0cEtvRUxUNDlibVk5SjRWWWQzcF9mUkpVMkpGMk5US1k2YUh0aXhUdWFHaGo0SzFVYWwwOTB2enVIamctOGxsZlgzZmtybTJjVDgwNXRFU2NvOS1TMno2MjV1MU85Yjh5ZGlPQ3pFamFvQlBFbG9wLUNiTlU3bEczV2xCb3RQY2tZNUU5R2RPRm9TWTRl?oc=5",
-   "d": "2026-11-29",
-   "first_seen": "2026-11-30",
-   "q": "金十数据 将于 举行 会谈 OR 听证会 OR 峰会"
-  },
-  {
-   "title": "在美国总统唐纳德·特朗普的帮助下回到经营一线的英伟达首席执行官(CEO)詹森·黄本周将在美国国会接受回归正当性的考验。 英伟达理事会虽然认为黄CEO的复出对美国国家安全没有威胁,但巧合的是,在听证会前.. - 매일경제",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1zT3poLXdiWmlmRWpMMlZhTkNlbWZ3Y1gtaFVMVDRYa2Fka3pRVjR0eGhTWEJrS0Vvcll3ZER5RmZNa2RlOVlKVkpzMzZUdG8?oc=5",
-   "d": "2026-11-29",
-   "first_seen": "2026-11-30",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "九合一大選落幕台股怎麼走？ 法人：黃仁勳聽證會以及川普出席台積電亞利桑那州成關鍵 - 知新聞",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wdGNNVFVqaERTck5wQmVZOC1uWk5BNmVqbUxmQWZ1NHlFc2Naaldhc2hRYUk5bVRSVkVaY0dkeFlfS2I0SlVfMzVINUJRaktNYTk0cW9vWWdLUEJKUWJIYmw3amFqZjR5WGt3TVZBbw?oc=5",
-   "d": "2026-11-29",
-   "first_seen": "2026-11-29",
-   "q": "川普 OR 特朗普 動工 OR 动工 OR 剪綵 OR 剪彩 OR 出席 台積電"
-  },
-  {
-   "title": "下周重磅日程：美非农、黄仁勋听证会、特斯拉股东大会、亚马逊与英伟达AI大会 - 华尔街见闻",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5vbTdHWEE4TC1Yb0kxeGZzV0d6R2VSWXlyb1BjRzZYZHhNQkFiWldOaXhKZFgtYWx3dEZ0bU1WUE93YzhnTDFfaXR0Y2Nta25XUmhN?oc=5",
-   "d": "2026-11-29",
-   "first_seen": "2026-11-29",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "一周前瞻：黄仁勋出席国会听证会，英伟达GTC华盛顿与AWS大会登场，美国11月非农压轴 - TradingKey",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSS1uZjU5clU5QzU5VmFZb1hBNjduejVpaDZ0ZTJ2ZEQzR2Mxc1RaeUlGcEdPcTc4NHFOa1V6c1p4Y3U5WERjdktCM2hKcHNSb1duZ0FzS1BHOWlCU1p4Y2ZfT1VfdnNCa2RmclRjNFFWUlJpeXBhRXJxMFo2OTQ3M2thdkRNNnFDbExnWlJmZjR6bzFTdHVlUzhBb1VBTnR1ZmYxaTlPaThQUGVueTdfc1Noa1d6STFEVkFVWkVEdFg3R2ZTT09TYldGNnFpUU1YSktYUGV3?oc=5",
-   "d": "2026-11-29",
-   "first_seen": "2026-11-29",
-   "q": "金十数据 将于 举行 会谈 OR 听证会 OR 峰会"
-  },
-  {
-   "title": "Trump’s Arizona visit to TSMC is set for Dec. 4 - NeoTeo",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yY3ZRcG4xNFlyLUQ0WlZQUDg3eXlUQ0FjQVZoNk50V0l5bG83TTVBOUphb2VmNjVWNk82WG0xTzgweFU5NFBzZ3JGeVVsMmxqN0VrY3h0dEY5dDNKd3hHSWc0dm8weHhERk9lVl9IY1NMQ2Y5YmM0MFN3a1B5d1E?oc=5",
-   "d": "2026-11-29",
-   "first_seen": "2026-11-29",
-   "q": "Trump groundbreaking OR ceremony OR fact"
-  },
-  {
-   "title": "Trump to visit groundbreaking for semiconductor manufacturer that supplies Nvidia: Reports - WATE 6 On Your Side",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWFNpaG9JUkw0RVp3SFM1RWd4dC1NcE01TVUtRkpfczU1YmFvUE5pOXJVaUV5Z0JFeGxWMjZNVFFNYkxTV1NiVk8zT3Q5NUxMQUM1Mk1fLUUyR29VRFpqZ2hSZDlxYU1YWUJ2Q2JWTU9kbVBmVTJYX1A5SDBJM193SHlOdVBMQ25oUVVnMjdiVnNpTTQ0MzBPYU5rZHN3RG80dFZCZUxPZWRIQjVPVnBLaTdyX1VHa3d3aWZFd04xWXdQZzTSAcgBQVVfeXFMTno2am92S1BMVGVmbHNoeHM5aXVJY0NscWNScVVFN3gwWUs1SXFtTVppSm9WUGpWLThDUWZMVC04dGtGbUxvaE9kaHZNeEpCZG53djJOdzRCNEVkZUxsQ2xsSko4ZVItenZFOUlabHJfdUhNYjVQTFFDWEVmU3hVNEhiRllKZUZtNG95Q1pUUnl5dW56ejRoc21zT1EwUTJYU0pjckZhSGhCSU8tTTRZeXBpMVl3QmlPbVQ5YWxfd3ZnU3RmVm5NeVk?oc=5",
-   "d": "2026-11-29",
-   "first_seen": "2026-12-01",
-   "q": "Trump groundbreaking OR ceremony OR fact"
-  },
-  {
-   "title": "Trump to visit groundbreaking for semiconductor manufacturer that supplies Nvidia: Reports - WATE 6 On Your Side",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWFNpaG9JUkw0RVp3SFM1RWd4dC1NcE01TVUtRkpfczU1YmFvUE5pOXJVaUV5Z0JFeGxWMjZNVFFNYkxTV1NiVk8zT3Q5NUxMQUM1Mk1fLUUyR29VRFpqZ2hSZDlxYU1YWUJ2Q2JWTU9kbVBmVTJYX1A5SDBJM193SHlOdVBMQ25oUVVnMjdiVnNpTTQ0MzBPYU5rZHN3RG80dFZCZUxPZWRIQjVPVnBLaTdyX1VHa3d3aWZFd04xWXdQZzQ?oc=5",
-   "d": "2026-11-29",
-   "first_seen": "2026-12-01",
-   "q": "Trump groundbreaking OR ceremony OR fact"
-  },
-  {
-   "title": "Trump to visit groundbreaking for semiconductor manufacturer that supplies Nvidia: Reports - BorderReport",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNE1LSU9WRXMxQmxNMnlTanRzaGE2cUFIWTROQ2FVYXhMZTRmSW14dC1hSkd3WFpyWW9zTEwtb2JwU1R4MkVhZV9McldRMHZVcnNPbE5YOXk5Q3ZqRTNoNzJHSkhSRHdZQ0RUeU8wN21FVDY3WGpiLXhBNF84QVJ0clBCQU1HTnREZUtqVExxWjhkdkRmenJEUnJXdUM3UklfMTFwb2hKTnR5SG5CRnRzYWcxSGZOLUJ4cEEwMTc1akkzVUhPTW5RWFhIcWNLdmZ5S21Rb0EzSlZkQ0U3Mml0QnQyd3p4UjhBWFhjRGdRSdIB9AFBVV95cUxQN0tTSXFWcndNb3lYX0FrdWVGX21NeDA4OVB5LTNld2phMnFMN2xqX0JYMDBwR2RaV2ZKMEV0Y29LUURIMDhWb2lyLVM0LW1ET0xZZEhGQ19BQV9GZjg5cVBRWFhVX3pxakg2THVuQTZjZFRYQy1ZR052QkRrSnhNM0VkLXhyYjJSRXhIRmpWd2NTZFNBRUpsSTlyM0RCRFY1eC1EWnlMS1plWlBRUEFzMENVeXpvLVpNWkkxVWZrbXAxcjQ4Ykl2ZGtTWTF4N1dNYkZDc1hyVzE5OUlaWURBRHB3SWtrMElrQ2tiUmk4YmE4MmM3?oc=5",
-   "d": "2026-11-29",
-   "first_seen": "2026-11-30",
-   "q": "Trump to deliver speech OR address OR ke"
-  },
-  {
-   "title": "Trump to meet Xi, Putin in China for nuclear arms talks; Ukraine off agenda - Todayville",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWF94ZDlBV0JTdlRFa0ozYklzTm1ZTFpFTUk5d2dnc3ZtSHpYc3VYWWF6QkRESTNkLXNieGtmOVBDQXhpVTdFX05zeHlkQmxsWEFWaWRCLUhBUW9Id2p3Yk1pWUtMaGxKRFBuOGt4a0VzWHRIdG1zQVdiQmNTckotTWFiUWZDR1FnbEc1bEt0Z0pyYUU5Sm1zeHVfQ25CWHR1V3RQV1gtblkyRFkzbXc?oc=5",
-   "d": "2026-11-29",
-   "first_seen": "2026-11-29",
-   "q": "Xi Jinping OR Putin OR Zelensky to meet "
-  },
-  {
-   "title": "Trump to break ground on massive TSMC expansion in Arizona to Bolster US chipmaking push - The News International",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTVJYZF84WWQ3MDFkLWdvRVlaMTJwOGlPYnFta294TVlMTXBkakY2aXN2bDlBZHFLVGJHRmwxdjF4el9EN0llUVA2Q0ltQmYtVXo1dG9SdzdyNUpFR01QSXozVWFoR0lKT0RvYmNFSnRhWjdZQ3JxN0xWM185RFBfVTdKTmh2RG1lZ3djZmtUN2dhNnBiM3J6V2tHYU1JcG41TWRrbnh3WmtMd2dCN2hVdGV2dUJ5Rjd3QXRPdUk2bkRRN1lHbjJ5QU1R0gHGAUFVX3lxTE51d3lEZk9FY05fNS1XVFBxUWh2NGZJQzBFVjF0ZEh0OExzaGRaUlZQQzNMX0hMcW9CR0FJRUVmX1Bqejl2NUE1WV96cjlsQTMzcFFmenlCNHpKd2lja3BlYllvdkFHRF94Q1NFYlVvdjQ1U3I1dW9qMVFvQnVpcUhxcDZWcThzTTRsZmludmZFM2gxZHBkYUhHbFNaVUdLRlFjOE5DbHkwbFNDc3p6RlNORWxsY18zZDBHTDg3MXFnbDM3N2hnZw?oc=5",
-   "d": "2026-11-29",
-   "first_seen": "2026-11-29",
-   "q": "Trump groundbreaking OR ceremony OR fact"
-  },
-  {
-   "title": "Trump to break ground on massive Arizona chip plant expansion projected to generate 21,000 jobs - New York Post",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdXVEZzUzN1pHdG82YnhFZnlQUDVXUGtUcHRiU3JjUTRkcngyT19qNnh6QURWZGhHNXVWcFU0NnlKNGt6dUlqSzBJbmozVVYxMnhaMUVZdU5OaEdfNzAweGpuOHl2eUJUc0xsR2FGVkl0clI0eUVuTjJibVpDanVpenJqalhhWURDU3lWM2hsajcwNXEzODNQYUx1M3pQVjhSQWVXbkxWbXE3endpWFBqRlhhQ09FSE5mZ1oxYURJbXJtejdfWXhKdkQxbG1VdG8?oc=5",
-   "d": "2026-11-29",
-   "first_seen": "2026-11-29",
-   "q": "Trump to deliver speech OR address OR ke"
-  },
-  {
-   "title": "Trump to break ground on massive Arizona chip plant expansion projected to generate 21,000 jobs - New York Post",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPMkVxTzhsUF8wekh0VmNuYXRVQ0FTQlVhN3RkV2NXN3ZrU21Ud3VFaGFWYXhxZUlaaWNGdElxLUROaW5scDloRXBRQnpaRlg2T0k4SXhqTHUyUjRTSWdNaWtsT2ZZWk1ET1l1cGdBakJreTJTd2dsZ3l0TGN3R2FJVWRSUncwRXY2VVFxRnZpM2JBR1RMd2ZMbldHbGR2bS1NeFJobERtWVJJSzJRdllxOXB2dnUtOWc1ZEhHNk01SDJscFczLXVpOHhpN2FwX2d4aC1jTGUwSmdJRURHT1BXQ1FObDZROHVIOFNfc21IaVJ4MGJQWUU3ZUw0X043alVmSzg4cg?oc=5",
-   "d": "2026-11-29",
-   "first_seen": "2026-11-29",
-   "q": "Trump groundbreaking OR ceremony OR fact"
-  },
-  {
-   "title": "Trump to break ground on TSMC’s Arizona expansion, expected to generate 21,000 jobs - Times of Oman",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRXBCNHBzZ09CX0tHMF9QbExDX3BNN2VYdjBWOVF1QThzcWxUdUNSTlZHWk5JZHBQQUJDTF90RUFkRlZpbWJBQW9NUG1VdUQzbkx0MllPTjdNS0JjdFJEZU1Ia3J6Y2Zpd3pjSW9wazNFb3FIbHhiT3ZGTC1IR1AwbTRlRzhqdFNsblkyLWo5REZWdzZEbjBoM1lOQjFyV0ItM016MXdsSTJwdkRpdjFrMWUyV1JZcjJISi13?oc=5",
-   "d": "2026-11-29",
-   "first_seen": "2026-11-29",
-   "q": "Trump to deliver speech OR address OR ke"
-  },
-  {
-   "title": "Trump to break ground on TSMC’s Arizona expansion, expected to generate 21,000 jobs - Nepalnews.com",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNGdpcnVVS3l4Tkw2Q2Z2eFBJUEtDM0VkWk5HUlFwVGRXcGh1bXlVV2M0WDdPS0psclFQclQweGozNVhISDVxMnkyRXFHUFAwZEdyRnd4bjYxYk9PZ0dLMFRKM2ZlaElNMWxDanZaX1RSeUJYcGRSZjFuOE5XeUlOMFlXR1FaMVc5akEzQ1ppVkRxS3dZQkRHOERjMUFaNkU1d0RNRGNOX3p4T1M5MmNKMVNTRjlMZkZYRk1UR3NWMUhQOFNrRXc?oc=5",
-   "d": "2026-11-29",
-   "first_seen": "2026-11-29",
-   "q": "Trump to deliver speech OR address OR ke"
-  },
-  {
-   "title": "Trump to break ground on TSMC's Arizona expansion, expected to generate 21,000 jobs - Lokmat Times",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYzlVTmd6MWxfaG5RT05DdVpyY2hidXNNdU5GMHJ2ZkZNYVJaNmdvdTlBOC1ncmx3Zm1sTFJmaWF0Q1FaVXJXSXZIZmlDaV9xRXBOdzZOalBZaW85bEVzOE4xYjAxYVpUWko4UVVyUGJ1RXg4eEpRMlZFUmtCdWJfZjdzREpYS19ISmFrRkw1QzlYeWZhdUktdFhNU2hFZUREZUh2UVFuVmxhOUF0cGIwbWlNQ204eFJFMEJvUkhTaEtleXBMc0FWdW40QXfSAdIBQVVfeXFMT1pQUTdVaHQyTmp1VkpJQkhSVlBTbEhXNXNvTENjM3I3Z3QybU5rVHhCUDZFaUNrQ3A3cTR2a3N3NFVFY1ZIeV84MXFBRTlGa3VSXzVmaDI5OTlFc2lGdGcxU2FOUGd2ako5dHBQb1ZsNWpKUWp6cnRGTXp3dG05Ymg3QVQwVVpZUkNfZ3ZYWUpvdFhDb2xMSXNQd1B4VEJXT0pieE5HeWM3QWpUNlExaXAzNTlRaklnNmtScHltYUlFaWIxYUJmbU5MMzVaMTkzRWdn?oc=5",
-   "d": "2026-11-29",
-   "first_seen": "2026-11-29",
-   "q": "Trump groundbreaking OR ceremony OR fact"
-  },
-  {
-   "title": "Trump to Break Ground on TSMC’s Arizona Expansion, Expected to Generate 21,000 Jobs - Republic World",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYzRwTHpDcnVseE5WY2lNTGlRcGI0Q3BJb19ZblNqcHVJYzdZV0RieHJBa1JvX0Rod2Z2SVp5SEpBY0hpSTRraUlROVFhaFdLSFZTRU9ic19BN1FSRVVPZ0NsTk83TWFseExwaURtY1JNbTY5VTFjaTIwck1iWlVtUzZlZlJUdExnRWN6NnE5cC1uazlpM3RPNW5LeC1PUk1qS05qV2d4VnZ4c0d2SW56eFFyb2VhVTV4cmswYXVITVhFc3Y1Q1lWQnJQTFBaVTI0Qmt4cDA3V0lxdGPSAdsBQVVfeXFMT2M0cEx6Q3J1bHhOVmNpTUxpUXBiNENwSW9fWW5TanB1SWM3WVdEYnhyQWtSb19EaHdmdklaeUhKQWNIaUk0a2lJUTlRYWhXS0hWU0VPYnNfQTdRUkVVT2dDbE5PN01hbHhMcGlEbWNSTW02OVUxY2kyMHJNYlpVbVM2ZWZSVHRMZ0VjejZxOXAtbms5aTN0TzVuS3gtT1JNaktOaldneFZ2eHNHdkluenhRcm9lYVU1eHJrMGF1SE1YRXN2NUNZVkJyUExQWlUyNEJreHAwN1dJcXRj?oc=5",
-   "d": "2026-11-29",
-   "first_seen": "2026-11-29",
-   "q": "Trump groundbreaking OR ceremony OR fact"
-  },
-  {
-   "title": "Trump to Break Ground on TSMC’s Arizona Expansion, Expected to Generate 21,000 Jobs - Republic World",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdFpKQWpUSWtvaU9oNUdEcjJCdDJONGZnVkdTZnJnSHZ2Vjd3ZEowMGc4Z2FuZHJOR2NvLXRpdVpIdENSWUowTUxZZ2FkRHNrTTBJaFgtWW1veGJKaGNnOEhIN28zOUFQMGh2alpqLW00cXd5VUdhZ1NGMElfM2dPTzdVTUtEcm5EWGk1MmF2SVZhZEJPRjNhOUZ1WUFIZ2xNaG9iSWIwVWZlb0hPTUFsOWtaamRFVUYwem1HYm1HVndVeFRXNDRaTjh3aVpIWFJyWmM1UEJB0gHbAUFVX3lxTE9jNHBMekNydWx4TlZjaU1MaVFwYjRDcElvX1luU2pwdUljN1lXRGJ4ckFrUm9fRGh3ZnZJWnlISkFjSGlJNGtpSVE5UWFoV0tIVlNFT2JzX0E3UVJFVU9nQ2xOTzdNYWx4THBpRG1jUk1tNjlVMWNpMjByTWJaVW1TNmVmUlR0TGdFY3o2cTlwLW5rOWkzdE81bkt4LU9STWpLTmpXZ3hWdnhzR3ZJbnp4UXJvZWFVNXhyazBhdUhNWEVzdjVDWVZCclBMUFpVMjRCa3hwMDdXSXF0Yw?oc=5",
-   "d": "2026-11-29",
-   "first_seen": "2026-11-30",
-   "q": "Trump to deliver speech OR address OR ke"
-  },
-  {
-   "title": "Trump to Break Ground on TSMC Phoenix Expansion - Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV2JsVFk5bWFzSDlQNXlEV1I1bUJDQkl2ZENDd0dvdXlTdXAwQ1JjSFpGWkRlaUl0VVpkRU1MVU5hRy1EVm80czhSeVVJNnZLQUtROHhjLU9ILW96M0k5ZkFWOU11ZmU2N2JOMElHdjBaU0l2UU0xQVpJLWxMUTluZTI0QW1JTnc0YTZkYjVzRXk4VWh5dU03c2xXWQ?oc=5",
-   "d": "2026-11-29",
-   "first_seen": "2026-11-29",
-   "q": "Trump groundbreaking OR ceremony OR fact"
   }
  ]
 }

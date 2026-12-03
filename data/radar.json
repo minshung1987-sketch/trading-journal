@@ -1,7 +1,28 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "note": "公司官方部落格 RSS 的標題粗篩，只是候選，確認過才加入行事曆",
  "items": [
+  {
+   "src": "Google AI",
+   "title": "Introducing mid-conversation instructions in the Gemini API",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "d": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "src": "Google AI",
+   "title": "The latest AI news we announced in November 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+   "d": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "src": "Google AI",
+   "title": "3 Gemini holiday trends — and prompts to try",
+   "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+   "d": "2026-12-03",
+   "first_seen": "2026-12-04"
+  },
   {
    "src": "NVIDIA",
    "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
