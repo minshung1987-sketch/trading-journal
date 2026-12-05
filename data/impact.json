@@ -1,5 +1,5 @@
 {
- "updated": "2026/12/05",
+ "updated": "2026/12/06",
  "years": 10,
  "base": {
   "tw": {
@@ -12,7 +12,7 @@
    "avg": 1.64,
    "top20": 2.56,
    "days": 2516,
-   "recent_avg": 1.95
+   "recent_avg": 1.96
   }
  },
  "types": {
