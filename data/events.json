@@ -1,5 +1,5 @@
 {
- "updated": "2026/12/07 02:57",
+ "updated": "2026/12/07 07:50",
  "events": [
   {
    "d": "2026-08-27",
@@ -5489,6 +5489,26 @@
    "u": "https://investingnews.com/synopsys-announces-earnings-release-date-for-fourth-quarter-and-fiscal-year-2026/",
    "n": "公司 11/5 新聞稿（經 PR Newswire 轉載，我只讀到搜尋摘要與轉載標題；公司 IR 網站與 Morningstar 對我的程式回 403，未硬闖）：12/8 週二收盤後公布，電話會議美西 14:00＝美東 17:00＝台灣 12/9 06:00。EDA 龍頭，對台灣 IC 設計與矽智財供應鏈（創意、世芯、智原等）有參考性；不屬費半成分股，依你的要求補收",
    "fs": "2026-12-05"
+  },
+  {
+   "d": "2026-12-10",
+   "c": "pol",
+   "t": "黃仁勳出席眾議院情報委員會閉門會議",
+   "pl": "美國國會眾議院情報委員會機密會議室（HPSCI）",
+   "st": "o",
+   "u": "https://aiweekly.co/alerts/nvidias-huang-to-testify-in-closed-house-intel-hearing-dec-10",
+   "n": "眾議院情報委員會主席 Crawford 的信函：黃仁勳 12/10 在委員會機密設施閉門作證，主題為輝達是否因外國間諜與惡意影響行動而使國安受風險；為他兩週內第三次赴國會（含 12/3 參院公開聽證）。來源為新聞轉載站（AI Weekly 轉述 CNBC），我沒有讀到國會官網；時間未公布",
+   "fs": "2026-12-07"
+  },
+  {
+   "d": "2026-12-17",
+   "c": "pol",
+   "t": "盧特尼克就輝達案接受參議院銀行委員會宣誓訪談",
+   "pl": "美國參議院銀行委員會",
+   "st": "o",
+   "u": "https://thenextweb.com/news/lutnick-nvidia-senate-banking-17-december-sworn-interview",
+   "n": "參議院銀行委員會 12/2 表示：商務部長盧特尼克 12/17 在宣誓下接受訪談（有逐字紀錄），取代原提議的 12/10 公開聽證；CNBC 稱為閉門，彭博稱委員會聲明未說明是否公開（媒體說法不一）；另有一家媒體寫 12/18，與 Axios、CNBC 等多數來源的 12/17 不符。來源為新聞轉載站（TNW），時間未公布",
+   "fs": "2026-12-07"
   },
   {
    "d": "2026-12-07",
