@@ -3,6 +3,20 @@
  "note": "Google 新聞標題粗篩，只是候選，確認過才加入行事曆",
  "items": [
   {
+   "title": "未獲邀G20峰會 澤倫斯基質疑川普對普丁態度 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tVG1fWFZrcE94bGVSN3lHLUtUSXIxWFBPc3Q5Mno3dTR1UUFQdDhtdkI3dTU1am5SQXN4RUdMSW9rQXprakhWNG9ueWtyUmZlRmsyNmRONktocmlITWQ3Xw?oc=5",
+   "d": "2026-12-07",
+   "first_seen": "2026-12-07",
+   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
+  },
+  {
+   "title": "中英對照讀新聞》Trump heads to Arizona next week for a high-stakes expansion of TSMC’s computer chip factories 川普下週將前往亞利桑那州，出席台積電晶片廠重大擴建計畫 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1qTEk4Nl9xNFpLa19CMUlLODJuUjkzOFQtYTZSQktoZXFXUzJlVWRQTm0yZFBrQXg1TFZaNlJBdkwteFM1T284MnNuZ0s5b1RGMnk0NkhlUEU2LW8x0gFiQVVfeXFMTVFyaHdJb1Y0SS13cXJyeWM4WU43QTNrSVpwS0pnYzlfNUNvLVdFYWY1eC15eTB0Rm5mWjQxc1cxbmlGVXVvaF9MY1liSjREamFQS09XUFpGSmg4T1JJUUNoNkE?oc=5",
+   "d": "2026-12-07",
+   "first_seen": "2026-12-07",
+   "q": "川普 OR 特朗普 動工 OR 动工 OR 剪綵 OR 剪彩 OR 出席 台積電"
+  },
+  {
    "title": "【夏一新專欄】G20峰會前夕 美中關係回暖與台灣的戰略焦慮 - 蕃新聞",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE02emJoWFNwVVBfakJUZXFHNWU4YXE0b2d4NmNzbjNxRDlPVlY3NVVzTkVaZ1pTRjlOUXQtUDFjeGd4NGN0ZjdXUW0wbXJOTS1iNUE?oc=5",
    "d": "2026-12-07",
@@ -101,6 +115,13 @@
    "q": "Warsh OR Bessent OR Lutnick OR Greer to "
   },
   {
+   "title": "APEC工商峰會 12位經濟體領導人將出席 - TDM",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUkI5ZmplSUJxeHM4cXdiTFZzUGlCVGV6djNQaEszRWZ2eVdiUkpjZWNnczlUaWRWT0ttMG5TWTlzWms5ZEZHQnZtczNpWnNmb3BUQzhTVXpSZE12Q012ZmY0bTByaG1DR1BxTlV1OE54MTl6Qmp4YlU2ejhpNzZVZmtldXdSSWxkSWJsZXdteW82YWZkUnc1NkVR?oc=5",
+   "d": "2026-12-06",
+   "first_seen": "2026-12-07",
+   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
+  },
+  {
    "title": "黄仁勋参院听证会 你需要了解的五件事 - 美国之音",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTmt2ZFhUV3laZHBoSXZFUGZGOVVjS1ZrTDV6ZHFMWFh0Ymx5aFJMVHJfZ08xSENNNDAwbmtLRHl4SFROX0tObXVlUF9oSkR2bGhpT2t0QlJ3SXZ3N1hzZXo0b1lhMzU2SmdGdUhwakN6TkJ5TFBjdnotc1NUeUFUVktGWUFiUkVBTVY5X0hTdTh2OE16OUVHMtIBmwFBVV95cUxNeWROTFUzelVSRTNEUUZWaF9HQlVwUkJmZEw5aTRhTnRZOHl4OUVDcUtQNnlhRjhWZEkwa1B0YWpqdDNhbWFOcHRiaDBhVW5PUTZSc3pTR3NQRXVsQW9xb1JzbGpjOEZsWUJJVmk1ZU5RSUVVNm1UcWQ4Q0l0blp4ZDFlMUcyYmota1hYTGlZSklNMHNaRzRjdjhJQQ?oc=5",
    "d": "2026-12-05",
@@ -155,6 +176,13 @@
    "d": "2026-12-05",
    "first_seen": "2026-12-05",
    "q": "川普 OR 特朗普 動工 OR 动工 OR 剪綵 OR 剪彩 OR 出席 台積電"
+  },
+  {
+   "title": "美特使抵俄与普京会晤，泽连斯基称和平谈判出现转机-市场参考 - 金十数据",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByQ0FjaWltMUgtN29pdHIycTk5NW1IYk5yUnhvRDQtZjhhcjFvZzAxRjNnYUVHeHJYa1ZUTU9vbnlTTmFOajlVMS1DZ2p6RlE?oc=5",
+   "d": "2026-12-05",
+   "first_seen": "2026-12-07",
+   "q": "金十数据 将于 举行 会谈 OR 听证会 OR 峰会"
   },
   {
    "title": "相隔近10年 波蘭總理下周一訪華 - 星島頭條",
@@ -278,6 +306,13 @@
   {
    "title": "特朗普:预计普京不会亲自出席G20峰会 透露峰会期间将在海湖庄园设宴 “会是一个盛大的夜晚” - news.qq.com",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBORURHQ1RFeHYzY25ubThVbUMybnozZV9mYjB1b3RaVEZTMy1KLW5kaGhNMGdZR0ZEbFY2VUFsZlRJR2RFUmdYZ1FkdjFHczFwX3REcXBB?oc=5",
+   "d": "2026-12-05",
+   "first_seen": "2026-12-07",
+   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
+  },
+  {
+   "title": "泽连斯基：特朗普未邀请其出席迈阿密G20峰会 - infohub.kz",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iY2toT1htbGhNVmo5amU5S3otXzFjR0R0SjVyLUJrSVNqWl9QWWxiRDVNUm51RkUyVk1uV2FmaUVlM25xVE9pTFVtWEQzZ0xUU29wZHItcWpJUlJjRW94YkU3SnFVOGZBdTZTS3hwSE50YTJtVWY0dXZiVF9lcDg?oc=5",
    "d": "2026-12-05",
    "first_seen": "2026-12-07",
    "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
@@ -498,6 +533,13 @@
    "d": "2026-12-05",
    "first_seen": "2026-12-06",
    "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
+  },
+  {
+   "title": "【特朗普总统预计普京不会出席G20峰会】 - Newswav",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPN3pOYXRjbFhQdkhRSU9rX2ZhMFh4SFItSFc1Y0pZZGRRaGFMVVpjbktXU3dMdFRiWUx6b3NPSlJFbnBUNDR6ZzU1TnFoVnJpU1VNYVNMMXlIbkZoU0lKTzlzLS1xTFpZZE83RXU3Q3JBZjRGdlNDeTRaaXZjNG5nRmo1d1BwWm1iTENESUpMQTBvdnRQUVdLNDZZODZ1UDFMaUVHaUJfTF8zcXRIcFdBd1BMSm1aMC1uT2RMMmZuWl9FR3RzbnJaME1hLUk3MldXMWhkNDV2YU50YVNyVURQZGJodkFhcm1maTBjSjBackREYjFpU0owZmg5TndTTGxacDlqVi14Znc?oc=5",
+   "d": "2026-12-05",
+   "first_seen": "2026-12-07",
+   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
   },
   {
    "title": "White House confirms Sec. Lutnick will testify about Nvidia - TMJ4 News",
@@ -1333,6 +1375,13 @@
    "q": "peace talks OR trade talks OR ceasefire "
   },
   {
+   "title": "Venezuela to Join G20 Energy Summit as US Aims to Tap More Deals - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOXVRcV9CdmtxTlBRSWRpVkFjUGJaZGIzUTkwZlBEY3NBeHViTzBfQWloanhhSkk4OWVLYTEyX002cVg2ZTVqMWxaT3RFOVBXRC1BS2drb0JiZXJCVWxzZzQ2RkdvczFRby1GbE5YNFRYeGxNWkc3MndpMnZPTnoyajBLOGFXSGVHSFFidnIxWlRLbjdBWldPdmlVTQ?oc=5",
+   "d": "2026-12-04",
+   "first_seen": "2026-12-07",
+   "q": "White House official says Trump will att"
+  },
+  {
    "title": "Update: Polish PM to visit China next week - Big News Network.com",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTlhqLThYVlVzZWg0MzRoTmRxcldvU1U3eDktLWd4LUtaNFlnR0lPWWROVVg0M09FR05xcnBRT29hTXpNa0FqQmwwWEQ0MTJ4b3F4UDJQNmVDTG9iQWltTlhTOFpYYnVaQ3NEcTBhdFVFRk5sR2pzTWFpOXEyeEZfbzJSYVNUWXFUYUVQY2M0dE0?oc=5",
    "d": "2026-12-04",
@@ -1984,6 +2033,13 @@
    "q": "White House official says Trump will att"
   },
   {
+   "title": "Trump says he doesn't expect Putin to attend Florida G20 summit but Russia will send a top official - The Washington Post",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON2dUVG5VWDZkM1ZTQlU5LWkwZlhPdmJIbmdSVnhGMTNwTHZvMnA2VGpNa3dnM3JBUW10NndOZ3diYVc2NkhsNVM1RmkxV0RyVTlRdFdJaC1DUmc1eTV0LWpKd1ZveXozMmdIMWJQNE5XUFBIX3dQRFY2R1RQaWVJaTFEdWp6R2Jid3FpZndVSDhTeEE2elhPZDVJcThVODFlbVRXVHo5RkVNbFE3bUY2cG1TT0k?oc=5",
+   "d": "2026-12-04",
+   "first_seen": "2026-12-07",
+   "q": "Trump will travel OR visit OR meet OR at"
+  },
+  {
    "title": "Trump says he doesn't expect Putin to attend Florida G20 summit but Russia will send a top official - The Transylvania Times",
    "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQYmF4aHc4LU1CT3otWHFEeXA0MjZ4OE9McmZIM2ZIOFZoOTAyNTIwSkd0UkJOWnFkeUxqcS1NWXVWSF93NlpGZmp2amlPSEhHZXBXbGlGLUNobDBLdWl6cE5TYlNJYlJxWUFkQ0hWT2VTUXJ4OVBWSjZYQWQtWVJpOTcyVldKbTdTTTdYczFWaUM2dXhSVHRScFN3NTVQd3AwaHl1VW5FUHhxLUNuZ1VkUXh3aWg1Nkw1OGI5Y1poSk5VaW5NczlOV0pBOFZRQjU3NThUQnNUOHkwcnJNeTFlQ1VwOWFwaG5aVkZHVkZQOGNuaHNfTm4yTnR6aTFHcGVVWnNtSlR0RHFpOGZ4bFRYUUJ6bw?oc=5",
    "d": "2026-12-04",
@@ -2269,6 +2325,13 @@
    "d": "2026-12-04",
    "first_seen": "2026-12-04",
    "q": "Xi Jinping OR Putin OR Zelensky to meet "
+  },
+  {
+   "title": "Ruto, Tinubu to Attend G20 Summit in US After Trump Invitations - UG Diplomat",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZjhKNUx6SE9tOFJCQ0F6TG5YeXJzNi1abzFhbFgzZTdiUXhjdWJQSmRFUExqSXJGeTV4NUJ1RVZkM2J6M0pTUHFEN0daNFFlQW1mejdpdHM4V1hKS3pQY1J4Ukw1aFg0Mzh4WGNLZ0dMRmNweVo3dmJJUVBxX3NZZHZoZ2FzcU9paGkwaHoxbXdPWFFzLXhSZWVR?oc=5",
+   "d": "2026-12-04",
+   "first_seen": "2026-12-07",
+   "q": "Trump will travel OR visit OR meet OR at"
   },
   {
    "title": "Putin unlikely to attend G20 summit: Trump - TRT World",
@@ -2737,69 +2800,6 @@
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcTNvNlFfMXdTT0stZmRUMlVtLTdtMmg3dHpNZzFQaDJEZzNveFp4c3hvLWZFU0lieUdWYUwxNHp6dlpfVHk3X1dHVENuakZ0VkhWTVdmV2xhNUw0WV9FMWI2NmttaFdBUjJIaktkWlJHVUJfWXB0RW5iZGhzWVVzaG5NNDJlYVZHcW9sa1JKcXhzWnBvZ21mc093TEVqZEhJbWc?oc=5",
    "d": "2026-12-03",
    "first_seen": "2026-12-04",
-   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
-  },
-  {
-   "title": "White House confirms Sec. Lutnick will testify about Nvidia - KRIS 6 News Corpus Christi",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWVpSVzZkVy1wWF9rMGVaN3FySnVySGxhQjlVQ3B1WFgyWDY3cWZZUFF4MEJwRGlpM0VCWl9qMHIxWVZlQTY0NTZ0WnIxT0Q1bmJOd19rT3cyTDByRUcxQkZycl9SUzRpY25iTm9pNTQyM2tuRDVKbG9hVGtfRHFNbnZQdmxtYUx1aV9WZ3hKdkZ1cDZSOWZkWkRn?oc=5",
-   "d": "2026-12-03",
-   "first_seen": "2026-12-05",
-   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
-  },
-  {
-   "title": "White House confirms Sec. Lutnick will testify about Nvidia - KPAX News",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVGV6eXdfbFFwZkpMWDF3X092QTdJQVBTVWpla0hKT3NMTDc3WEpncmMtTDdtUW9kbUR5dkk2VUFfUVpma2FoYXYyX2M1WlJHSklUbjNQYTJMaUkyLWN2am5iNElCSE9NSEtTU25za0xKYnZuV3FoQThmelhvTVMyUmJSWkoyaE9Nal9HN0NFaVRldXkzSGxR?oc=5",
-   "d": "2026-12-03",
-   "first_seen": "2026-12-03",
-   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
-  },
-  {
-   "title": "White House confirms Sec. Lutnick will testify about Nvidia - KJCT News 8",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNamU2VG9DWURNa3NPb0dIS3lDanZQcWlXbnc4Ql9vVk5ycXctNDkzaThSSzNnQXExRTVwZDFvbGRRMDdaMFhQQ3Q5MmJwVjR2Z1NhZzRvNWxyaTJkQnNEYjFNclV6NGNxSmZQOWhfcDZWU2xLU1k5dXBQbEh2UzZKQVBQTGNMaENIWU1WQWtjUUVBNXU1RXViMw?oc=5",
-   "d": "2026-12-03",
-   "first_seen": "2026-12-04",
-   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
-  },
-  {
-   "title": "White House confirms Sec. Lutnick will testify about Nvidia - KGUN 9",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVGg0amdleGVqak05djBPaUZ1OGpnckliaGZxTVVpNlhEcUZUbDVlaDQ3eXp2X3dWWWJYenZpYnh4MWFtT0o4X1pkV25mNDlBWThHYzhMc0xyYWlVcnJab1dzTlZmRmxJWlRGa0QzSDFyTzF3ZExnb3NZal9HcmZ5NzZvUlVCMzNnMHJNb1lxZWVERWdqM3VvZA?oc=5",
-   "d": "2026-12-03",
-   "first_seen": "2026-12-05",
-   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
-  },
-  {
-   "title": "White House confirms Sec. Lutnick will testify about Nvidia - Idaho News 6",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQVoyUnhXOVFNdDY1eHFTeTd6enVnaTJBbFh3ME1TTjdoLXUybjAzZGpOVXd4UUswSTkySnFCV2tKMzhVSW53d3BHNThJcVlPdkM4WWdLVkpweEFObEhieFN1TWlhT3JXMjJQTmdKUC13OE1JRS1Eb2pJSU1ZYXd5aWd6NmUtYUJHLWFJV1Y4cEtIemFBZFRCRHJ3?oc=5",
-   "d": "2026-12-03",
-   "first_seen": "2026-12-04",
-   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
-  },
-  {
-   "title": "White House confirms Sec. Lutnick will testify about Nvidia - Denver7",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY1piMURaRXRUS2VCMld0Mkx1Y2JXSVVGSlZkNjl4OVAtNHB5d1M0UnR3UE1HNDI1YUMya3p1M3hvV29xQW1kS1k4RVhhWGtlUFVYUi1RdlZhQndMTjBQV0NYMXppUE5vRWtfR2ppRlZaa0RWR3lEdXlWTy1MeEZGZmtEdVZKR2RiSGZocEZKRG5Dems4aElqY0M1dw?oc=5",
-   "d": "2026-12-03",
-   "first_seen": "2026-12-04",
-   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
-  },
-  {
-   "title": "White House confirms Sec. Lutnick will testify about Nvidia - 23ABC News Bakersfield",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYzZVSEZzVVBKX29QNkdOc3N0OG1ISTF0Tm1vQng1Mk11UXZfeVplMHp0eDhkMURSY0YzUFZncVowaUpkQ3JNSUJ5Q1Q4c0xoSWwtNVRJcXZENUlKWV8wWE1VeHZ1QTdEelh3bS15NUNONVgxMkprMTZTZnB1ZlZBblBiV1U1d1BWVnVPTUp1Vy11YXo0TXM0aUxjQzNNNlBacnJV?oc=5",
-   "d": "2026-12-03",
-   "first_seen": "2026-12-04",
-   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
-  },
-  {
-   "title": "White House confirms Sec. Lutnick will testify about Nvidia - 2 News Oklahoma KJRH Tulsa",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOHRpcHdzVjgzeHJnVUotMlFsdVJYYXpxODVGREZ3RkRPVjl3OTZMSEtRZmNaUVVJRktZNHZta19JNlhvZXFfRUxUSDBYQ0R3YjR2Zl84UFlNdEI0WGNKaGNDQzl1Uk1IclVLcVU4dGxzOTZzVEw2R3U2d0tDNGYwaF9RNWNocTF1cy1GbE04VGVSZl9YN09v?oc=5",
-   "d": "2026-12-03",
-   "first_seen": "2026-12-04",
-   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
-  },
-  {
-   "title": "White House confirms Commerce Secretary Howard Lutnick will testify on Nvidia chip sales after subpoena threat - Plataforma Media",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQlVMQUtNOTRQVURYdlBuelVRSEVKT3ZqVkpVS2N6dmg5LWkzQkxLTGdYVzBucEM3T0F0VVROY1duZ2d6aHpRU0Y2Z3oxUDczWE5UUktNTlJjOS1odm5pLUVSYWY4RUQ1aXNJQ3l5dzdmVnFmNDF2NU0yZTVKN2s0M1VfbFNvTHhlOXIwdWtUOHY0QnFfUlNpSEl6Y294Zk9ZZmxsdF9xLXJXWldVUENCcVplOC1OSUtDU1VhTlp1R3NOOEZ0Y0huYjJvZzBwSVJhclhhM2xUTDlxU3EyQ2JGckZSVUNiVU81UWwwS1NR?oc=5",
-   "d": "2026-12-03",
-   "first_seen": "2026-12-03",
    "q": "Warsh OR Bessent OR Lutnick OR Greer to "
   }
  ]
