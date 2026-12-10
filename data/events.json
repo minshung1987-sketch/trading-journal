@@ -1,5 +1,5 @@
 {
- "updated": "2026/12/10 19:11",
+ "updated": "2026/12/11 06:29",
  "events": [
   {
    "d": "2026-08-27",
@@ -5509,6 +5509,29 @@
    "u": "https://thenextweb.com/news/lutnick-nvidia-senate-banking-17-december-sworn-interview",
    "n": "參議院銀行委員會 12/2 表示：商務部長盧特尼克 12/17 在宣誓下接受訪談（有逐字紀錄），取代原提議的 12/10 公開聽證；CNBC 稱為閉門，彭博稱委員會聲明未說明是否公開（媒體說法不一）；另有一家媒體寫 12/18，與 Axios、CNBC 等多數來源的 12/17 不符。來源為新聞轉載站（TNW），時間未公布",
    "fs": "2026-12-07"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "cb",
+   "t": "芝加哥聯儲主席古爾斯比出席年度經濟展望研討會問答",
+   "tm": "美中部 08:40，台灣 22:40",
+   "pl": "芝加哥（芝加哥聯儲第 40 屆年度經濟展望研討會）",
+   "st": "o",
+   "u": "https://www.chicagofed.org/utilities/about-us/office-of-the-president/office-of-the-president-speaking",
+   "n": "芝加哥聯儲官網：古爾斯比 12/11 美中部 08:40 在研討會與 Marketplace 主持人 Kai Ryssdal 進行有主持人的問答；FOMC 12/9 會後首批 Fed 官員談話之一",
+   "mn": 1,
+   "fs": "2026-12-11"
+  },
+  {
+   "d": "2026-12-11",
+   "c": "cb",
+   "t": "里奇蒙聯儲主席巴爾金公開談話",
+   "tm": "美東 09:40，台灣 22:40",
+   "st": "e",
+   "u": "https://kalkine.com/news/general-news/fed-speakers-on-friday-what-the-post-meeting-lineup-could-tell-markets",
+   "n": "只在財經媒體的 Fedspeak 彙整（Kalkine 搜尋摘要、金十日程）列出 12/11 美東約 09:40，活動名稱與地點我沒查到；里奇蒙聯儲官網未見預告，為預估，待官網確認",
+   "mn": 1,
+   "fs": "2026-12-11"
   },
   {
    "d": "2026-12-10",

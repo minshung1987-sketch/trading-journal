@@ -233,8 +233,44 @@ def radar_news(today, problems, path):
                     seen[i["link"]] = i
         except Exception as e:
             problems.append(f"事件雷達查詢失敗（{q[:20]}…）：{e}")
+    for i in regional_fed(today, problems):
+        if i["link"] not in seen:
+            seen[i["link"]] = {k: v for k, v in i.items() if k != "src"}
     cutoff = (datetime.strptime(today, "%Y-%m-%d") - timedelta(days=45)).strftime("%Y-%m-%d")
-    items = sorted((i for i in seen.values() if i["d"] >= cutoff), key=lambda i: (i["d"], i["title"]), reverse=True)[:400]
+    # 未來日期的候選（地區聯儲預告）排在前面，不被 400 則上限擠掉
+    items = sorted((i for i in seen.values() if i["d"] >= cutoff), key=lambda i: (i["title"].startswith("[") and i["d"] >= today, i["d"], i["title"]), reverse=True)[:400]
     path.write_text(json.dumps({"updated": today, "note": "Google 新聞標題粗篩，只是候選，確認過才加入行事曆", "items": items},
                                ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return len(items)
+
+
+# ---------- 地區聯儲官網講話預告（候選）----------
+# 聯準會理事會行事曆（fed.py）不含地區聯儲主席；這裡抓各地區聯儲官網的「近期演講」頁面，
+# 把未來 30 天內出現日期的段落存成候選（data/radar_events.json，src 欄寫來源），每週由人工確認後才加入行事曆。
+REGIONAL = {
+    "芝加哥聯儲": "https://www.chicagofed.org/utilities/about-us/office-of-the-president/office-of-the-president-speaking",
+}
+_MON = "January|February|March|April|May|June|July|August|September|October|November|December"
+
+
+def regional_fed(today, problems):
+    import html
+    from datetime import datetime, timedelta
+    t0 = datetime.strptime(today, "%Y-%m-%d")
+    out = []
+    for name, url in REGIONAL.items():
+        try:
+            raw = fetch_feed(url)
+        except Exception as e:
+            problems.append(f"地區聯儲頁面讀取失敗（{name}）：{e}")
+            continue
+        x = html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"<script.*?</script>|<style.*?</style>", "", raw, flags=re.S))))
+        for m in re.finditer(r"([^.]{0,80}?)\b(%s) (\d{1,2}), (20\d\d)\b(.{0,260})" % _MON, x):
+            try:
+                d = datetime.strptime(f"{m.group(2)} {m.group(3)} {m.group(4)}", "%B %d %Y")
+            except ValueError:
+                continue
+            if t0 <= d <= t0 + timedelta(days=30):
+                out.append({"d": d.strftime("%Y-%m-%d"), "title": f"[{name}官網] {m.group(1).strip()} {m.group(2)} {m.group(3)}, {m.group(4)}{m.group(5)}"[:230],
+                            "link": url + "#" + d.strftime("%Y%m%d") + str(len(out)), "src": name, "first_seen": today})
+    return out
