@@ -24,6 +24,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from annotate import annotate  # noqa: E402
 from fed import fetch_fed  # noqa: E402
+import earnings  # noqa: E402
 from feeds import conf_events, radar as feed_radar, radar_news
 from rules import build as rule_events, holidays as mkt_holidays, trading as is_td  # noqa: E402
 
@@ -422,7 +423,22 @@ def main():
     except Exception as e:
         fed_problems.append(f"會議／發布候選失敗：{e}")
 
-    auto = [e for e in tw + agm + disp + fed + rules + conf if key(e) not in have]
+    # 美股大型股財報（S&P 500＋道瓊＋費半＋SNPS/CDNS）：Nasdaq 財報日曆；失敗就沿用上次未來的資料
+    us = []
+    try:
+        uni = earnings.universe(DATA / "universe.json", today)
+        rows = earnings.fetch_earnings(today, fed_problems)
+        if rows:
+            us = earnings.build(today, manual, uni, rows)
+        else:
+            us = [e for e in old_auto if e["c"] == "us" and e["d"] >= today]
+        us = keep_past(us, "us")
+        print(f"美股財報 {len(us)} 筆")
+    except Exception as e:
+        fed_problems.append(f"美股財報失敗：{e}")
+        us = [e for e in old_auto if e["c"] == "us"]
+
+    auto = [e for e in tw + agm + disp + fed + rules + conf + us if key(e) not in have]
 
     events = annotate(old, manual + auto, today)
     out = {"updated": now.strftime("%Y/%m/%d %H:%M"), "events": events}
