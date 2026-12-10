@@ -205,6 +205,8 @@ NEWS_Q = [
     ("Trump groundbreaking OR ceremony OR factory OR plant OR visit TSMC OR Nvidia OR Intel OR Micron OR Apple OR chip", "hl=en-US&gl=US&ceid=US:en"),
     ("White House official says Trump will attend OR headline OR lead next week", "hl=en-US&gl=US&ceid=US:en"),
     ("川普 OR 特朗普 動工 OR 动工 OR 剪綵 OR 剪彩 OR 出席 台積電 OR 輝達 OR 英特爾 OR 美光 OR 工廠", "hl=zh-TW&gl=TW&ceid=TW:zh-Hant"),
+    ("下週重要事件與數據預告 OR 本週重要事件與數據預告 OR 一週展望", "hl=zh-TW&gl=TW&ceid=TW:zh-Hant"),
+    ("下周重要事件与数据预告 OR 本周重要事件与数据预告 OR 下周重磅日程 OR 一周展望", "hl=zh-CN&gl=CN&ceid=CN:zh-Hans"),
     ("川普 將於 演說 OR 出席 OR 會晤 OR 訪問", "hl=zh-TW&gl=TW&ceid=TW:zh-Hant"),
     ("習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問", "hl=zh-TW&gl=TW&ceid=TW:zh-Hant"),
     ("特朗普 将于 发表演讲 OR 出席 OR 会晤", "hl=zh-CN&gl=CN&ceid=CN:zh-Hans"),
@@ -212,6 +214,7 @@ NEWS_Q = [
 ]
 CUE = re.compile(r"(\bto (speak|deliver|address|meet|visit|travel|testify|host|attend|hold|give|make|lead|preside|headline|join|unveil|open|break|sign|announce|chair)\b|\bwill (speak|deliver|address|meet|visit|travel|testify|host|attend|hold|give)\b|"
                  r"\bnext week\b|\bscheduled\b|\bset (for|to)\b|\bon (Dec|Nov|Jan)\w*\.? \d|將於|将于|預計|预计|下週|下周|定於|定于|會晤|会晤|峰會|峰会|聽證|听证|演說|演讲)", re.I)
+PREVIEW = re.compile(r"(重要事件|重磅日程|一週展望|一周展望|大事預告|大事预告)")
 NOISE = re.compile(r"(horoscope|stock picks?|why .* (stock|shares)|earnings (preview|call)|opinion:|\bNFL\b|\bNBA\b|\bsoccer\b)", re.I)
 
 
@@ -226,7 +229,7 @@ def radar_news(today, problems, path):
         url = f"https://news.google.com/rss/search?q={quote(q + ' when:3d')}&{ed}"
         try:
             for i in parse_feed(fetch_feed(url), q):
-                if CUE.search(i["title"]) and not NOISE.search(i["title"]) and i["link"] not in seen:
+                if (CUE.search(i["title"]) or PREVIEW.search(i["title"])) and not NOISE.search(i["title"]) and i["link"] not in seen:
                     i["first_seen"] = today
                     i["q"] = q[:40]
                     del i["src"]
