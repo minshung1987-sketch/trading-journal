@@ -1,19 +1,110 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "note": "Google 新聞標題粗篩，只是候選，確認過才加入行事曆",
  "items": [
   {
-   "title": "[新闻30分]特朗普：普京将以视频方式出席G20峰会 - CCTV节目官网",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QUjdjenNZU2M1eEViLTBaNmRBUHZMZmJFUVljeDB0RE9Nbi13ZklEUUxLWi1uYnBkaWFmQU05ZHhsSDNoRXZoT1VTS1g3LUNIVGNjTmRIemRBX1YzZ2xJVGZXeEV1Q1djQkptU0RaOHVtR3p0LVE?oc=5",
-   "d": "2026-12-13",
-   "first_seen": "2026-12-13",
+   "title": "高市早苗赴美出席G20峰会 据报寻求与特朗普对话 - 香港電台",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNGE2ZVFoYzhFRXlKWHE2YkxzUTJjNDRQem5QRDlBSjhaYXJMYmRkeHU3NjM4OVpiMG5DN3VYWld1R2VteFZyZUZWZjVnOFhyQkxCQWo1RjlWaHhXckxtcFJHZmN3SWFXVUlTVkZUTkZKb3dHd3VvVlAyZzdZb3k1U01OMGxyRUpsTG43MXZBbC1NdktGcElkR25NSUt3ZlduMjZR?oc=5",
+   "d": "2026-12-14",
+   "first_seen": "2026-12-14",
    "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
+  },
+  {
+   "title": "预计美国总统唐纳德·特朗普将在二十国集团峰会期间与中国领导人举行私人会晤。 - Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZFZBdlZyY2xqbS16bkl0TEpWOTZWUHdtUVE4WjdMLTJUSjJkQ09GUmJxOGpOUzBSMUtyd2RHcGVWYV8xWUNKblBmamZkeGczMDJHdURkYVZ5WWViSHV5SnZ3SHNBcFphN3dEalU0aDlvNnlneHZJWHZsTk9wazc3M2lVNHh1eTctZWw5ZDVPQ2RuUFd3MGlKVTE4LWVTYUg0RFhoUTQ4TmpMc2hkZGZXVXVCOGpBMmtCb29Z?oc=5",
+   "d": "2026-12-14",
+   "first_seen": "2026-12-14",
+   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
+  },
+  {
+   "title": "習近平飛抵邁阿密！準備出席G20領袖峰會 - 鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMeGp6NVNWQUladEM2aTF2MTVtOWIwam9fUGloYUE4dUdZMENNS1o5Q1lQYXZxWHJKcUJkWGloWUNZX05vQ0c4bVl1aTFQUFJiLUVEZnhGa0oxVUJf?oc=5",
+   "d": "2026-12-14",
+   "first_seen": "2026-12-14",
+   "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
+  },
+  {
+   "title": "習近平抵美出席G20峰會 將與特朗普舉行私人晚宴 - Singtaousa",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUkNmOFZYNXdiUU5hYjdsN1JzVEJGXzg4QWw3aXlhSFFjalJjSi1kTzk2LTVWSjFkZEJCXzVwYS1WMnlwSkhyemk5QzNyUGMyUEFkd3lHUEZKZXQ4cEhfSjRiTDlEd3JCNFoyTUZOWmh4eGZiWG5nV2xuVHAtajhqeEM2dUZLN0l2TXJWMjlZWWhOQQ?oc=5",
+   "d": "2026-12-14",
+   "first_seen": "2026-12-14",
+   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
+  },
+  {
+   "title": "習近平專機抵達邁阿密 準備出席G20峰會 - 香港01",
+   "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOcXhnaG8xYWI5SGQ4MjY5Z2x0ZmtQTGFrWHAta1VWcTFxb3V6R1BQRkk0akVTM3NkNEVBb0tINU1hc21uSzZFRzF4UVVaZmtfUTZzaV95NlJlc3o5NWhub2ZTUXo1S0ZkR3Z4QVZaUG5sY0I1RFJidy1DTWZNTlhWRVhOSHM5VnhYUXFMNnl4UkJudFAxRHJiUHVsXzduTGhRTDAxTWhjQm1DVmlIbWw3NU9rOUpBM2JuVkdidHhPV0hUOUw1d2JWRnBXUDBhU0dldUtYODZQNHhVYUhJUU9EdzJ0WV9IMWdSMnlmelltU2xsajlVMGVoaXhoSG5maHNhWU9UOXFHLU5ITzAzSzhUcUxpazNheG5jbFBYSVVtcExvcmtEUnp6TXQ3X3liYXhURGd2cjQtZk1hUjg?oc=5",
+   "d": "2026-12-14",
+   "first_seen": "2026-12-14",
+   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
+  },
+  {
+   "title": "特朗普設私人晚宴 商延長貿易休戰 習近平赴美出席G20峰會 - am730",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZdHBjRVk5UkM4aEx1VENIUHFJTDRnYlNVeDNYemxUcGFZUW44a000YkIxVXJiZmd4ZVZmYXBfVFZreXRYeTQ1TDNsVWRUd09DWHc?oc=5",
+   "d": "2026-12-14",
+   "first_seen": "2026-12-14",
+   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
+  },
+  {
+   "title": "快訊／習近平抵達邁阿密 將出席G20峰會 - ETtoday新聞雲",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoTHRwU3VaZkQ2ZHF6ZDhvMkh6NXBzM21BQ3g5Y082ZjZ4OGgzSVBBemJ1YllVWWI5dEUzWGZoajZrLWwwU29wWDlDZnI2YzJlQVNhV1lKemtxckFKU1HSAUtBVV95cUxPdXlhYkdZdTlreXB1V3MtTU8xaTFWRFlXc0U2Q3VnY3JUZldKNW5UUWV5NlNmMy1kUzd2UGdjUG1BcHNHamNKcnVRTkU?oc=5",
+   "d": "2026-12-14",
+   "first_seen": "2026-12-14",
+   "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
+  },
+  {
+   "title": "川普佛州主辦G20峰會 普丁視訊參與且將會晤習近平 | 民視新聞網 - LINE TODAY",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SVkF3ZXZvV1dJaERjeU1JX0J0WmJ1dHpfdWFoY2ZfX2s5MGdOM1k5QlNsOGpOblZZbG93WUQyM241YjdILUItWlNyaU05Y1BJVHBpdFB3?oc=5",
+   "d": "2026-12-14",
+   "first_seen": "2026-12-14",
+   "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
+  },
+  {
+   "title": "习近平专机抵达迈阿密 准备出席G20峰会 - 香港01",
+   "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNVWZtZFdKWXUtQkktTTVvWm9VRXdKYTJhN1ZuRndBUGFxdDcyOUJrZ2ZnaEFKOTBXN3h3OFhmYUF3N21jRmFZQmtNdnoyazhpN1BTY1gzMGJ0ZEVCTUtOc1g0eXppenB5UXY5Z3B3emo5X3ZyNXJxMzlRN1hYMkY5SmhpVVhxdDc4WnJidEV4N3M0S2p0eDB0Q3pFYWd1Zy1BanlmX0M3SGJ2NEdWM3NUS1NKb0tGOGJuOFgtaXlfclZoY2xNYzI0ZUJxX0Y2R1Fmek5MRXE4QlF1U09VM2Z2UkF4emlGaDl6alJFdS1vQ1A2NF8xbGh4aEdWOWY5c3l0SDYyT3hvN284YVBXa1B4V0VPMlRpSUxyVi00MVFtZDdVdTk5NWRHZjh5N3RyNl8xbklIMERmeFpucVRVbnpZ?oc=5",
+   "d": "2026-12-14",
+   "first_seen": "2026-12-14",
+   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
+  },
+  {
+   "title": "中國官媒：習近平抵達邁阿密 準備出席G20峰會 - 經濟日報",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB1TTZBYzhKZW1PcTdrMkxabzZDT0QxLWlwaXRfeEpQTTJGdjVIdDBsZk9PU29UaHFOWEhTQU5MVGVMRFRmVy1UaUhaWWU3UEcxNGM1dHlPamM0LVY3ZFlCbEhEOTZuMG9MalR3SDIweWYxOG9FQjNxZ2EyVdIBX0FVX3lxTE1naTZDZzE2elN2eEdyajdwd2dyNUN1UkNTNFFGbjZoamZaaVVPM3I5S2dNUEJKbmxYWnJNUWgtVDlDdGhLQ1hZWGZoZXdVZ2s4UmdEV241WjJjVzdqZE9R?oc=5",
+   "d": "2026-12-14",
+   "first_seen": "2026-12-14",
+   "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
+  },
+  {
+   "title": "中國官媒：習近平抵達邁阿密 準備出席G20峰會 - 經濟日報",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYRFB5MW55ano3U2xKU1ZISE84aG8wX2s0MXlBT2RPLUI3VjNIcmhwMHhvcGdzcmVpSGxGd0pRZXF6VXJfU0w2Vkd6ZGluZzNzNC1mVnI3dm1NZ9IBX0FVX3lxTE1naTZDZzE2elN2eEdyajdwd2dyNUN1UkNTNFFGbjZoamZaaVVPM3I5S2dNUEJKbmxYWnJNUWgtVDlDdGhLQ1hZWGZoZXdVZ2s4UmdEV241WjJjVzdqZE9R?oc=5",
+   "d": "2026-12-14",
+   "first_seen": "2026-12-14",
+   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
+  },
+  {
+   "title": "Sen. Kennedy: Rubio, Bessent May Be Asked to Testify on Nvidia - Newsmax",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaGRReWxROUVkTEkzSk0zdW15MzR6b1I5ZEpwaDhpZ0RSc05YME9aUlRUQTVkU0c2eE5wWEg0RnpmM0hwSHVBVXlrWDNBYlJQejNVblhTeklrMEoweXAwaGJXTDRVVUZLMmMwUjFSMWRSc2dWUmQ3LTdBeXFPbGlWbGtxRzk?oc=5",
+   "d": "2026-12-14",
+   "first_seen": "2026-12-14",
+   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
+  },
+  {
+   "title": "Sen. John Kennedy says more Trump administration officials may be asked to testify about Nvidia scandal - شبكة تواصل الإخبارية",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1heVZ4R1BFZDNkeFhKYzU1LWlqcmx5TFFDdWViMkNpSnlMblo1UUtXZEc2SkdTUmN0VDVqMFhEdDBZMlQ4SmxIemJSOXFkM19qdkcw?oc=5",
+   "d": "2026-12-14",
+   "first_seen": "2026-12-14",
+   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
   },
   {
    "title": "🚨 下周，全球经济面临的四大最大风险将同时到来。 - Longbridge",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5vbm9SNUNQU2dUbnpFaVN3QlNvQmpzSnE0MXBrbjc1ZExZOTJxYUxyTHN5a1VRcTdoMTdoYkN0MGxoYjBNdW03cnRnMGpCR0FkSHU4Z0hDRQ?oc=5",
    "d": "2026-12-13",
    "first_seen": "2026-12-13",
+   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
+  },
+  {
+   "title": "黄循财总理赴美出席G20峰会 将参与推动经济增长议题讨论 - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOUXU3amd0cTVCNVl5QUdMRXdhZDlxdThQZEpILXB2eGVOMHV1OTFHdXpnLWtLLUNMclJRUGJzSzhpLW5VUWt1QlBMbWVnSy03RWhadHBpRFEzSkxmTlA4cVozTUtYeTlSQ3NRbHM0Y3M?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
    "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
   },
   {
@@ -52,6 +143,13 @@
    "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
   },
   {
+   "title": "習近平赴美國邁阿密出席二十國集團峰會 特朗普將設晚宴招待習近平 - Now 新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxT0YtbFRqQnFlZ3k3a29zQ3Jpa041RFZqZ1V5WjAtcHR0Z2s2dXZyY0VVQnBRVHIyNElaMTV4VldIOGRLZjd4MUJrVGpvVW5mZXdKUGhhYzJ5eUQ0VS1PV1dOWG96enozcnd4Zg?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
+  },
+  {
    "title": "習近平赴美國邁阿密出席二十國集團峰會 - Now 新聞",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xX3NfY0pScEI2NWdOVFktZU9KdzVpaEpveWtPNW05ZmpZalc0RFZENWU3eDdleHVlbjFWbkJZYTcybk93XzZIYVRxRUtjU21SMUs1N0pNUEUyYmVUMUZrTXhRNDFOUVRodnRZTA?oc=5",
    "d": "2026-12-13",
@@ -64,6 +162,13 @@
    "d": "2026-12-13",
    "first_seen": "2026-12-13",
    "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
+  },
+  {
+   "title": "習近平赴美出席G20峰會 中國駐美大使提台灣 - 鉅亨網",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4xTjM2cV9SQ1IzcUlTTFFQcWpFNURzVEdkeUhaWkpxTlcwRzlmOWdPTnhfcmY3ZE84ZVFrakpKUU5hSEs1enZIdklZRFRMUkU?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
   },
   {
    "title": "習近平啟程赴邁阿密出席G20領導人峰會 - 信報網站",
@@ -164,11 +269,25 @@
    "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
   },
   {
+   "title": "環球下週看點：多家央行料宣佈加息 甲骨文、美光業績考驗AI行情 - 富途牛牛",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX25CSFU0My1EQldDbmRMLVNfeFBSSFlWWVpmQUlOaWxNTms5NC1XRi1sVnVYaHMxeGJDZFQ5RzdrUHhJOTB0dnc1NUJUV24wTFFDUk9qdEFoT1JfLUZWLV9sVmtiam96aVhTZDZ6emIwcFdPYVQ0NU5ReWxVZzRRN1VmYkFuRERtRWdqcUhxUWxSVS1QRjBucFpYWFdMRkhrTW5TOGJFcFEyeDk3?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "下週重要事件與數據預告"
+  },
+  {
    "title": "環球一周展望：三大央行有望聯袂加息 G7貨幣政策年末步調趨同 - Yahoo 財經",
    "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxNUWU1bXFUYXFrem5GR0pMajhPQjgwTzVaQ1ZGZ04xTnVKVDdzcjZuUUE3REMyZXRoM1R2cUdUbmtkLUhVV2JEVkxjTTRyOElYR0VkNGNZeG9xSzRBU3RyUEpiUDEtZXlUWFlBRlJMOTNaY3FmdmxZaWlyNEpkWl9KS2toQUY4R3FlV3lHeEowUWhoM3VfQk90ZVo0RnhsUFZsRHhNNXJKWGhuWUNadGZFMEcwZTN5QTQ1a0VqM003ZWstblh2SlpNR1l6Vi04Z21sOXVjcGZxQXFDbmNSQ3M1eDZkRFl1WEVnaW80ZGcwQ0VPckpSeWMzOGZlcjNBQjhUTW9wZ0N4UUJSRTJIdXhOS3l0R0MtTGdEY0hlSlRMcUlMR0VFUm1aWnBDcTdkc0ZkcUkzcFF0elk2Y1lmUk1TTmdWbW1VVUtILWZhNnFfaUdtM2hjVmwtNmY0WUxpYWsxVUc3UHNaSTQ3OTJuallwOF91SVVqTXIweUJ3Z0c2c2R0Ri1kVUVIVHM2UEc5Wng2?oc=5",
    "d": "2026-12-13",
    "first_seen": "2026-12-13",
    "q": "下週重要事件與數據預告"
+  },
+  {
+   "title": "环球下周看点：多家央行料宣布加息 甲骨文、美光财报考验AI行情 - 富途牛牛",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRFZna1M4SlFfcmJsTzhleHRVUlNCcjhVb1pFaHdIeGhnX3pVa05rSURSaEtKZU84QlFmd1pYc1Z3TE41ZnFyUEhkMGw2NTl0SmxkN2t0UjF5OWJYSnM0YVZPc2ItSWdPeTRsd0xWa1NXZzdPRTBzZUo4dXhGcWU2eU5rSlZBYjBVWjV1S09sdlVDejZZRnRxWW5ka2xkektoU1FyOUkydHk?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "金十数据 将于 举行 会谈 OR 听证会 OR 峰会"
   },
   {
    "title": "特朗普：普汀将以视频方式出席G20峰会 - 国际 - 即时国际 - Sin Chew Daily",
@@ -178,10 +297,31 @@
    "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
   },
   {
+   "title": "特朗普：普京將以視頻方式出席G20峰會 - 大公文匯網",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkM2dwT2ZMY0c3YmhRYVJPcmRRTEtJN3pIYTFzcEdXd2JUQzVUY0NzdHBRa00tdlJCRUNySnd5Z3k5Q3lZVGI1T3ZwX19MbTRnWGh0OTFkNGlwTDdhRElWTFEtSW43TXNYdzFZUjY5R04?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
+  },
+  {
    "title": "特朗普：普京将通过视频连线出席G20领导人峰会 - 8world",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1EYnhxUDlQWW1LTDVxNVFwaVJJQU9XUG04YzB0WXg4ZjlIaFVZZF9OcUpicjFOVDJzaEhSVk5BN0N4V2JCa0dYUGFQT0JpbGd1VFBnYkhSZzFmUQ?oc=5",
    "d": "2026-12-13",
    "first_seen": "2026-12-13",
+   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
+  },
+  {
+   "title": "特朗普：普京将线上参加G20峰会，泽连斯基对未受邀表达不满 - RFI",
+   "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxQLTZXUnB3Q2x3dUg5MFVWQVg0MWkzbXVZR3A2QmwyVTlPYkFYVmVyX3lfX05IQ1RUQnBZdGpiS3dTTHhZVTVlTGs1WVhmU3JYTm1DY1Ria1BqODhzR0dQVEVGRURlTVVHbjhacXJva2FZdGczdGs5dDdnME9VZUhhR3pzZEJGV2NZTzFFd2QtSE9jT2xtSkwyZS1jeUgzRzlKZ01MTENiTnlMYWtkUmlsUFRyWkMxakVDcTd4QXV5aVpFX0FZVWd5aHkxVUttSTc1Q09DekR4ajZ3cW8tcjhsalEtSjZqTjBiMzVqZ0o2dVpjRWtKOHBLS1dNaHd0RmRZaTlUbFpvQVg2WUU3RTVZYjltZWxOeDdiRVRWMDJrNHJIcGlxaFZXQkdFdXg1ZFNGT0pfU2hyRnhwaHQ3UHhzUmxQWnpPeTdWZHh6cnJrdkZmOHZUTTZTb1pMYVh2V25VSEIwVjdNbzdyVlhRTE16MnUwbDVTaVNwSFI1eHN5eGI1RWxaeDkwd3Y4UGxMOHly?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
+  },
+  {
+   "title": "特朗普：普京将线上出席G20峰会 - TRT中文",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VSUNKd1V4bnBXeGQ4U1B1YWNiRVdydTNxdk14aDdVc3lKUmhHYVV6M0NaUlZaTTk0ZGkxZC1tNkRRNjhpTXN2cHNpSmtadGlady0zakV6cEEyUlZH?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
    "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
   },
   {
@@ -210,6 +350,13 @@
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5pNEFIS2lmTGZCdU9OOVc3YkdQQ3hLZXlzSXVfbmh4cFo2RHdMN2YwdUx2OGlKUWJHbEhQaFppTTVnZ3IwakpTMWQ0eWU?oc=5",
    "d": "2026-12-13",
    "first_seen": "2026-12-13",
+   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
+  },
+  {
+   "title": "特朗普称普京将以视频方式出席G20峰会 - Sohu",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMlRzQnFXQUEzMVJsbEZReWVKRFB6RTh5eURNUk9yQUdHdmx4dUdqbE5oOGkwXzVma3NPcGR2ZlNOY2JkRDNQRGZWaEpxUVM3WG53Zmhybjk3QTNadnZET1RLcllUdWZGd252aWMzMTNzSjdkVTR3Nk9uUUZ1SFAwdFZYY1RvRm1a?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
    "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
   },
   {
@@ -255,6 +402,13 @@
    "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
   },
   {
+   "title": "特朗普佛州行程密集，将会晤企业高管、外国领导人并举行政策会议 - 富途牛牛",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMG5WcVpmZkJGUVI3SElKYXh3blhsbVBTcll4WGQ0Ni12X3RUZlJYc19felRVRmNRTnNKM3pLMUFfTFlQNFJGU2dOR1E1ZTBnbUxNOFAzeEJqXzBWUlRnR3BoSEhNdTNTNUk1Rm1vdUszMW1sZF9PcHVMVTJZZnlRR01DZVZkOUZacFpmQU85S3c5VjdqZDRWdVZn?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
+  },
+  {
    "title": "特朗普主持G20峰会 普汀视讯出席 晚宴晤习近平 - 国际 - 即时国际 - Sin Chew Daily",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZTUtMUGpjWkE0b0dXbjFXSmNRS1U3WGgyMGZCTmVNOTVKRnQwQTJMbGc1YklHYmNXSVRyUFdMQm9YYjRyZUdpSzByRDZfTTJmQzl6S0FDcnFNQ3F2bGRYX2RsbElmQXZZVGx6Z2xwZw?oc=5",
    "d": "2026-12-13",
@@ -283,6 +437,13 @@
    "q": "川普 OR 特朗普 動工 OR 动工 OR 剪綵 OR 剪彩 OR 出席 台積電"
   },
   {
+   "title": "法国报纸摘要 - 特朗普的G20表演秀场已就绪，高光时刻留给与习近平的双边会晤 - RFI",
+   "link": "https://news.google.com/rss/articles/CBMiiARBVV95cUxQT2ZhZVlaQnFaT0VsRGNNMDVha0ZJSXZhR0pqLXNGU2VnbEV5b0FaV3h2NVJodUFpNmJlS0h2c293YWs0Q281RjlWbHJxM05hdGVjZ1lEOENtRnJHUjBvLWo4S29IazdUcDc5OWtfazZyTVRyNDVQSHg0RFVZM0JfbndGejJkVjBnMjFEUkZmbXNlX2o1SUxEUDlPQklBV2V0NTVCY3V6ZWY0RkpNWlBaOGEyVDkyVkhGLWV1Y1g0b2RKT2hxVkNyNk83a29ER2ZWdFZkNlBDY2N6aHhhR2lsbmRDUUl2M1g1UWd1TmxvN3NEZGs1ZGl5d3dkVVg4VHFRbUlkNGYxVVEyUkQ3QlEweVZMcHc0S0xUSzRvRVdSTElWbGFVUm9MMGRkb3pITXRHTFl3bTdHVmJDWWEzTG9hZS0zUE5IRE92TWlRQU82b1VMbVh0ODRtZDBRRXdaRkFhNEVwcko0ME15Nkt3bVp6LWo1TkNWYXRKdnNaUXJ4WEpPQUg1Zlk4Y2hhWHlmRGFsZlJTNzQ1NEZOOW1PVndKZzF1QTg0cmRyTDFuQ1ZSYUttQXFubmJpYXFPWkNubDNfd3JHaTVVQ1Myem1KcG51dklfeEFGYXVXQnZnQURlOE1GUHhJV2g1QzVpc1pHbThZYWdEelgyRXFqRmhBajdNMzdSTjM2c1lk?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
+  },
+  {
    "title": "李在明启程赴美 将出席G20领导人峰会 - 韩联社",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWTkFpd0pJeWg0MDdfSU1qblViYzVKdTdFb0ZlaHByNkx2bTVpR3RFdk94MjBwVEVsd2xhb21pMVQ5X0pzeGhXT3NhMXE3Yjc2R0xpcmd5SURCdw?oc=5",
    "d": "2026-12-13",
@@ -297,10 +458,38 @@
    "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
   },
   {
+   "title": "李在明启程赴美 将出席G20领导人峰会 - 韩联社",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIMXozZHJVbUpCUzlENzRNUHBndGh5MHhrb0FKbkFleHZyS3JOVU4xdHE5eFBReXVNOVg3bGZoMjdweE5RQVlVVTN1NkZVYXJ2aVowdjFCNlo5Zw?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
+  },
+  {
+   "title": "普京預計視訊出席邁阿密G20、澤倫斯基卻未獲邀！俄軍夜襲烏克蘭6地區毀基建，澤倫斯基提醒夥伴「熱烈歡迎俄羅斯登上國際舞台」時別忘攻擊| 中央社 | 新聞 - 風傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAzZUVJZEpubkhxd3YtV0VYakQ4dFRVME1ReHo3WkE4SXVGT2Y2RDVvb2MyM2ZxSWY1WVJzTTJ0elhUN3FlYlgtV2dycFlBZw?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
+  },
+  {
    "title": "普京将以视频方式出席G20峰会 泽连斯基接受节日停火提议 - 联合早报",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lc29EcVJZM2VlQkRzNU9NNHJlTmFxUThEam1HcS1ZS1Z5M2FpWERfNHVYWllpT3RMa2tNNC1NV1ZEVWZpWWNTMlEwajZJU3lCNENvYUhSQVFGanExUE5uVnR5Smc0dVJHUmlR?oc=5",
    "d": "2026-12-13",
    "first_seen": "2026-12-13",
+   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
+  },
+  {
+   "title": "普京将以视像方式出席美国G20峰会 泽连斯基指接受特朗普节日停火安排 - TVB",
+   "link": "https://news.google.com/rss/articles/CBMiswNBVV95cUxPQ0txT3RLLVpZOGNfZVpDSW91YWlSSnVhUUlNRkFkUDV5Yk9KZnBwTF9OSnQ5RFVNbE1XVzZpYWxpRm5LNmdfeVZfYXFNT1ZxOFQ1eWVVTmRnc1RkMlQ5eVlPM1pzNTc5M01USl85cjZKc1FmNDg1dElZSWZoOEVSYnQ2VHZhYXp5MkhndGg1WXJzMHA5SWxSQlZsTVlmZ2dnaXc2YUJwd1hXeVNLbHZUMlNLZGs4WFVBNDZpdHFZTlIzOWxfWHlpd0J3WXRVZUp0ejhYM244UEU4Tnk5aW5HZ0xsVGVfd0pHYXlJZFZhaDBTLUZLRlVzejNnSjhUXzNTVndjWnUtdVV1NUU2c1kzeGlUS1RNZ2RIMWpzSlpWcHdzOUFqNmR1NldXckdpUVZmZmNXTHRZdFFOQUhRTWZSeVdGMVlkSkZFdUJGZmRQUHl4Nm9Qb2lKdC1WZzRFQVhxSHRiRDdfY3ZsZkNKREZqSzBMY29pQzc4cEJjVXp5amQ1cHRFc1Q2RVVFemVjN2lfSHB5UGZiWXdDVk1DTFc3emt4VWdtQkZiRjNWbHpGcER0aFk?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
+  },
+  {
+   "title": "据福克斯新闻：美国总统特朗普将于12月16日出席商业峰会并与科技公司首席执行官会面。 - 富途牛牛",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWkVETlQzcFNlVDl4MzlXTFpqeEdRN3RoRDJNUDIybDRRc19MNFBuZW8yVkg1c09RdnJTQW5FVlEtSUNadGk1RVQ4bXg4ZzA5YkR2YjF6a3pCYWUxOXlRdkRKVVNZNjM0eUtDSVBWM1ZHNXQ3cW9mT0toQ1pDSFhFX3dha2o1UWV4b3lEdlhOOEFfNXh0U3FaN016NA?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
    "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
   },
   {
@@ -309,6 +498,13 @@
    "d": "2026-12-13",
    "first_seen": "2026-12-13",
    "q": "金十数据 将于 举行 会谈 OR 听证会 OR 峰会"
+  },
+  {
+   "title": "川習擬G20峰會場邊會晤 美中力求延長貿易休戰、穩定2027局勢 - 臺灣導報",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE44dDlxVEpzdmI4UEhaTTFBRXlRQWY4NUVnb2pUNTV5TU5hX3NYcDJXdUVBdTlzQ09BUHNhOXpFelluY21KQWtDUW9ycW83OFktdW9Vcg?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
   },
   {
    "title": "川習擬G20峰會場邊會晤 美中力求延長貿易休戰、穩定2027局勢 - 中央社 CNA",
@@ -332,6 +528,13 @@
    "q": "川普 OR 特朗普 動工 OR 动工 OR 剪綵 OR 剪彩 OR 出席 台積電"
   },
   {
+   "title": "川普：普丁將視訊出席G20峰會！澤倫斯基「不是成員」遭排除、俄烏戰爭成歐洲焦點 - 鉅亨網",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAwRnhiYTJiVklUNVBJZjB0T0ZKRzI5ZFBDUVNvcUR1V3JCU193VUx1bnBHY3loNUlxWmpVTXVuX2NaMENoRVF0UW5WeThNdTg?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "川普 OR 特朗普 動工 OR 动工 OR 剪綵 OR 剪彩 OR 出席 台積電"
+  },
+  {
    "title": "川普證實普亭將遠端出席G20峰會！親曝澤倫斯基未獲邀原因 - UDN",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFByeUZNdjJaLW15Z3hpMmdjcTBxYzZNdjVzNzlzbk9RQjVGUVpiMmg2QklRNmdEaDdyZlFMZjdaczE1TWVMQ29obWZiRi04UExIM0t2SFh6Y2VoRG4wV2dSWXBLQUZrdmhrckRTVFY1OEwxUdIBVkFVX3lxTFAwU3VzUG5iUUtOZVJFQlN5dzNqcGd6YWlnXzYwVEcxcFJ1bk5MSll4dm5ORVFYQkJiOWxsc0FVbHJweEwwS3dMNm1RSGxmeVJqUXJ6VGlB?oc=5",
    "d": "2026-12-13",
@@ -339,11 +542,39 @@
    "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
   },
   {
+   "title": "川普證實普亭將遠端出席G20峰會！親曝澤倫斯基未獲邀原因 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rMDlyY2R2eVRpZVMtWTNUZHJUS2ZyVWxVMzN0c0xLT1p4a0hjc19DakxtVE1sRVZVc0JHQzEtWlpGQWJjTWMyNVkzTVFlLXBa0gFWQVVfeXFMUDBTdXNQbmJRS05lUkVCU3l3M2pwZ3phaWdfNjBURzFwUnVuTkxKWXh2bk5FUVhCQmI5bGxzQVVscnB4TDBLd0w2bVFIbGZ5UmpRcnpUaUE?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "川普 OR 特朗普 動工 OR 动工 OR 剪綵 OR 剪彩 OR 出席 台積電"
+  },
+  {
    "title": "川普證實普丁將遠端出席G20峰會！親曝澤倫斯基未獲邀原因 - 經濟日報",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VTVlMX2plMnExT3JqM2l4emg3dGljVWtUUVNpNjhuRktpcEU3NkE2djJpVFRUTUwwSFVmNGJnV0w3OWlSTzVBME9IbVV2LUtpQnFIVWpxZVNPUdIBX0FVX3lxTE5iQ0J6c2hMazgzZEMtUk0wTnoyOGEzTWVJNmxjVU5PVFBraWxBNmo2SW55N2F1TnRfUXU3UjNqU3hmb0ROUnlTckRLRjZYUGlMUWhXU1F3N0JoNXRqMVFz?oc=5",
    "d": "2026-12-13",
    "first_seen": "2026-12-13",
    "q": "川普 OR 特朗普 動工 OR 动工 OR 剪綵 OR 剪彩 OR 出席 台積電"
+  },
+  {
+   "title": "川普證實普丁將遠端出席G20峰會！親曝澤倫斯基未獲邀原因 - 經濟日報",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUGV6R1I3R2lCa0s0RDAxSy00elBVUVMtaXpzRC1naXk3OE41bjFPRTh1SkcycGRZWUhSNjZ4Uy1qeXZ2V08zMmxaUTNrWC0wVWRLb0VuZ21rLUEwQXByS05Gb05ZU1hwR19yTzdjZGpkbjVxeUIycWtKd2JodnpZb9IBX0FVX3lxTE5iQ0J6c2hMazgzZEMtUk0wTnoyOGEzTWVJNmxjVU5PVFBraWxBNmo2SW55N2F1TnRfUXU3UjNqU3hmb0ROUnlTckRLRjZYUGlMUWhXU1F3N0JoNXRqMVFz?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "川普 OR 特朗普 動工 OR 动工 OR 剪綵 OR 剪彩 OR 出席 台積電"
+  },
+  {
+   "title": "川普將赴G20峰會會晤習近平 美政壇迎多項司法與經濟挑戰 | 民視新聞網 - LINE TODAY",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WZFNEdlVZQWlJUGVSbEpVUTMtZ3BVc2lVazVyT0lkcngyRy10bmJVZjNkUFc4UkJpNkxWVDV6VW1kUEJyQnE2RTFtNms5em5SWEN0NzBR?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
+  },
+  {
+   "title": "川普將赴G20峰會會晤習近平 美政壇迎多項司法與經濟挑戰 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBraldaUEx3SVJUZmpTM0xtRmh0bnVpcTNNSS1ES2VxTzMtZk1vTmx5X3ZjOXl6SmJINEhkV2ZucXBRQUlXR21pNlF6dnNLZGJid0o2dVNuYzBlYko2WjNGXw?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
   },
   {
    "title": "川普將於邁阿密G20簽署越南貿易協定、與習近平會晤；印度協議可望同步宣布 - BigGo 財經",
@@ -367,6 +598,13 @@
    "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
   },
   {
+   "title": "川普將在週二設晚宴款待習近平 「川習四會」預計將不發聲明 | 太報 - LINE TODAY",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWdUJqd3ZyNk8tNjd1V014YVRUemY3QXVneTdLY1N4Wlg3ckhjaUc0V2M1T1JIT05sYWlSMDE1MjhRdXZsX3JiOTlPbGNmZzNIa210X2hR?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
+  },
+  {
    "title": "川普佛州主辦G20峰會 普丁視訊出席、將與習近平晚宴 | 民視新聞網 - LINE TODAY",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jd0lKeXZ3WTdvQjJxaVc0RkIxUmRmUEVnaW5RRTN6eW5ZSFp3cUJGSkJVY25iSU85YVUwU2VscmRQRkduWHh0Yks0cXBPbGNKSGd2WlV3?oc=5",
    "d": "2026-12-13",
@@ -374,10 +612,24 @@
    "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
   },
   {
+   "title": "川普、習近平G20峰會後將共進晚宴 普丁視訊參與、烏克蘭未獲邀 - Taiwan News",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NQ0NTaExwSFROQ1FvQnIwZnRKZzBFX1FaZjRobGg0eFQ4Q3o2NHJwOHlCM1ZNbXZ5WHNkV2NFSU9KMXN1TFJna2xjcmlPNzB2UHFvNzl5aUk?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
+  },
+  {
    "title": "川普G20峰會將晤習近平 全球重大焦點一次看 | 民視新聞網 - LINE TODAY",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DMkZZMENpTWUtWGJoUlhBQ3ROVm9xSC11MnpZUHZnWXpQTmY0a001YndieGJBWGdSV29lYnFLSG8xNThjX2hZa05rREtYRi1lWVozUnJR?oc=5",
    "d": "2026-12-13",
    "first_seen": "2026-12-13",
+   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
+  },
+  {
+   "title": "川普G20峰會將晤習近平 全球重大焦點一次看 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11NXVGTGNxZDJmMF9hVGhNVGtKanBXZEpuTjlKQmFTci1pOXg4a1VkaTBmOXFQLXA5LURfVGk0QXZJOHhQU2N5U0pTSUxmQ1RlbjV2cElwWG50UWtVVUNWdw?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
    "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
   },
   {
@@ -395,6 +647,13 @@
    "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
   },
   {
+   "title": "促进共同发展 完善全球治理——国际社会热切期待习近平主席出席二十国集团领导人第二十一次峰会 - 澳门法治报",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0LUREZWstbzhaVThYNnpLWEpDaWMxRXZLLWJ6aDhaQUlBU2owUml2N3VwNVo1SEtiLXJQZ3BYYWVUYkhLU2lsbk5fS1hlRGJ5UDNXOUgzSUw0QQ?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
+  },
+  {
    "title": "习近平赴美出席G20峰会：接机规格、贸易、AI、能源等四大看点 - BBC",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnMnpuR05zekd3eTlTWXdRX0ZBOEN0dEotV0J2UHMxNmpreGZwUW1zTjB2TVFZbXVWeVVXNk0wSnhRM1BEbndOYWRRbUpzWTl4cDBqczRVY0FBRlhHMTJvMG5ySjBwOXfSAWxBVV95cUxQZ2lMT05ET084ZUpyY2ljX2NMci02NElzZ2xfM1loNm4zNXVrYVFLRmR4dEF3cGFYXzZSRHVkdEZ0RlFNQUVta3RfMzlrc1Mxc1Z6Zy1pZWpNOFBzMU15cHZKdWJYZmd1NzR3M1U?oc=5",
    "d": "2026-12-13",
@@ -406,6 +665,13 @@
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmcERzdFFnclhJaHJldnFpZUdlcndzN2JnQzdZRG9QYW41ckNsNTY5SHB2bXNBaVdwTUJVVldRcmhjOUkxbEJ4QjF3dHhMNEx3aTVmT1Rqb2VtRGdmR1FSOUg2Zzg?oc=5",
    "d": "2026-12-13",
    "first_seen": "2026-12-13",
+   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
+  },
+  {
+   "title": "习近平离京赴迈阿密出席二十国集团领导人第二十一次峰会 - 香港電台",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUENlVGZNc291NDJpS3lfRDVGRW8wWjlpYlkwZ1NTa19SRmttYjdJczlKalJVRUx5bS0waVJUc1d4Y3B5WjhiN1J2WEJ0cEQySmwwemJ0Q01zdnFoTHVTQmx6dDhBN2lGa1BLa0dxY0NyYUxMZ1lua2lIYVVNc2p1Ty1qcm9KMmszUmx3?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
    "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
   },
   {
@@ -444,6 +710,13 @@
    "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
   },
   {
+   "title": "举行在即！70秒看懂G20峰会是个什么会- 中国日报网 - China Daily",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY3VRUVA0QV93RzN6NlVBTVJaVEdlbDVEVE1WOEhZQ2YyRWZtb2MtMVlaNFE4SWtaVkdINFdrY3h5UHdwdTdjc3VJWnlsSF9GR3Frd0liMXhLbXJOLXMtRlVHSk1KNnAwOXhSUlI4WVI5Yk9DWVBtdVZwMG5CYThpUg?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
+  },
+  {
    "title": "与特朗普共进晚宴已敲定，会晤呢？……李总统启程前往美国迈阿密 - 매일경제",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE04ZlA3VEhlZHdIMmZ1d19LZVNUdkdzejZQaGNVTkFvNnV3YUhMNElpcmUwY0lVSzE4dUhGdkZvdWw5ZUNjVmhXa01Mby00eFlMM09n?oc=5",
    "d": "2026-12-13",
@@ -458,10 +731,24 @@
    "q": "下周重磅日程"
   },
   {
+   "title": "下周大事提醒丨G20峰会、英欧日央行料将加息、美国PPI与甲骨文美光财报接连登场 - 富途牛牛",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYVg1U09yeFpudDM0M3pXMmoybmJRaWFiSFdDdktmVjFFNUdGdGdYT1BkTGtqYW9oQXdNSDBheU9DVjZIX0l2dmc1blA0QVBtQlNlQkVoQW9rcEZoQ1FBdFBjRFVhT0p6WU9scUJqOVVBcVc2SGJqeWVtYXR4TXl0OWR4dVhxM1FmSUtWQ1VVYWU?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "金十数据 将于 举行 会谈 OR 听证会 OR 峰会"
+  },
+  {
    "title": "一週展望：美元豪取七週連漲，英歐日央行與美國PPI將引爆下週 - 群益期貨",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOakJqVmlfUEx4WEkyVjM5S2hSaUZjQV9qMHd3WlZjaW9OMDFYZVJFVnQ2SHhxV29aYzBGbHFVSkZqVFhkcUwyWTc3NjBOV1dZRkFqMnAwZDJHWGJUVmJ5eExfd3ZJZ2FuVlNGTjZ3c3RRbVlzeXNHc0tLdGRnc1VLaW14X3ZRS1lUQnVsWW85aw?oc=5",
    "d": "2026-12-13",
    "first_seen": "2026-12-13",
+   "q": "下週重要事件與數據預告"
+  },
+  {
+   "title": "一週展望：美元豪取七週連漲，英歐日央行與美國PPI將引爆下週 - 群益期貨",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdFhUOGNmQmtONjBFcmpvRms4SXpEZzIyMUxFeTJSekhaZUhDamdKdjVQcWlPSUU1US1BTUI3b01TNjJBcDlXcXRfazJJSHFreFhkdFI4bjRfZkhoWTVoR1FXbzhDYkdyZWNQZ3hGeFhLZjFmY2Yzbk10NWwwTDhCc1dQREFwRTd0QnNmV21CQQ?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
    "q": "下週重要事件與數據預告"
   },
   {
@@ -502,6 +789,13 @@
   {
    "title": "“美国的参与非常重要，我认为如果没有美国，这些机制（G7和G20）就没那么重要了。它们的意义也会不一样。” 这是美国总统特朗普去年5月在白宫会晤南非总统拉马福萨时发表的言论。 七国集团（G7）汇集主要发达经济体，二十国集团（G20）则进一步纳入新兴市场 - 早晨报",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aWXlHcFcwOVdDSURHbm5veFRqWnJqZGVOUlZUM0F6QUpGbVlwMl8xdFBiSFJROENjRjFjTVpHVjd0cm55MXBjdmxZYUNBZTBuX0VDX3p3ZGtvMTBkdUNwRUk5M2RUdThscWRmTw?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-13",
+   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
+  },
+  {
+   "title": "[新闻30分]特朗普：普京将以视频方式出席G20峰会 - CCTV节目官网",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QUjdjenNZU2M1eEViLTBaNmRBUHZMZmJFUVljeDB0RE9Nbi13ZklEUUxLWi1uYnBkaWFmQU05ZHhsSDNoRXZoT1VTS1g3LUNIVGNjTmRIemRBX1YzZ2xJVGZXeEV1Q1djQkptU0RaOHVtR3p0LVE?oc=5",
    "d": "2026-12-13",
    "first_seen": "2026-12-13",
    "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
@@ -549,11 +843,25 @@
    "q": "Trump will travel OR visit OR meet OR at"
   },
   {
+   "title": "Trump to sign Vietnam trade deal days after $919M Trump Tower unveiled in Hanoi - New York Post",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMktQbjJOYWpoclZrRExPZlE0UGdEa1ltSDAycVRFNXRhVVRlSnVlVkFxdWtYLXZYTFdoMTNETkhkV29GUnlUaExyT0hPZzZMR0lBLVNsN1U0cnlIZlFKd2xETzhCcE1wcGVXNTlOU3pJZ2hWb1ByWE41ak0tcnZNczBnSFlSSk8wREVIOWNIR0ZnVkdFdzJJUnE5NGs4aW9kR1Bsemw1cDBMTW9yTzc2VVU4eEI2TTBSRGxkZ1lrX1d6SU0?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "Trump will travel OR visit OR meet OR at"
+  },
+  {
    "title": "Trump to sign Vietnam trade deal at G20 summit, India could be next as Modi visits Miami - The Financial Express",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOajdIRGp3cXpXWkRQZURYS0t6Q1JBdC1GNDdxWTRpWkJqaDVPaUtoa1FaYnE4UG4wQU9zQ24wdGN0dnRkVng2VXhvTi1QN0RGQmRfLU9SbjNfWVNqMVNhcHp6RkxIVGk5N1pVMEdEaUZrbml4MFBkYlQzSlRBMkhTTHVZZGRTSHQzZFl0Q1RZMFJ2RjNkMU81aFZxQWttUzZHMlF5RGNoNHVQeTR3djlrR2lVdUpua2xTZ04xQVRjUElmcDdacWJUZUxSaW9YMzJMbTRNZ3M2Z9IB3gFBVV95cUxQMl9GYzBtdFExRWxtRHFGLUFpT0tlM2V2QkdXV0NiWEhnaGJMeFU5NV8wczNrTGNqMVl5RndfSTJWMFdValByQkNaSU5TeGhIZ2RLWEtBNkx1Z0JEbDk1ZldiMG9WSG9hbVRHSWpiNmJnY2ROUzV5TnJ2ekFhRHVzSEV3R1NnZFNRTTRYWWNGOHJVQWE0TlZLVUo5ZGR0Q0o5YzB6Wmxobm13Nl9ZN3lYVVdWdl94TFVMTFdBRGpKTnRVaVZHeWJyZW8yOXJDd0ttVmVFOUhEbllpZU5pWWc?oc=5",
    "d": "2026-12-13",
    "first_seen": "2026-12-13",
    "q": "Xi Jinping OR Putin OR Zelensky to meet "
+  },
+  {
+   "title": "Trump to sign Vietnam trade deal at Dec 14–15 G20 summit - Nation Thailand",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmU1dtd2NzUW5uenljNEZ1d2c4MkRiNEtFbXRveEc4RHFYZ09jNGhQcURwaEZoRjZnQk92SkYyOFFRWVNmMTYwaUtpbDBUSVV0WjdYRGE5bl9RalRiMnBicC15dW8?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "Trump will travel OR visit OR meet OR at"
   },
   {
    "title": "Trump to meet PM Modi on sidelines of G20 summit in Miami, says India trade deal going fine - The Indian Express",
@@ -598,6 +906,13 @@
    "q": "Trump will travel OR visit OR meet OR at"
   },
   {
+   "title": "Trump to host Xi for dinner at end of G20 summit - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeFdRSDFvQUs0Rjl6Vzd2TGxrLU5WNm1veXZlUUVEUldTdnBlMHR5OFA5N3JXWUpVZkJhdmV0SkpGMjlnMkJvMXhadndyWFVXNDRYSF9YSkNYaTdRLWRvWDdlUEdZMW1heEEzcXBBWUZfemdvTTFBV2Z3VjliOHdBTWNHVkpleEJYSEQtcg?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "Trump will travel OR visit OR meet OR at"
+  },
+  {
    "title": "Trump to host Xi for dinner at end of G20 summit - AOL.com",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HdllTMmlIWks3Rm53d0ZxUVh1R1loamNfWGxIamZ1ZDM0cDFSdEk0NjhPVjRfTGs5OHB0NjVvV3JCSlIzNzcxS2c5QmF6ZjhEM0FsU1M2U1NrWnVWc25tZ3g5N3FPc2NaOGd3a1NscnBQT1BjT2Zz?oc=5",
    "d": "2026-12-13",
@@ -612,10 +927,24 @@
    "q": "Trump will travel OR visit OR meet OR at"
   },
   {
+   "title": "Trump to host Xi for Miami dinner on sidelines of G20 summit - Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbEYxVXpoUTdGMlJRVF9fcDZ0RU1NLWJad3RDSVV6cC1xVTZ5cHVjeVVCcWxwaE9wRzFwZHBnWDVHSWxQMHZmXzdKOEJDOVF5bVdnMzBNMVRLUGMwVy1YT0hhUmFRMkQ0SDczMkFsQUVxMldpSmhidmFpSThISWtrclFTUDRVR3FSZHl1SVE2dw?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "Xi Jinping OR Putin OR Zelensky to meet "
+  },
+  {
    "title": "Trump to host Xi for G20 dinner but no major announcements expected: White House - South China Morning Post",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZVExcUgyZHFiU1NfaXJxMm1SMHlPRjBTZUNSaEJvbWpIbk1zZnBTVURfY0lBaFRCc2Z3a253Sk1SeUFVY2RaZVQtWGJFLW5Hdmt6THlaSUpONGFRU2xfcUhOT1pOdEd2Rklta1licFZDcEJGQVY1REItZDdzVHN0LTdLT2djRGdFZXZ2RGJSS2l2X1BrNmdibmpaSjNBQzRwWV9wMmt1bnYtcVhWUlNwYkk0OTVRd0I0bUxtOGllN0ZSd9IBwgFBVV95cUxQYkNlQUVxTlN1UXVzdDY2UzFpUjkwa2cweld1RmZsU3pKeDhwWmZYV0dMSmtibE5QUVhXNENKX3NSVVlLVnlBLWU0YkhJM2ZaU0ZZaU1MUlR3QlhfOWt1Z0RMdVpJS2E5OEtkblM1eEtuWGVuVTBMeDFMUDlnakg1LUlQaTd2MWhXQ2hDUDFqN2VEcnNGTHFkQTI1NjAyWkRudUE2dm1PekpCTEZNVlF1TzNYNjFzdjhVV2pTWEo1QTd0QQ?oc=5",
    "d": "2026-12-13",
    "first_seen": "2026-12-13",
+   "q": "Xi Jinping OR Putin OR Zelensky to meet "
+  },
+  {
+   "title": "Trump to host G20 summit with US-China trade and AI rivalry in the spotlight - WCVB",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSW90a1RjNFQ4dVFqUUVNMm9kU0c2dXlTSGVaWDNkbmpiOUh4ZzQ5cDRMbkdSaTlYd2Mxd3VEVkRYcVVJNTdCMnpwNDBfbUU1NzB6bWtOQld3ZVdlVUlwSWpIYkI4c24wTEQxTDhvT1FHa3hYYVRmU3VmNkZ4emJIRFBUUQ?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
    "q": "Xi Jinping OR Putin OR Zelensky to meet "
   },
   {
@@ -640,6 +969,20 @@
    "q": "Trump will travel OR visit OR meet OR at"
   },
   {
+   "title": "Trump tells Zelensky to meet Putin in Moscow as he angrily rejects plea to invite Ukrainian leader to G20 summit - Daily Mail",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWXdpNmUwYmZoTklJcmdROGdiQ2J3ZU1pWkRjNE5Wa3NNRlBQZnVaRkZreWwxVEpkenB2RVVYVF9MTEQybHZwSnNrUER3cUFvLUo3WHJZdk1ScTdEb2U2NTFRTjRIdWZYcEw4Z3RaeWRsbVUwRm9MM1Y3Qk9ZTGFNU2ZtMDE5QVE5NUJpVjBUcE8zMGVrZWc?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "Trump will travel OR visit OR meet OR at"
+  },
+  {
+   "title": "Trump set to arrive in Florida for visit that will extend into the new year - The Washington Post",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdTB4WC1jT2x0SkkydEw3UnBpYUg1UFNsZGlmZ3dyWmtNRXVOYVJVeDN6UEc0SjU4TGQyeEg5QTlqNVJ3UmZwWnd3MC1QdklyeUFMS1J2NDlvVkFORjJfYS1ITEZlbVByM0ZaaXRPa2I0NVo4UXBKZHBCMDRfUFdTSzlQd19aVXo2R0QzTDZpbm1SMGdnMTNpNm1saEdBR0xLek13OVVzeEMtekFSQlJCS29vNA?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "Trump will travel OR visit OR meet OR at"
+  },
+  {
    "title": "Trump says he will visit Ukraine after peace - The Siasat Daily",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYnZNeGNwNHI0Y3ZCT1hVWHhndllXUGdQYTBXMkM3VTgyclp3T0VnZzhtMGZKQkpZaHFvMVZGYXJmTVptT1Nvbmljby1SN1ZzcnFBRFZ1Qjd1Nmt3ZmZ3dlIyX3oySlk1SnZ5NHZDVVZ2Vk5qQVU1ZUh5Z2ZYaVlkanJ30gGHAUFVX3lxTE5Fa0wyc05NcjlaNUJkMmVfMmpXaEtBcUw0alRSS21hbHp1Z1hxZ3pvY2I0M1cyZ0tTb3Z3YXphckNrMUpGdmVOd0lhTXdPWXJJUHZIdFY4NkhhNlNJZFhpRy1CRW1HV3JoN3RBdGNBcU5DVkJvdEZ1eTBzSHNWa1NYSFF1RkZqYw?oc=5",
    "d": "2026-12-13",
@@ -651,6 +994,13 @@
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNakZxOC1YVVF6YXVwWGJXUTYyYlg1UXNZdDlqR3Z4N0loZ2Q1RXlxeVRMWnYwUldKUFR5blQyWG1SRUhLUnA0cTZRLWsyakNnbVpMa2Z5NHVqVlN6elF2X1Q2anQxY0NORGlnNjJVLXlUcmpZS0pla1lLYjhiTUpIWjdwa3ExOGNUZlY1aEhVczVTaENqVWVnLUp3?oc=5",
    "d": "2026-12-13",
    "first_seen": "2026-12-13",
+   "q": "Trump will travel OR visit OR meet OR at"
+  },
+  {
+   "title": "Trump says Putin will attend G20 virtually - chinadailyhk",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1EUGw0cm9mekVQNlVmMDItZ3ZfeEw1bEphTDhTRm5fT2FXY1ZFZ3pNVGU3WFVONmUycGlpRmlMMTFURzNpZzMzNUd4MnRCb2NoOVA3azZtMXI?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
    "q": "Trump will travel OR visit OR meet OR at"
   },
   {
@@ -696,10 +1046,45 @@
    "q": "Trump will travel OR visit OR meet OR at"
   },
   {
+   "title": "Trump and Xi Set for Record-Breaking US-China Meeting in Miami - Newsweek",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa09xMnNfS3NWWFZ5Q29mTTNZS0g3TE9FUmZwVzFpNl9WaGdrd015dGRRUEdoZWVmd05VX2hOdjZfa1JGVUdNd3U2VTdVUXNSaUpJSkxWT3RyWjlDUGNEYmVkVDBLelR2MS1rQ1FBT3JtWUZXTnE5YmlucGN4SXhFMnA0U24wWUJvNlpOZVgzbDVqZTUxOFNITldqRGw?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "Xi Jinping OR Putin OR Zelensky to meet "
+  },
+  {
+   "title": "Trump and Xi Jingping to meet again after Nvidia scandal exposes tensions - Fox News",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMFVaVEVZTElxM3kyTWgzNk4wN00zTGNYMHM1TG1Gd01iUkNUenRXMi1BVFMxQ2hEUEp3YzNVU2dmSll2R2pCMDlNNXJUYmNLdHVBb290d1VNdF9JT1FwU3M0LWtlLWl1djdzQ1UwOC1QU0JISnVMb1QzVEtsdC03aXFtZHQ2clZHeTFhVWF0c9IBlAFBVV95cUxNU2hXWllSWTJDSmlLRkVOTy1xU3ZvOUFOV3UzdzlqTjRkYUJwYU1XZ1ZqVUowd1RWWUVPUUFiYnhDSTNzU29lS0Z1ZkJGRkF6bHdqRk5kNWVYTnBVeVVSTlBiTjdMVFhTMnBCQmViMGFvWEZaLUdnNmhfejNSYTNlX0t0b1FFMW1MdjVad3pRRGk3NTM4?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "Trump will travel OR visit OR meet OR at"
+  },
+  {
+   "title": "Trump To Host Xi For Dinner After Miami G20 Summit: how 41 outlets framed it - NewsCord",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUTdPTVU4V0JpNW93dlotX3ppYTUzV2Zfa0QxU0VpY2h2RDBYenF1dHpwNFhuR2t6YlVrclF1TFhmZnBlMEI5V1RrT09PVFdONk9laERlRl9haVh5VGppLUJqRU50b0tKbVBmZmludHV2aU92QU1xdlZ0X1NZcmE3WjR2NF9qeXRrbXNHY2dfNjkwcFZzQ1hxcWVMY2taREJfWE83MWMwYWE0eDluSkQzZFNSLWF4MUt2UmpHTUFSMzhVRzlNSElaQmVTMHRVTEVZRktDOUY3dzhUOEp5Wngtd093QnJmUQ?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "White House official says Trump will att"
+  },
+  {
    "title": "Trump To Host Xi For Dinner After G20 Summit In Miami: White House - WE News English",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdktsR0IwU2JmRmp3X095T3dlOF9ibVZjOVFzYlh3b1FVa2xFc2hyVWVlNjY5YTEwUk8xZERYYlV5WG5lVW5FZzNXcUNFaEpINmkydG9QNEdpVUVLZGVteEN3UDdfWE1DYm94cHlCU3U3N0kzQV9ySTNkSk1yeGYyVlRzcWc5RGJ0MGxHX2dMcGRIckdRUUI0?oc=5",
    "d": "2026-12-13",
    "first_seen": "2026-12-13",
+   "q": "Trump will travel OR visit OR meet OR at"
+  },
+  {
+   "title": "Trump Says Putin Will Attend G20 by Zoom as Ukraine Remains Excluded - UNITED24 Media",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZ1pjdFJyd3NJYWpoRU1TaFFPUTR4NXhqcUVOcHlpeXdaQ0o0ajFHN2RBbTJ2ZUFyT1oyQ0g3b0hPNGRDN0lBTWVnM1hYMjhzRlNWWUlWWGNpZk15enV1Uk9PdnliQlA5aDJVY01CcXYtWWZZdU1BRFRiMFdpTWlfb2Q2VEozcmV6b2UwVFJVRjIwSVphS1hZVFZBVklhbFI5bFpJcDIzOG91dw?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "Trump will travel OR visit OR meet OR at"
+  },
+  {
+   "title": "Trump Says He Will Meet President Lee Jae Myung at G20 - 조선일보",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNU1WZkVSaHNLTklPU0hhREhNeVhsR2VsQWFTcllKUC1uem9kUlFWS3dVNGlaVkU0c2l6R2pfcGZRYk9mS1k2Q0Ryc3ZDelBMREtzeHEwenEtTlJyV2N5WFQ4alRUU3BNNkljZVpvazJpcHpVeFJvQWsyZU5VT29neTF3YVNMdjZo?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
    "q": "Trump will travel OR visit OR meet OR at"
   },
   {
@@ -731,6 +1116,34 @@
    "q": "Trump will travel OR visit OR meet OR at"
   },
   {
+   "title": "TWA00 加權指數- 下週重要事件與數據預告- 股市爆料同學會 - CMoney",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DQXVxQkh2RkRHZFY0cmNreUJFWEljN3p4VDRBMzlvQ0UzSDJRdG53b0oyeVpIYjJONTRqbDU1V0tScjdqTEtXX1U3Ym56RTJYcDdXc1V0ZXc?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "本週重要事件與數據預告"
+  },
+  {
+   "title": "Senate May Call Rubio and Bessent to Testify on Nvidia Scandal as Lutnick Faces Banking Committee - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMFgyZ0llc1R4X0hYdERLWDJsc1lyZ0xwLV9RSWtBT1RLMHFmS1ZzZTFuYTVmdjI4dkRTTl9VaV9iSWVuVGEwYl9jUlBEWGw5WEFxbkJQM0NJMDRMMDdLQTRJMzhtYUZDaDlOV3EzcFhoQWNWeW9pOEdPalN5WHI2dkhfU2pLZ2lyNFNXMTdR?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
+  },
+  {
+   "title": "Sen. John Kennedy says more Trump administration officials may be asked to testify about Nvidia scandal - NBC News",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT3VfTHQ1UzJ3em1qUHVwcTdOd1hfQk4zZXZNb3dlOU0yTUMyNmRKa3lBbDUzNnhrZG1oSnp2UlVkZWpXNC02cVkyQl80V0szVzdfdF9BUVlSWUpFRzBDejZzb2pNTzNJc1lqVmREZ0VEZVJ6LW9UYU5xYmtYZDNlTWxnc2tINnduU2t6U2JHR3NwM3BZWm56NUcySlJWMGxRM1BkMGFORGVuallUdFo3YnFZUHZ5U3Fs?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
+  },
+  {
+   "title": "Putin to join G20 summit virtually, Trump says Russia will stop Ukraine attacks - Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPT0Vwa1dRZk0tVUtibG84MzdrUGJPY3B6YTJ3R1B1UmlVSDh4UEI3b1YtWVZCWGNnTHZ5WVNMQzBBZkd0cjd1ZXhKRXJXbXNic0FjcVlFYXlTeFZYdG1nUnhtUWVPenA4LVhES1hwNldBbHdnSmxtLTRmd2xpUVg4Y0R1VE5LQXlwNjlBQkhqQmp4VU0?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "Trump will travel OR visit OR meet OR at"
+  },
+  {
    "title": "Putin to join G20 summit virtually as Ukraine remains excluded - The Kyiv Independent",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMWdYakxqaUtJUFA3QW1jN09ZaVhObk02ekVPTEtiOURjU3B6TGllSjRPZUoyMGpHTlMzNnh0OXpBMjdVbndqNmVSUmwwNXJzaFQyRlpsS3JaOU9tUTZsdWVUN2FubkNuZnJqSC1NWWlmNy1ONS1nMzkwMTV0Y01qOXd0clY3RGt0akxHdGRubGlHMEhxR3c?oc=5",
    "d": "2026-12-13",
@@ -738,10 +1151,38 @@
    "q": "Trump will travel OR visit OR meet OR at"
   },
   {
+   "title": "Putin to join G20 by video link, says Kremlin, as Trump prepares to host Miami summit - The Guardian",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOFVRbWN1MTU5alk2c0twX09hZUdGRVAtYlFhQVRYajJ2LThPSEVBNW41VVd3akdyamlpYUVxdWNjVUdIeG82QWVTSjRiX255bDdiYjFsd201TzdrX1A5Q08wNUlkMER6SU5BeG5wWjNnOEJZSUtCV21aNUhpV0VVU0tOVGlwaGpCZml4bS1VVFhiSmNMUUpwYVd0aDVINXJrdzJuM2xvRjN4LTlvYkItanpmcGN5aEowWnFN?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "Trump will travel OR visit OR meet OR at"
+  },
+  {
+   "title": "Putin to address G20 by Zoom, Trump says - The Telegraph",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSjlVbmV0Zmk5ZXRqcnBuTlZ5MFJBZlFUT0JoZmpGM0R5T3VVNVZGNHpnbjl4alRpNFd3RFdQRTRSeXZlZEhzQmc0d0Z3aGpZOGJPb05ZMXhkZnBtZjdyM3B4aWxzblZLTGR0YkFUM0x4V0FvaVhSVGpEMVlqU0ZEcFNRc1Z3QQ?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "Trump will travel OR visit OR meet OR at"
+  },
+  {
+   "title": "President Lee Departs for US to Attend G20 Summit, Eyes on Possible Meeting with Trump - news.sbs.co.kr",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1samkzb25fdW5zbFJlb1pIZmxMOGhGeVVxNjhuNzJNREdiUDhfTTE1VGlvbTRvQXlBMC11UlFTWExuOGRHQ2RsVVhLUXgyYWlQY3lOTUFRTnBKc2FWRW1ucVNxTG84Z2E1SzNfcmhn?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "Trump will travel OR visit OR meet OR at"
+  },
+  {
    "title": "Prabowo to Meet Donald Trump During G20 Summit - Kompas.com",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ2w2MlAtcUMydGYtN2VwNEFuX3lyRi1xb3BTM2NjSzVETTB0VjNXb2pMZXJCTjdGa2E0RnhFbGx0WEl1NXUzcUp4dVU5VWgzR2hScE1xYXlDQ3ItNHFmZWpJNVUwaGpXTmtBLW5VNGhFd2w0RTFwN08wQ1ozOUlZNldZTXhudjRVMTBLeWFOMDB1Z2JPYVdBbS1R?oc=5",
    "d": "2026-12-13",
    "first_seen": "2026-12-13",
+   "q": "Trump will travel OR visit OR meet OR at"
+  },
+  {
+   "title": "PM Takaichi leaves for U.S. to attend G20 summit, seeks talks with Trump - 毎日新聞",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1CMnRadUViWEJ1Rm5MS0dwQmZQcE5Xb3pzY2plSzR6YjkwTjZiVmcwU244UHdRNHBOU3FYdXg3ZzNLMzZMNWhVSklMYzRUNE0yTUVWQzJaQVoxUEdHd0VhVnQ5Yi1JcGJtSnNPRm5YNHZraUk?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
    "q": "Trump will travel OR visit OR meet OR at"
   },
   {
@@ -787,6 +1228,20 @@
    "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
   },
   {
+   "title": "G20峰會：白宮為「川習會」降低預期 | 德國之聲 - LINE TODAY",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKbWU3bTc1cTFJZFA2cGEyN3dYaFFyN3FOQmUzR0FlUUtSTjlsXzN6RFlFY3RQb3Q1d25VVGtuNkN3Q1BBbkFIT3RzX0JfTC11WWZIalBn?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
+  },
+  {
+   "title": "G20峰會：川普将設晚宴歡迎習近平來訪 - DW.com",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQS2w1YTZNREV6Z0RBSG9ld3cycVdrUHRwOEZqeWxoTGMyc3BESmhrV0V5c1ZxdGNxS25MZFlQWUs0eEtKT0hsN0l3Q29wUi1sVWU5V3A4NFdBcDhLTTI0TDB0R09HSEpFQkozM0x3VHNBTmJ2ZmJnSUlXa3ZPd2VhQXl5TG9GbDctQ3JvangwZzU3eVhzVE9qS211VS12MXlLRHJZMHlIZFIyazFFTWg1YUVFWUlrRUx5VlAyaWg5M1VtLWk0cWVGOHBEandqa1VsTTVCUmFsLVhSR0d5Yy1uRmlIa9IB4wFBVV95cUxPemQzOVZjdklIT0VVSUxaVzRXWXZpNEdxVnV5R3RXLVRpdVdQQ0QyeGlVVHZNRzBvVVRfOFZreHJDN0lhZ0RQTkI2NkdaN3kyVFlUb2huanVRcE1sOUtWMlJSU2lFX3ZtOS02QjJxZnRZeFM0ZjlCcXkzZ3ZoSFVIczJiRFpnQXhJdGE4S25ERG82emFpYk9MTHFoNzh4MHBFYjA2RElqekNVSlJOR0ZXTVZBaXB1RW1wQXpVNGNsdk5yS1picE1ZT2ZrUTBrZW5QNE1HdmNXc0tqX3Q3WWVzVzJfZw?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
+  },
+  {
    "title": "G20峰會週一登場 川普將與習近平共進私人晚宴 - VOCO News",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8ydHJSV0hXZkFjaWNXM3lwVU9PQVR5dlBndWZwUkl3aTBqWTFNSEZmN1hPcWJSRlM0NVo3WjdZT1ZYQ2NXY3JLb3NwdDRIb1NWYlBwTWhQOUc0QThZV21Od1EzTV83YmRNZFJvWDhXNGd2ZW9TdVpz?oc=5",
    "d": "2026-12-13",
@@ -822,10 +1277,24 @@
    "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
   },
   {
+   "title": "G20峰會將至 川習會等五大看點搶先看 - 大紀元",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9GbWRhYUNaUlZHZ1BJM0dvcmNaa2owOHMwSmZISlVHcklOdnNZWUZLNmI5M3YxR1BmbEVva2Z4NnlJQVVibWdGWG50eUd5RUVTQm9jYzZocnMtdXFtWlNsWlRn0gFnQVVfeXFMUDdFcGhUaFVObFdvRTl2RjRoYjJqME5kZFA2VjdJYXBlRnhwX0tDdko2YlM4d3dnX1MtYnBac1dXa3l1Y3dVVW5EMFg2WUNBRmJXYkQ0bHhoYmpMaENhNHJKcERZOHlVdw?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
+  },
+  {
    "title": "G20峰會將登場！川普週二晚間將與習近平共進晚餐 | 民視新聞網 - LINE TODAY",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwTFg1TlE1bi1RUWVERXI2NUNtbkRibEFtekdSSU9Qc0RnU01hNkRjc1VZSG9TRHRYTnZMV1h0bEdpTlFodTBoeDlpclhXM2xTTFUtQXFR?oc=5",
    "d": "2026-12-13",
    "first_seen": "2026-12-13",
+   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
+  },
+  {
+   "title": "G20峰會將登場！川普週二晚間將與習近平共進晚餐 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zUjBORWRNQ2pCR3doN2lQa1JNdThIVzNqaHVWR3ByS2xJRGt5ZmdNSGZBSGRyVTRkT2pzTElCejl0cElMRjhHVTVQRGk0a3p5VU5JSTdmV0tFMzV1aDBlNQ?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
    "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
   },
   {
@@ -843,11 +1312,60 @@
    "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
   },
   {
+   "title": "G20峰會前夕川普力促烏俄停火 將會晤習近平共進晚餐 | 民視新聞網 - LINE TODAY",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hc25pSzJYWVEzWXpNQmxSeXhOT0Y5bllCeDlJWmhSS1p4WlUyMi1jcUNSNFNLNzFtQ2VmeDlPTnN5YllRUlFlZ2QxTE5NWnJjRHBfMFM5OGpyOWhBemp3cnNuZVNBeTdfR2EyN2txQkE?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
+  },
+  {
+   "title": "G20峰會前夕川普力促烏俄停火 將會晤習近平共進晚餐 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0SGNRdnhZaEZOVlo4alZ0WEwyOWEzckNhb2hkb3RCV0NNNjloYVB1MWxoLTIyaEgxbnRsOXhobDJ4QjJUZVBhb25iNzI0NFE1YnIwS1l6d3U1dXczbmRVNA?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
+  },
+  {
+   "title": "G20峰會前夕 澤倫斯基籲盟友勿忽視俄軍攻擊 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJRm9UZlk5aENmT3VHRTd0RTh5UVMzNmtpY0FTYU5JMHY0VGFRQTREc1FqOElfOGtXMTBlS1VKQXhBSGNFTkp2TFFCOUMtN1pTemR2NlVyVUd0RndydnZYQ0g0TUd5QdIBa0FVX3lxTE1Gckt1cGlEYURMUGxuX1ZQc19EOUxqSlIxRG1hNHJQMGZVZU9pYmwyNEc3Rk00NU1QdUoxOGFLemtqSE9tQThMUm9oM1ZvS0hBMHlQQmtKZl9DajlDM3oxejFwNWV3bFpwRDkw?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
+  },
+  {
+   "title": "G20峰會前夕 澤倫斯基籲盟友勿忽視俄軍攻擊 - 經濟日報",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0dVZvdmZFTDVrTUFJZXQ5dUNhdnd3OTktWnJORlJoRmhsejEwaDZTOTlTWHoxV0NlbTAwUWVLYjNOUnV0dl9tMEhUci1kZEFPeWMwZXlUcFdGZDh0YTcwbFRWV2EzRmdEUVVEbEFlU3hKX3hBQ2dV0gFfQVVfeXFMTzZ3b00ta1ZGcnMtbVZTcE41aVRISDFrdXBDVFNhYUNHeHhQbnhrM25ZM3VrZjB1NEtjOW5xanExbHZnbkZUYjZteUphUkJIZ2QtUzJESl9pM0NZb0FMcEk?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
+  },
+  {
    "title": "G20峰會丨白宮:特朗普周二設晚宴款待習近平 料商稀土等 - 信報網站",
    "link": "https://news.google.com/rss/articles/CBMihgNBVV95cUxPRkx4VGhySkxxczROY1lNeHBvTWJUTmN6eVpZYW5TUFRaRS0xajJXdklIaG9oRUUwT2JnVHJib1NsRjRqWm55VkpxZmVWT3l1SkMwSXRBYkdJUTBJMUtrRmJ0ZmxKRVhPTnZVcTJOMEVZLVNQRjE3MjU5WW5FalpVaVBfZUU4VlU4UzliOTNldlNpM051SFRHTHJjdzFMUkM1d3BWSUtObkdjN0dERFRzTXBtekc2THZXRHRSTlNyX29nb3VaODZCOTB4WTdRT1ZseHItMkp1dnNwNVRBWlJlWW5tTjdabVIyQlJ3LUNtYXhLaGwzM3hVam1ySjVfYnFMVUlyS0FnUjNrQXk0YjJ2MGRtX21LSWVoQ05MU3FxRExjTTVhTVM3d1BvR0FUZkZZRlRSbzVySkpnNzFmQUlXdHlNcmR1d1NyUzNicFVVbnVKWTVZd3p3M1NJNUh1N1BsVUc4ZDhNc3JmX3VWSE8xYTY3NnFzaWlxUmJnZzFIcXQwMDd1Wnc?oc=5",
    "d": "2026-12-13",
    "first_seen": "2026-12-13",
    "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
+  },
+  {
+   "title": "G20峰會丨白宮:特朗普周二設晚宴款待習近平 料商稀土等 - 信報網站",
+   "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxNX1gtWkFLUVhFRGdYNmpIejJzbk1Xc0xqN010TV9COFNLelBWQThFajVOWXRlUDNJVlJWX2NBRFFuSzFwak0yNElFTkEzeTdOZXNDMFlZdVZmSTIxOTIzOU0yRWt1MWduc3oyRUhwT0ZtamRWMFBuRmUyM21OWm1rRV8wa0Y4dnZoWTlWdFhsQ1o2Y0RrNlFacWhCYm1RTzJpX19FdEFMRXExQk80QnBwSTNWbl9BbFJRdWdHZGxmSEx6SFdPZ3REQk84NEc1bUl4UF8ydXZyY0Vzd2pEaFdBMXJfSzA1c0I2cWhLSW9XUnJmckZqbGZMbjhkNlZIcnF6YjBOOWxFSXNsTGdqcl9IVWtpVkM3Tk1PeEVrSURsRE8xdmdvMkhmSTYyVlJrOVpnLU1SX1NSNm8xRG9yVWVKUEZQeDdfcVk5Qm9DX045Yzd6VFR4Nms3RDZVMWh6X3d2OFNVQjZ2aFZQU0RvYUhOVmpwQ0hDNThoZWlOag?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
+  },
+  {
+   "title": "G20峰会：特朗普将设晚宴欢迎习近平来访 - DW.com",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQLXVLb3JzQ3ZBYXU1a085MWpTLXJ3cGlQT1ZLMGlIXzkyaVVuTjlUMXJuYWFZZHN5R1ZOWkN5OVVhMXZNQmxRRWMxcXV3MFFGSXpuaXlZODZSSVg2dFBjM0FPM1U5V3h2ZTlSS0x2Si1NU0RvTGRmTGZWQUpvQUFRakxhcURPdlBvVjYtZFRQd21XQUtfWmZSTWQxaG9IaTV0UnQ4cjVBZWZ4MVA0aHE5R1dBXzk4ZkZacklYVXVFQ0d4Q0FrQWtFS205V1VEbHluN3FlMUVnMXJwS0pi0gHcAUFVX3lxTE5RVks5NlhnclItZkxQYnBYTWRIRmUydXVjSHFETC1kQTBFcFppbFM5SGVPZGsyYjJDYzY5XzlEZjdBX2lsQTZ5NmJXQzYxTnk1bXZJaFU2M0V3MVU5T3dnZFFPcXJVZnVEQlFhVGt5Q0l6UG9rQ1RqQkRXZDcwcjJ1VGJXSWVkNWlla0RlWmF6TFpkdkE4UTFiLVF6TE5SRkdjRi1DcFp2U0cxcU5SSVhpaEZtX0NuMjJfRE9IRUV2eWx1WC1JUFF3RVduZExyS29VcUFPQXZ4SEJhYlg?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
+  },
+  {
+   "title": "G20峰会在即，世界期待中国声音- 中国日报网 - China Daily",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FaXd6WkdCOTVZM1VrUUVFOVNiRUgxcG5nemt0akVDZ0U4aTBrUWxYNHduQzh0T1FMSXRaOWVpWjdGSHdVY25NM3gxdEh1cFppSm5pRi1temdmU2VBTWpnMlVGSWROMnJjM1lMcnhrSmd1NGVxZm4zRVM1Wmh2Wms?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
   },
   {
    "title": "G20: ‘We decided to allow it’ – Trump says Nigeria, other countries asked to attend summit - شبكة تواصل الإخبارية",
@@ -871,6 +1389,13 @@
    "q": "Trump will travel OR visit OR meet OR at"
   },
   {
+   "title": "Donald Trump to meet Modi in Miami during G20 summit - Mathrubhumi English",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQS3hNdV9EZHh6eEEyeVVhTGRpSDRJUC16b1NJWnI3MnpVcmFPM19LZ3FibE44bzZGQlZyVnd3cFM5cGZJcWg3em94dWRnczBLanBoeGF2OXJ5a255cFhKSEREenlhOVJRMHlrTk8xNHBjQ3Uyd09YWnV6c2hwTXQxbmlNWlB1OW1Cc2stTHJtY2FsZ2ZwMkt4TDJTUDRDSVI5SDd0QWFoQ004bTZyYXZXVl9kUVRLVzjSAbcBQVVfeXFMUEt4TXVfRGR4enhBMnlVYUxkaUg0SVAtem9TSVpyNzJ6VXJhTzNfS2dxYmxOOG82RkJWclZ3d3BTOXBmSXFoN3pveHVkZ3MwS2pwaHhhdjlyeWtueXBYSkhERHp5YTlSUTB5a05PMTRwY0N1MndPWFp1enNocE10MW5pTVpQdTltQnNrLUxybWNhbGdmcDJLeEwyU1A0Q0lSOUg3dEFhaENNOG02cmF2V1ZfZFFUS1c4?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "Trump will travel OR visit OR meet OR at"
+  },
+  {
    "title": "Donald Trump tells Volodymyr Zelensky to travel to Moscow for peace deal - The Jerusalem Post",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14c24tNGVRektLRmNTdldhNkRrN3p4NmpianFnNzNLcTFLUXlqdzVhOGlXUTlEcFlfR0xDRnB1dGxPXzZtQzZQanNaUXN6SWxKNUpPc1ZpeXNQd19iZlFv?oc=5",
    "d": "2026-12-13",
@@ -883,6 +1408,20 @@
    "d": "2026-12-13",
    "first_seen": "2026-12-13",
    "q": "Trump will travel OR visit OR meet OR at"
+  },
+  {
+   "title": "Bangladesh, Maldives likely to sign MoUs on shipping, defence cooperation - The Financial Express",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOekpTczFnYTFjN2xEZUZjZUxHWWtiRTB5RVlDb1V1aUo5NWNMQmtYMzZrOGZlNV9lbnZnWGw2aEloYUNkRHFHNnRGcy1oeDc1NHdHcmVEaXZiMVljWmZ3a1Zybkh6YnhJZ1BCbnJRMWNlVGJUYkRzbndJeUlXMUF6SV9zcHdtVUtlUE1rbm5NcTlfZHRQSHEzbmR2d0l3QzlXczVidlpLVl9vY1M0cFh3aVZPdzQzUQ?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "peace talks OR trade talks OR ceasefire "
+  },
+  {
+   "title": "AI股重挫後再迎3大考驗！甲骨文、美光下週公布財報 盧特尼克17日赴國會談晶片出口管制 - Yahoo股市",
+   "link": "https://news.google.com/rss/articles/CBMiigRBVV95cUxPbU8xbUExcHByRk1heEhLNFZXSWVQbm5qNU5BZFZZNEFCZURqRW5fM1JUZjllVGVVcVhacEE5SkY0cU9uVFZMLUxISDJ4UHN0SFhuR25zcUtDdV9PcjFqbzVkcllSQ0d1WjJNb1dSNXJPMTZUTVdsc0tPVkw0LUw4cklSdVBMTVBMV2xjU2lsd2dWb3NLb0xrNmZfLWgzNnlsU0hjcnJfU2tCUGRTUVZTNHg1NkdwajdnTzk0U1NuWUlKLV9JYlpDQTlkOGlSeURhaFpCYWVKOS1GU0hFMFRhMmw5eFVFM1UtSmJNYmtsQ2tmTHRTck5NVmVWMDNvWVQ1MUV4TVB5QjlIQVNYUmFnSG1BQ2lFd3NvN0ZVWWY5R3kzYUxiSHptd0NBSVd0ZmpiOHpvYThsYmdxSTFxZVhzcFV5cnNJdG1wT0p3U2hZN19kYmZNWlROTHlCS3NXS2R6YTk4M3UwdGJLMXUwOWpaUGRjSnc3alFyS1N6bkZmcGFPUUQ4amJFREFvNUdXS0tOdTZObFFnZzFxZXNpbEk1ZTVkZ05hQTJaYURTdkpUUVExOGkzV0R1aXpjZUxwaG9Pel9XcDlnbi1NcU5qdHdvcHBxckZBV3pKc2lGcWtXc0dUczIxaEx0M1ctdWg5VUtheTJyQkR3TDlLUHVZS3g4UXJvcVdiQmFHQkE?oc=5",
+   "d": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "q": "下週重要事件與數據預告"
   },
   {
    "title": "'Fair and reciprocal': Trump to host Xi for dinner after G20 summit in Miami - The Times of India",
@@ -990,6 +1529,13 @@
    "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
   },
   {
+   "title": "習近平將赴美國出席二十國集團領導人峰會- 國際 - 香港文匯報",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CX1JLdXZSLWh1VHE1eWtvMEk1TmhEQmcxVWpldmxLS0IyckJ3ZDZmTUozQi1ndzEtTEFZYmNZci1peE1UTkpiSjdQR2xjX201Q3RRQ0ljMTJ3UWhsWWVZUUp5TGY5Ml9RNDRJTGIxRUU5bzluYUxV?oc=5",
+   "d": "2026-12-12",
+   "first_seen": "2026-12-14",
+   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
+  },
+  {
    "title": "習近平將赴美出席G20峰會 - 澳門日報",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GQ2lPdzFocU1XaDJyajc3Q053QVMtT3pscElmR0p0UnFHNi1WUkd3VnBhVlk5TXp5T29jWUMxR1YzQnhqQmpTRlB6NGtYb3lDZlRZakJYdDNrT2l2SjlTeHZUcF81UlBv?oc=5",
    "d": "2026-12-12",
@@ -1053,6 +1599,13 @@
    "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
   },
   {
+   "title": "特朗普：将在海湖庄园为G20峰会与会政要举行晚宴 - 京报网",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQUZiSU42eGJpTjNFbldMWFhJY05RVC1JRWV0dTlMOV9uMFdVeEp0dkNvV3ZCSTFESGlaQzVTQm9YNm50MjdKcm5pNWM4Ti1HV0pqUnljMjZrYnFQMEc2ejRlN3AyOTc2SUl2MWJwQXdQTzNLMjRNWVduVDZ3ZExKa0tBM2Z0dHJvUjlWTmMxZGZoYW8?oc=5",
+   "d": "2026-12-12",
+   "first_seen": "2026-12-14",
+   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
+  },
+  {
    "title": "特朗普私人俱乐部举行G20峰会 学者料形式大于实质 - 早晨报",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XQy1lQXVhUlZRcnYxNGNFbkFPNzZrNjh4YkdtQmNRN1VDbjFXLURqY3pzYXlpUkY2WlZuMl9Vd2tCY1Z2MUU1ZHNYVW9zSW13Y05Wcm1qSHZwMzE1Q0xFalZDbzdDbEVXbXZYRQ?oc=5",
    "d": "2026-12-12",
@@ -1093,6 +1646,13 @@
    "d": "2026-12-12",
    "first_seen": "2026-12-13",
    "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
+  },
+  {
+   "title": "川習四會 確定下周登場 - 經濟日報",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50aFMwYTRLQWRJUFUzMFp1aWw2aU4tdkpjTmZGNUhibktQYXRQaW1ueGFKZnhjTXV1SmJBeVY5ejF1VXBPWi15QVZ4VGV6N0h6aFA3Nm85LUhtd9IBX0FVX3lxTE0zMHo1dkRvOVBxSy1fT2xQRWRrT2pDOXZjUncxRGdLR0hlMlFBdG9nWEN6TExyN05uVm9kN0R1VlptUkc1dDJ0UXZJTnNGRGgwRkdQcVQ0X210WlVkNnVV?oc=5",
+   "d": "2026-12-12",
+   "first_seen": "2026-12-14",
+   "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
   },
   {
    "title": "川習四會 確定下周登場 - UDN",
@@ -1249,11 +1809,32 @@
    "q": "Trump will travel OR visit OR meet OR at"
   },
   {
+   "title": "Watch live: Trump to headline first GOP midterm convention - The Hill",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR3Z0ald3LW1Idmo5Z09LR0lZYXN0cjZIaGl6dFB6T2RpcmZnR0FCSkdBVjRDZjlXYnlDLUtIOWtBV0FnRkh4QmY0eHJIaXlUZUVSZFZlOTlQUkp5cHFzVGttelAxaXplcmhmMUtoajFHdWJuZDJkQ0tRWmk2OGlMZno1X3hRV1lDWl9yVFlPanY1Q0JMVmhCb050UdIBoAFBVV95cUxQajdNZlZOM1ZNU25qVmpNU0FqSnRfZ1l1YTBBd1l4NzF6QzZSM0ZBb1o4dVN4Zk1CUUlDUjNFdlFvY1FJTWc3Q3Z3b1QxTmZVVzNpQjhreVFjNDJ1Ry0yeV9xNmQtZld5UE44MjZ1dTR3YnVEWmItN0dRWkROUDBGUmF0WWc5UElaTVlKRy1PbGJ0OHp5ZlU3QXFNczI3bTdL?oc=5",
+   "d": "2026-12-12",
+   "first_seen": "2026-12-14",
+   "q": "Trump to deliver speech OR address OR ke"
+  },
+  {
    "title": "VOA今日焦点 (2026年12月11日) 特朗普总统将在G20期间 与中国国家主席习近平会晤 - 美国之音",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95MkVaX19Za1lVMV9vZDJtaWNXN19XY3NLSjVnZDZzSkJkNFplWE1Pbl9HMndJaGx0V214QUFBY2x2MFVGTEF4YmJjWl93VE4xTjByTkR0Z1F3Mlh5UzJXckZyVWZENktQZ21n0gFuQVVfeXFMT2wyTEstaXk5MFpVakNhX3hqMFM4OXFUU2ZBZ0FLXzFNYnBNajVzblRURnlVRlFDZ0luczJxQVpHN0ZzVTloYW80TUxmeHNmbUducEotekxTbndKZ2VsMkhUS0Z5bEhrajNmWnY4SUE?oc=5",
    "d": "2026-12-12",
    "first_seen": "2026-12-12",
    "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
+  },
+  {
+   "title": "Trump to meet with Putin and Xi in China next week, US officials say - ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNm15SWM2empiOXZGQ3B2dzhqclI5dHNFNU1iSnpKa2dwRkJnLTlTMHZmWHlWQnJCeWtBYnYxLU9pNmNRSzhHR0hSMFZfYzUzOS1oQ0V5eXdUQWUwRFBFMkoxeUY4VnJxSlJNN2tKc2VRbDVsMEJ1UEYxWFhmbnQwUVpqVXlVcGM1a1Qzc1dobUM5SWdNeHfSAZsBQVVfeXFMUG9rMFdQa0lNWHV2MkVISlBWbktMZURzRjZfRl90MXBNTHduS0ZHemtvWl9qdjFUYWhEeXpoSlJpZGlMZXRJbTZxdmdUd0h4YlZnTy1jOFpJeU1LTmNHNmdBMUFJSEJrakhVTTNyNERfdVF5S0NzU3NxQkhqUVZ6WjFSR1ByZmxtY2Zvdkh1dFNUNzJTb3BnemxHUWM?oc=5",
+   "d": "2026-12-12",
+   "first_seen": "2026-12-14",
+   "q": "Trump groundbreaking OR ceremony OR fact"
+  },
+  {
+   "title": "Trump to host G20 in Miami with Xi dinner and Vietnam trade pact - Dosya Haber",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeWVIdjlqMEdRZkVYV1FwZW5ILW5vTGF3cHd1NHJtR3FqN0NVbVhSanI0SjItb2lTSkpVa2lRdWtHRTktYTAzNDJ0T1NuZ1dLN0xRTG00Q2VubVV4aW1oQ1FfSDlURnpTMFFnMjdMLXA5WlFIdnJvNEt1RFR5VjNKaXVIQW5GUFRja3hwSEJVaW8xZDk4andzblRCRjlBb3NYZ0VFZ2xFVldFTXM?oc=5",
+   "d": "2026-12-12",
+   "first_seen": "2026-12-14",
+   "q": "peace talks OR trade talks OR ceasefire "
   },
   {
    "title": "Trump set to meet Xi for the fourth time this year at G20 summit - NPR",
@@ -1267,6 +1848,13 @@
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVGo0aldYQlY1YVRuQklISHBWWThPMTVxeVFHNHlqSjNsaklFbFBITE5ZWkp5MnpITzJoTVd1QXhfdGlmOTI5aHdJSTY5WDZzMnFOVHlCOXRBSUcxR3ktTnNFcUlsWXhLcFg3U1pOeWdKVkJoZDgtUEZNcEpfbGRWY3FvQlBTSHVQN0FZQ2JFa2RoMkNhcGdNSzR0RXViUjBienRhajJfU0dJOHBycHVv?oc=5",
    "d": "2026-12-12",
    "first_seen": "2026-12-13",
+   "q": "Trump to deliver speech OR address OR ke"
+  },
+  {
+   "title": "Social Security's 2027 Trump Bump Is Set to Deliver a Welcome \"Bonus\" for Up to 35 Million Retirees - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSWRNX2ZXTnZPVTVJRkNoZG5rUzNmb2xva1dpT0F5WWJnbmZjOGdnVUxGT2dTSmI0aWpKUlMyaGFVRUtWbEg1U1pGcE5tejVxUWtJOE40aTY2X3pma1NvZG5tYUcwM0lydlFKVXpZT3lBR0t2WWJiN3ZZTl9hMURXc2Z3?oc=5",
+   "d": "2026-12-12",
+   "first_seen": "2026-12-14",
    "q": "Trump to deliver speech OR address OR ke"
   },
   {
@@ -2075,6 +2663,13 @@
    "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
   },
   {
+   "title": "川普：將在下周G20峰會與習近平會晤前 延長跟中國的貿易休戰期 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE44VjQ3VzdHTnEtbzhnZG91VkRzWWdoVEZYRmVESUZJSzhMUVFNWEM0M292R2k1UG1zSGU2MmwzSXlYRUxFLUo1QWUyRi1uSkF10gFWQVVfeXFMT3o4WmV6SktTSTNMckUtLVd0a2lxcWZUQlBEek54dGI4cGFuRjRvUlRsd3VuNEdnWDd6ajg4TzN3YkI2dlJKY1ZkWjhvRHc3eEM2SVJzZEE?oc=5",
+   "d": "2026-12-11",
+   "first_seen": "2026-12-14",
+   "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
+  },
+  {
    "title": "川普：俄罗斯将参加G20峰会 不确定普丁是否出席 - SWI swissinfo.ch",
    "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQeFV6aWQwVlcyUE84cldZUENsaXJuNWRCbTJnMGVham00THFRSE93YmxIVktNR09GLTBtNEQ4Uy01eWMtOTE5UHN2cWJDTVhnaTVIdjdSMmRDRG5fX2FNemJhbHF3THNzam1MMk1wSjRUQWZaSTk0US1mUlZ3V2NET21SOEVuM2N4ZjViQkowS0lxWS05UHhoYmtBNVVKcFYwRFo5aEpUeXBzalJvYzFiLVNPcHEyZTZnMUFCVk1oT3IteHpVY2ZnclBNOEI3SHRhbjNoLVdueWpSWmptU2QzeWw3R3RYbkk0aXdhbXA3X0pFYVZiNmpWTDVDMU15NkpJYTRUYWtfVXNqNExLcDJIT25lQWNHQXBCd2RSa0EzT0Y0VEN6ZEdJT3dJVlZlME41MFBFVG9JSGlRRFEydk90blIxOEI?oc=5",
    "d": "2026-12-11",
@@ -2206,600 +2801,6 @@
    "d": "2026-12-11",
    "first_seen": "2026-12-12",
    "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "北京：中国国家主席习近平将出席G20峰会 - SWI swissinfo.ch",
-   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPUTk5dURsUzlDX1pLcWpYUElSZ2JKakFwNUdPbF9QS2FPZ3NqbVFPOFhacnBGTklfb011Yk5Sa0NfU1hzYjhJX1VBS21JUFJMV19YdGlTMzZFRjZzWDJDOTJ2UWNlODVFdUxPQXlrc3R0dy11SC16S3k5aXR5Z1FXal9JTElqM0laVmwxWmxHNXB4RDE1MWIzaE83X1FoSHFZX1R5ajlmZ3pGUlVYSlAxeS1jUERLMWRidU50bmlLTnBOdzVQY2RyN1M1djY1YnU3S25OdV81dG9lZ25KcXByUmxUaHBENFNSWHNZMnpjbWNCUC1lb3hHby1hSXlIYVF4VXExeEdBRmU2U0tRUkRNMVNPaDU2YjNqWmFRbFBBSQ?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-12",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "劉必榮：特朗普步入跛腳期 中美峰會添變數 - 中國評論新聞",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96LWE3clZ5bHhoMXliVE52dGlMc1pReTQ0V0dWeU5kZFE2ekJhT2l4OThtVEdadjk3c3BJbXBRcVJFQWgwczQ5Q3Q0V2g1c01WUVp6U0RSRDhFQQ?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "川普 OR 特朗普 動工 OR 动工 OR 剪綵 OR 剪彩 OR 出席 台積電"
-  },
-  {
-   "title": "劉必榮：特朗普步入跛腳期 中美峰會添變數 - 中國評論新聞",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01X0p6SFRhcld3Z25wUGlhT1hDSjZ0N08xSnNhbEs5MnVydGFySWw0ckx1N3M3azJ5VmhJWGNMV1Z0M3NBQUZsazZiMzlHTWh5SUtQSkxCWnJ2WFlfaV91WWFLRXB2cms?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-10",
-   "q": "川普 OR 特朗普 動工 OR 动工 OR 剪綵 OR 剪彩 OR 出席 台積電"
-  },
-  {
-   "title": "劉必榮：特朗普步入跛腳期 中美峰會添變數 - 中國評論新聞",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JSEJRX0NsdDIzbmRGcGYza3NMUHdQUi1IRkpyeldYVFJSMGY2ZUk0RmdJUVdvZDB1bWkzallGX1gyb0puMjduYUstNXd6WFVKbXhzdVVSWG9raXlrOUp1YjdUMmhaYXM?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-10",
-   "q": "川普 OR 特朗普 動工 OR 动工 OR 剪綵 OR 剪彩 OR 出席 台積電"
-  },
-  {
-   "title": "刘必荣：特朗普步入跛脚期 中美峰会添变数 - 中国评论",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDTDZzYlRmSEJDQzZENjJJTzJvQ0lNRVpqRDdYbGdLaUxacWlEcGI5UVZqb2hiNWRiMXNGTWNxM0thTXFHSkNhc2FUWFlLdXI0NEZuZEJ2RkU?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "俄軍猛烈空襲烏克蘭釀4死多傷 澤倫斯基籲G20峰會施壓莫斯科 | 民視新聞網 - LINE TODAY",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MeVVCWlh4cWhtR0dkWWRZRDhqMHVVRktLc2E3MXJPRnVfdkJXVEIxQTQ1dGVDRVJWaFpjTWM4UEExMDdsMlY0eVJFZkIyeDJNM1VZd2dB?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
-  },
-  {
-   "title": "伯明翰将于2028年5月举办全国TrailNation峰会_综合体育新闻 - 懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE50RmZGekxBNGEtTmtIc2NCMklqb1JXM0pUa1BDSzZpU2RPQkFMNVBtRThrY3FrUTlPOVczRk5QcnRHUWhOSGVxczBiODRvQQ?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "金十数据 将于 举行 会谈 OR 听证会 OR 峰会"
-  },
-  {
-   "title": "习近平将赴美国迈阿密出席G20领导人峰会 - 联合早报",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9teHB4aXMyY0hfa1dSbm1VOFpfeGV4NXpIaTdVcXRTSWJPaUhFdHVwZGF0YjBZVmZsSXp0SnlSQW9SMXJiMVJ3Tk9JNWJWRkhFano1bmlhdU10LUNoaXl0NVFwa1NxOVNxaGtn?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "习近平将赴美国迈阿密出席G20领导人峰会 - 早晨报",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLbVFacWRuQ0hOM2NTZWFEWC1MakFlS3hhbGozTW11M0hrRUltdmV1S3dkRTdjakI3Y1pFS1hqOVV3LVB6aTFucjFYLWJJV3FDeEpoVWxxY2hmUHAwclo0LS1ZU3BObXljaldoRg?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "习近平将赴美国出席二十国集团领导人峰会_重点推荐_HRB蓝网 - 哈尔滨广播电视台",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56VE96XzNXemFwZEdacTNUc0FPdjVnZUdMRjZhaUs0WGNYQzJXX2NWOTh6bTRhUk1wUzdBc3U2VDJ0WTd1SHBxck1JUF9NSjZudUMzVHNQMV9ZNFpaQXhZS1FhbS1vQQ?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "习近平将赴美国出席二十国集团领导人峰会_习近平活动报道集 - 中国甘肃网",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04ejNGQ3o3QUlLdEdzblVmTkYyUzlGRW1QanlzYzFyMWR0aGJORExINTJzdk5tbmc0QWhvQ1Y1V0s3NnVROWk5am84U3lESXE2cW54eWtRbFVHc3NaRzQ5RTFLbUZqQUdGQ3c?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "习近平将赴美国出席二十国集团领导人峰会-新闻中心 - 东营日报",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zaTlWT2doSzZXendpUDlsTmRld1doT0Z3R0p6OERpZ0plWTNQcHV0Y1hncE9FSXV4ZFNBdE9IakNyNzVHQkpDMFF0OE1PS1ZOcDFnYkwwZG1Fd29laGtSODVGSUhyU0VNUkM1VTlwNA?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-12",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "习近平将赴美国出席二十国集团领导人峰会 - 驻宋卡总领事馆",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ieDV6Snk5d2h2LVotdDB0VXhKNGF2SldSOEhkX2p5LWhrM21na0JYcWhKZjY4NXhyQXk0eDJaUFViQnhPMVBaTDNmaXl5NjdaeG8xM3VoRUZBRW90TExUdmJIYU5kQ25wRlFCRm9GVWVMQ0pSamxrUDE5cWRGcTQ?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-12",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "习近平将赴美国出席二十国集团领导人峰会 - 财新",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3REcxY195TFk0VTZZaFB1YU1ma21ZMWVacEI2MG1wZjJOZTd2MnhGd3NYQ0xUbjdYcVhVVmdvN2thVE13amlrZGdkcDBwbC0wOGE5QzNfYVFob0R2bkxFSFlja0NmTDRKUlE?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "习近平将赴美国出席二十国集团领导人峰会 - 泉州网",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWV3NuaWYzQnBsWmZhaU5vU01xeVdkdGM4eXh6ODJRWGRGWXBodHdiZHY4ekltLWNvNXlRdG53N0xPQVhlTEhNN19QSTE2eGtlRkVNcU9JMUwwVmtISEZSNWZScHRfQmtFZFl0MDRydw?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-13",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "习近平将赴美国出席二十国集团领导人峰会 - 新华网",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nR1l0WnFrYm12REJGMGYyamhZd3ZOUFpET1hZTTBkNmswTUZOM3VMZDNFRTl0akFLSlpVVWRnMmNyYkdUNE5mTHQ4eEhxU1NEdkh5QjVhYlNiakxzY3pzcW92Sm9PTTVJY01RSW9zS3E0bEhHX2l6UHlNbjFTRVk?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "习近平将赴美国出席二十国集团领导人峰会 - 大河财立方",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SV0xGVDhENGl6UlpVN2Z3TGxBdGJqQ0hqVHhRRU1RVFloLWJ4UmVmTm1hTkswdk5FM05aeGltN3pTTUxaRGdXVUVCWFpDT2N1UHc?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "习近平将赴美国出席二十国集团领导人峰会 - 大河财立方",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9LZTZ0c2luN0pWV3Y3QXhSZVZQdUFuVG8xUF9qUUF5d2RScnVwZ1k0Xzhid3k2S1pRQ0tiU1hINDNQdzlQVjFDcTlaSjJoZEZ5QUpOZGU5dw?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-13",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "习近平将赴美国出席二十国集团领导人峰会 - 中国金融信息网",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yWDBZQURMYllydDlQWUxaUlRDcDZWZEVhY3ZsWGdtOFE1em9xZzViakpQOVhxRkttOS1wV2hhVjNmc0pfc3VkS1JmVnFERm5KcnNzNGNJa2FQaGJIelpYeVNJMkc2ZTB2MWc?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "习近平将赴美国出席二十国集团领导人峰会 - 中华网",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fc21fZExXazcwYXJ6dFpuUmhCOWZHdjlrZWEyTzhhLUtGc3VGX1J0M1FQcnBKNjZCVjA3Yk0tNDJsdzdmcGFvdjRSNnJjLXRKZUY0eFlDNXJ5cXpYdjJnZVB0ZEhrYnFaNVhqOG41VQ?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "习近平将赴美国出席二十国集团领导人峰会 - 东方财富网",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wZmU2eE9ILXgtOG9OcWt3U0QwbTFJVk0wazYzQ0hDajl5ZXM3ejFsNUFBRXROSUp5Z2JLN1laSXJwbVBsaEFldE1UbDFnSk1qRzd1VkRVTU5NRmstaW55bQ?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "习近平将赴美出席二十国集团领导人峰会 - TDM",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSnprSHlLVmxMVE1Qdmh2OHo0Yzd1QVJoOWVINE5FakdaMjFrdjVTclNMSktIWXlKNTA2dm5mRUFfNnE0eWFoUDUyMzd4WTREalJWNmo3dUw2LVo4ZFBmMGcxaExKY2huQXdaNTdkWHAwdkdlYVMtU01HdDN0WHU4MlV2ellCY3gwbXVrVmx3?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
-  },
-  {
-   "title": "习近平将赴美出席二十国集团领导人峰会 - TDM",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQzVWeVkzOW9ZbVQzeW9kWjNhb3FTaTl2WUNHTTVtX3VWSlBTc2tRdHF5WUdLbmFGdEswUXowRmphVy1HYkpTU0U2VFFYRnI3UGc0QjZHb0R5TnJIeEVWWEtuQVNaclRyd0VILUhsaTVNTWRxbGplOWV6QjV6ZE9hLTRXVQ?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "习近平将赴美出席二十国集团领导人峰会 - TDM",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMzRzNVJtOE5LMkRTWDdvZXJjeDNuQzBfSVR0LTl2VElYQ1F5TDBQSkVyb0VZWkNzdldaMjdhbnpnNV9lQTRqRmx1XzdtVGVjc3hYcWlHdTc5OTFnZVRRREY3OUlqQXVyS1JSQVNKLTRDdHVJWXNNNk5vTmlBWjRFN0JESUFweDFEQTUxb0R6cHk5WTZWemliSlZObGVuUjA?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "习近平将赴美出席二十国集团领导人峰会 - TDM",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TaFVhS1lnSHdEdlJ3SDRORkJIZ2tEZjJqLVlaaTc3ZFNMc09SMk5vUnNOcEVZbmszWV80TzRlbDJiRkNyMk9TQnhkWHU4MUctYmhSVjJpRExNNDdMU3N3?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-12",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "习近平将赴美出席20国集团领导人峰会 - 8world",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00OEtCUGIzZVZYZER3VzdONk45QUZuLUJEdDRvcHloLUdVU2I2azBOY1E5ZWRYeExCM250bHBqNEV2OVpOQ2pTSGxqMmFOVmc2VTgyZGpJeXhrRUM2eU80ZGpRbzNhaDQ4N2NLdnh5Qko?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "习近平将出席G20峰会，中方希望传递什么信息？外交部回应 - ThePaper.cn",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82QklxUlhZQUFmV0pUV25rN0k4UXpJeXA0WFFhc3RLY0xuZGhDOXJiX2tIUG5KMDBuU2xqZW92dC1hVkt4Q3VJQjdMR09xSXgwWFNEcDBYU1owQjU2NmV6ag?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "习近平将于本月13至16日访美 出席G20峰会 - 星島頭條",
-   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNZHA1VGpKZzBPSG9JTm5iUWdINEJGYWw1VUVNT3lESkVVTGswSHBsSXpDdk1maHJsdHBZN0wwZTJ4SXZaOWlHWmIzWXk2VVJ0ZkNfTENYVXN6UkRscFhKb3JveVUzVUwta2VraklybndfQjRUTlR6X0Q4UXFSMFpKX1hyXzBoN1p6VnFfaVk1bUFHUWVYYTVjTnY4a0k1Nk5RVWpBdEgwSDlsN3hjd1JHVW1Dakk0aGs0R0RuRUVSSXIxN0t4dFk5dUgxdWFjTlNzcmZaOTRCYnU0TFl6RlBQaTNhYVVBNzE4eDhkd0N4NDJINlBVOEtqdmNudXl3ZUJyamI4YXRObzEzX1BUWlBpSWxMVm56YWxyZXdEZGoxNzBHblVNaHE5Wg?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "习近平周日赴美国迈阿密出席二十国集团领导人峰会 - 香港電台",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcUk2bGpxLVZnVk9EaXJRcnRCdWFCTERWYkRaaklUQzBEUWRZaGZvZkYyN2ptLWdZOFBmSjJ2VGRrV1VaSkVpUnV3WFh6bGhIcHZEblZHVjNsbFJJem54WjBacVJ1VVlDSHU1LXFha3RRcmltRDVTZG1ucE00OTlqcXA5SDdjeHFIQ2FCY0RySFR0aDRZcllXY0EwV2lDZ25IRkNB?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "习近平周日赴美国迈阿密出席二十国集团领导人峰会 - 香港電台",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNREd2N3ZzOVQ2elpuRXdjXzlsZFhMbHdQWVMwbGpBNnBaX3ltZ3MySDdfTmNVZHNQQU9pRG1lMTk0ZTh3SzJrQ2hRaktCRUg4UjRHc0tXa2VWd3Y2dzBUMXN0OWlyNGdaa3NLRF91VXAtNktrZXhuaGtZTmN0dDZKZjI4RjRuUldPTlg5cXFRZw?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-12",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "习近平周日赴美出席G20峰会 - 星島頭條",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVVIwMjdoVFBCY256Qm9PUWtvcUppUFQzVHY2SG9wOTV5OHZ0aE5mQUdSX1FRM0p3RGs5NDRZTWZGSUtMNVhEOEFoU0tWN01CbHd5VXdFMjdtemhzSjJoc1JYQ1NEY1RJb05YN3hjZHczamxJS2l5RC1YOG83OF9kbENwU3ZHdFZSbV9ITkFLTmU1dTIya3hBRVlnM3Y5OV95TlhVbFpQVS1zMDBDME94UHhuTFc4Zng4TS0zQmVoc0RIUWllZWk1V0s2V3pSZFowWUJDN0lVeXI3WjNoTU5nRkFwVEs5dDFUVVF3UHlNSEhiUQ?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "习近平周日至下周三应邀访美 特朗普称将延长对华「贸易休战期」 - TVB",
-   "link": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPVDBjZ3hlQTVfQU1kRDJkUDFYdE1VRFJNU2k3dVBGeXdDSzFaMGp4dmZUUERPMHdCVGt5Vy1OcW4xWHBwTnA5N19DMDlIYVktWWhWcHVlTkt0YURBNGVqTnpVZjdRMlZQRmItUDJ5b1F1cFZtTk1VcHZuWk5zM2pWdWlCR0tVSzM0Z3JEMEh5RzgwOHNrWnU3ZjR4VGRhQVM4SFRvVG9xemFZQkc2ak5jNzhBR1JwVlNvTDZXS0JHNzlrYVlnNzNpc3hMV1RCdHJmaHBNRmEzSTQta19faU1kelFhX1R4QzhaMEJicmhuUm5aM2FEcl84bHI4b2NJQXB6aEZyNG52eEk5dVRvTGNkamZLVndTRURBNUZ5SGZxVnU2N2JXSTNnNXd2ampQNy1EUTJhU0JHRU1DbGptekQ4R2FUQVFjX1JWUkNkYjNhdGtXTWtfeE0zVFEzM055WWNscE1uR0RJRjdodUlVSTh5c0lVbS1Td2hCbDFNWTlCa3RxeFJjYTJDMExCMA?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-12",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "习近平13日赴美出席G20峰会 将与特朗普四度会晤 - Newswav",
-   "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQaGYyV1BkdjVqZkNlZVM0NzRYQ3pYV3RILUREY29iYm5PZnF5ZWxPN3lHU1RjUnRJZFFLcFF0bDhRZzU4VDNhd1l2elVWNTg1NmFWbHJsWXRmcHBwVXgyNTVtS2pBY3JRcWdIVTZ5MFpRTzhFUjl5dEhQQzZBUnB5Y2swell1WThqMndpZERaU1dKUnhXSzNOeUZNLURwUm1XbzRkUXlFQXdxeU1Samc3VkV5T3ZjZE5pM1ZpcjBfcHVNdF91Ri1qOE52bGZ2QWs2cmN0YlZzMm53bkpoa2UzU0pFOHQzV25oY1Fscy1rVnhLdkw2VG5FVFZIOHNKbVdmT2ctakR6QUtnenhKVndzZDhsMTdxdkJTNWZaMndKdkd1MDBnNklqeTVQdHNxSDRmWXVnenk2ZG50VnJEVUtF?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "习特下周再度会晤 特朗普：将延长美中贸易休战 - 国际 - 即时国际 - Sin Chew Daily",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9OUkpPUmNlNk9laUVMSnVXd19BbXFWZ281T2Q0dng5dDg4Yl8tcnR1UzhYQ1Fpa01MV0VYT19GNk51TFRiR0c1VVlVWnhPRXE3R0U1Y1FLOFRmVWV4OUtnSHFPWHlpWGI2VmY0THM1cw?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "中方將派習近平到邁阿密參與G20峰會 聚焦全球經濟復甦 - www.5news.com.hk",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE44c013UE4zVHdxeUFqMkdBZjVlSng2aUxzRGFiSDdiNWprczJQS0s3b19PSkZCY2Fzai1weEFRY2RETnY1NTRFbUc4RmJSZkxpRm9CZnZaUzFMQVQ1WExGOGRoeDRvelBYeEE?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
-  },
-  {
-   "title": "中方宣布習近平12月13日至16日赴邁阿密出席G20峰會 - VOCO News",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UdmNQNUdyN2dxcFBreTJRV1AwRTVad2VsRWgtRy00NGNrbUVkNnZPR1Jpd28wVWpKc2ZiZEg0V3NBLUpTNEdOUVFyNnNha3NZOERsd3A1YVNZUUIxbVUwWDlxcE5sV2h6cnU3dV9qX1VOY0NLU2Fn?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
-  },
-  {
-   "title": "中國宣布了！習近平將赴美出席G20峰會美股US Stocks Quote - 外圍新聞內容Golbal News Content - AAstocks",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdlQzYjlRY0htMDUzYzhvNzZrZFNlV2Zwa1AtUVFaS2VkNmhyTW5NSFBWaktpRGVHZm4tZTVPR1N0cjFtd0RocmxldUxjNWY5QjJOd2Y3NEtiOWNObG5iZTFENnlDeWE1cDFETmZxWkpucjNGQ3lNZjN2X1BiTG5sMzhmVTNnQXdm?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-12",
-   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
-  },
-  {
-   "title": "中國宣布了！習近平將赴美出席G20峰會 - 鉅亨網",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9taDFqMmg5Z2cyQ3pWZzJTSXpWMWpxMkpKS3ZuUHJyWElxRmIyNXpvc09KVElFaWY4NHdrZUFiY1dsVzlvYjE1N29YaF9LY3c?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "川普 OR 特朗普 動工 OR 动工 OR 剪綵 OR 剪彩 OR 出席 台積電"
-  },
-  {
-   "title": "中國宣布了！習近平將赴美出席G20峰會 - Yahoo股市",
-   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxORlNzTHBrUmtyRlg1eUo3djFfcExNUUlDaDFwM3lRUjJnaVFCLUIzSzROSnp1WHlxNE5sRW4yVXJCWVVJZFItcF9uVTcybXNLOTQwMjRGUEV3YW9zN1l1SzlaR2QwMXBMNFVWUFpSTUdpQUhsbUYtdXBJSUxTUjVUaUthY18yb3NZLVZvSUgwQmRKMmNubXdUSHU5TWRKbXF1TlkzOG5FSkVva3VQdkx4UXg4bHg3SzZBV2NxOFprazk5TXZ0UDlpaVlFMzl6VVAzck1OUG1EcEVLd1hLalFmRm9yWlM0SXBfcl93eEFLLVlxV2xVeU93WUVydXVxSV90TWJ5NkxxZzZJY0lQQk9scU1LOEE?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
-  },
-  {
-   "title": "中國宣布了！習近平將赴美出席G20峰會 - Yahoo 財經",
-   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNU2hCOGx4RXVveDNvcm5TeGRyWERoTGN0TjhZcUlHRkQ2Vnd2MjBTNk43bFFRbnVkWmpNMVdpRThjRFlrek5qV2hRamk0alhFM2hVLXd1czJYZzRqWWtUYlg0WHJzQ2ZBYmtYT2N5ZkN4WDJ2Z2JTX2pQdnpRSkN0TVBVQXMzRHVranItNndocG9RN0RZZDFteVJtNmV2Nmw4Mk1sSHFKcFNWczlZRnpaYU5EX1FCeGszSEVHZDNuT0F5aFZnUGZjWm5DWGVzX0luRDlFRVlFTzE0RlVjYWwwb1cyUFdvQmV3VFgwTWRhSTZ1ZjJLYVdLeXFIbVg3c18tVjJqNWVUVUhCTFRndDhULVlJYXoxdUE?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
-  },
-  {
-   "title": "中國宣布了！習近平將赴美出席G20峰會 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TbnFGVm0yUVA4WDU0Vk5peE1ENHVFT2RGaHlWNXJiQ2h4ZG93TEd5YU5VTlNaRktTUlR2eHNMa05jeXZQc0x1N0dpNTh6eTdPcjFVa2JEYkFjd1pWYTZhQkN1Z3hRQQ?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
-  },
-  {
-   "title": "中國宣布了！習近平將赴美出席G20峰會 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE12a2VhbnZLaVRLZkI0cUpsSHllOXpyR0RzYVNzYlVRZnV3U1J2cGtqdXNDYjdHQWY1MmxYMEFvZHZ5TzRkNDdPX0FWV1RMQXRQNXZNS3liZ1JveTZKVVBtTHhYNE4?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
-  },
-  {
-   "title": "中國宣布了！習近平將赴美出席G20峰會 - AAstocks",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TYml0Wmktbkk0UTRnWGlNWlduRFBUTDZpSVcwNFZzQXdGUnpVMXVEVTdCN21XOUUyU2h5NmllQlhqRk1zUkVnazlnTk51b0l3RXZaaVdwcXJGYjBPM1YyTWxvU3BvNkFob1lDTmxR?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
-  },
-  {
-   "title": "中國外交部：習近平將赴美出席G20峰會 | 路透社 - LINE TODAY",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vZjdXVmxpMUZicG96U3ItWWJXTnVTMGNveWJfWEZVOGVmY1dKQlBtVWhKR1lYR0NVS2hwMnB4R1hiTVo2SXIzVmI1MzlZbWhvTTBwV05jdTRPTXhRWEFuaVZ5b05kMEJtQUdkQXRhQWQ?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
-  },
-  {
-   "title": "中國外交部：習近平將赴美出席G20峰會 | 路透社 - LINE TODAY",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PZ1RRRDEwNFVabGpVd1ZxZzRIRWJpQzJzdlFkOEUzOU5kV2oyZ2YxTEY2SUhnMTdRN3plN3I2V0EtaHJsOHJoOG4zNDRGdjZabGkzaVFIaUlTVEprejcwTnR2d281Q29IS2hFSE5Ta24?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-12",
-   "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
-  },
-  {
-   "title": "中國外交部：習近平將出席G20峰會 - 經濟日報",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yZV9YUTZ0cFkwcjV3Rk5LYlFucUdZZGttbGtfcXRaYlhLQV9PcGlpbmFZMmtpeXJoZVR0ZlNPNzhLLW1PQ2haTGJWdUtvSWo5U0RyQ3gxejJOd9IBX0FVX3lxTE5MYllQMEJ6OXYzTGk4TUNUclJnRTNjVi11Skk4YWZBZWxWMWw0ZXNrWWd3M2cwTGc2bktHaG00X2hSc1ZZTVQyOU0xN3dVbjhMTFZjRGhteGJxTXE5TXRF?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "川普 OR 特朗普 動工 OR 动工 OR 剪綵 OR 剪彩 OR 出席 台積電"
-  },
-  {
-   "title": "中國外交部：習近平將出席G20峰會 - 尋夢園聊天室",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PMFJaMllYNUlmYWdTcF9GNkFIbmEwT3NTdHdLbXpFZ3NEZmFKWHV5bmJLVXU3WEdOOTk2Y0V3OFR3QXZjUlJtRlUzcDd5cV9GbFZjREZZTnphZw?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
-  },
-  {
-   "title": "中國外交部：習近平將出席G20峰會 - 三立新聞",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5OMU1IZnJMU1pMR1I0c2g3UlMtTElJSEVnUDBVT1FibW1lZ1djUWdUUnM0NHM2SW95Y19BcUNHSndVUTRCdXo0Sw?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
-  },
-  {
-   "title": "中国确认习近平将出席在美国举行的G20峰会—— 阿纳多卢通讯社 - UA.NEWS",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcmJPV1NGRWVtMVJsRVZHZHVUU3dtRVpIX0NlTkxEOWF6bWp0WlVaeFUwNlJwbkNrZHBLUHQ0Y3ZnM2h6Z1JLVDhWanY5cHVVMHI3aHVHN2tTUlpHQ0ZCZWhUYmVXazFrQ3pXTUt4cURLdVU3WlZvaWlsUE5XMHI0andVOGxpaElEOUdRWnk2S2xTVjFJRVFrbm5fYXFVZw?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "中国国家主席习近平将赴美国出席二十国集团领导人峰会 - 东盟头条",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0tcy1wUURNczR3c1FMb0ZkQTdMZEY1WjEzZkw2ckhjbGduVVV3bUllN0VpVWlYZjdjUFRPOEV5X24zWnJrSnBxWC0yUQ?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "不取彼之所得，不贪独利，同心之道才能照亮前路|G20 峰会|特朗普|中方|共赢_新浪新闻 - 手机新浪网",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NcUFyQVA5LUxIWmFTcVNsTGpCdlNTMTNOQkFTRkxNRDNwSHR0N3lXV2YzQXI1Sk5TV0hRZWZxdlFyVTFIdzUxOWVKVktscTRDNGxTU0EtUHZsb19nQlhYd3ByRQ?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-12",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "下周G20 謝鋒：邁阿密有望川習四會| 國際焦點| 全球 - UDN",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VOFRJTXlyZXprbWpmX1B2RWQ2cFhWVlFqcGxjX1dKTnFKTzYtb3d4R254Y1dsOVgyYWdTT0t4NkdRa0FGLUhRTE1GOUVOZHd3?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
-  },
-  {
-   "title": "下周G20 謝鋒：邁阿密有望川習四會 - UDN",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE12aXBBa3BoVzdTUG1ya2xuZHN0dEliaXd3dWhYcnlxQ214RHdNUDVtVHAtY3p5TGhqOTVneGpYbFM4Z0hHdWx0dmd3WHdRRHJO0gFWQVVfeXFMTktrTTF2NE5BdzRzcjg0LXdQTy1lMjcwZXl2MWEwdDlKcnItNi1WaU9ncVpkLWJCUWJZbGg0YWRJYlFTLTg0eXppZmluVlFhLW1aSTBBdVE?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-10",
-   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
-  },
-  {
-   "title": "下周G20 謝鋒：邁阿密有望川習四會 - UDN",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VOFRJTXlyZXprbWpmX1B2RWQ2cFhWVlFqcGxjX1dKTnFKTzYtb3d4R254Y1dsOVgyYWdTT0t4NkdRa0FGLUhRTE1GOUVOZHd30gFWQVVfeXFMT3doNzUxUHFxTWhfSXhSMHRqbEJTS0JCdDVmU25QSXEzWEhyNXg1bk91LU1rdFN3QzR6VzVOZ2VGNFVOMy0xOGlwVUlxXzNJNzZPUE9HT2c?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-10",
-   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
-  },
-  {
-   "title": "一周财经日历| 特朗普将主持G20领导人峰会！美光科技、甲骨文财报压轴登场；3只港股新股下周上市港美股资讯 - 华盛通",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9tVTV4YmFYQlNMa3F2ZjBLS3FsakhEOEo3M2ZhazkyMDFraWZxWVdueEhodTNwSWhKUU1wYUpLSGtlN3IxYl9LeXlhVlJyZ0VCQU1BODdSbnItekRHUHpYUnhB?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-12",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "【短訊】川普FBI學院演說 關注華裔廚師案 - 新唐人電視台",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XZ0pvazNVbEh5a2VvdGV1V2hqNzdfY3IzWWVpMDZBSTVaZ3lKakRjQjUtWVViak0tbXlSVW9NVmRMTkJncElHLUoxdWdKZFdTMzRjdnlUSXZjVG9Wd1AxTXdzLUFPd9IBZkFVX3lxTE9XZ0pvazNVbEh5a2VvdGV1V2hqNzdfY3IzWWVpMDZBSTVaZ3lKakRjQjUtWVViak0tbXlSVW9NVmRMTkJncElHLUoxdWdKZFdTMzRjdnlUSXZjVG9Wd1AxTXdzLUFPdw?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-10",
-   "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
-  },
-  {
-   "title": "【#特朗普谈中方将出席G20峰会#】#特朗普预告G20峰会#：中方会出席，我们会度过美好时光。 http://t.cn/AXHdUD4Z ​ - 新浪网",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Ock9UaGNaalBMWldlZks2dUNvdnJKdEVJVWs1VVBJemlHSEZRV0V0RktiNzNOS242d290U3hfSm43dEFIRk51M0FuVGVKMmRWUGNDa0N1a3NUQ1J3Qkl5NUpYYw?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-12",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "《大陸政治》習近平將赴美出席G20峰會 下一次習川會談貿易休戰 - 富聯網",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMk1RRmx2TWZFWU92X1dBMFpkTU15M1UyRk5kZ0JKTFhFcmhZQXU0cmQ3dy1pSTc3NVRGeVo2UDNNUmdmQjliMS12Y0JteWUwa29NcWlOU01LdkdBYlNXR1BzOVNrcW9XRnFRSGI5bEJaU0xSNnBEMnljakx0YUhKSW5GLXEwYjZl?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
-  },
-  {
-   "title": "《國際政治》川習四會！習近平應川普之邀出席G20峰會 3大議題受矚目 - 富聯網",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd0g1c1pRUk02cFNMOF9PdWFmdnBRdmxoN2ZocFp5VXlRLXFzQnFtblJLZDZieG9iT25nLTVDakNLbk9hSnVOU2JCSG1rdHR1b29xSzM0NldycUtZdV9jX19ldFV6cjY2SzF2aS1jZVFYYV83cHRZMXBBZ0FEdVl0SExyellTaENt?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
-  },
-  {
-   "d": "2026-12-11",
-   "title": "[芝加哥聯儲官網] Appearances Past Presidents 2026 Chicago Fed Annual Economic Outlook Symposium December 11, 2026 Federal Reserve Bank of Chicago President and CEO Austan Goolsbee will participate in a moderated Q&A at the Chicago Fed’s ",
-   "link": "https://www.chicagofed.org/utilities/about-us/office-of-the-president/office-of-the-president-speaking#202612110",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "title": "Xi, Modi set for Trump’s G20 summit from Dec 13-16 as Saudi Crown Prince pulls out | World News - Hindustan Times",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQzZ2VDlEODNPSkRtOHo3VU5xdEt2ZGNyWW12VXRpZk8telVDQXhDbWg0QjZfVmVoeVZFemRDeGlIc2hDX082ZENNYm9WSGVYRW15X3ZRRnNLWmpIbENoWnF0TVFuSFhORU1BLTd0UWtFRDUtU3V1TmlVWHBEMExyQzY2SWd4RGF3ajVqMi0zdUQwSXZ6Nlo0M1pOM1RJMlJjZG1HUzlzMWYzenZJZGNxQTFkQ2syTUxoRW5feGgwTjZCaXdFaG40b0ptWU04LWVTTE9OTE8ySElMaUVNY0JmLWxvMEZxbFRGM2laLUdMb9IB9AFBVV95cUxOU2lHcUxCMFkyWDdTMVJ4RHFfVWxVZXFicHU2VXkxcXJ6QXRmbE16M1RmWHh6MWRtblpBckh5NUZKbG5YcjU2NWNkVThGOEJwSFFWN0hoQXUtcm5OcnNIbGdrcHJhS0JXUzVvUDBrMFdmVGZucTZqQnRUUVVoSzhUNlBGYy1lVnFISXJQaXFxT3Q4YjhDTEJMb0d2c3lQQmcxM21SaG1od2xrdVVYMFEzbDVUOXFtcDBQZURmMFhiSkVydDVULWNUYUF3LUZUemJpQllxb1oyREhfMThFR3JzTV9Zay1oMHRVblo0cEtxSEtLNXlS?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "Trump will travel OR visit OR meet OR at"
-  },
-  {
-   "title": "Xi to attend G20 summit and give important speech - 香港電台新聞網",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9iUlA2YU1iZU9QbGxwMlhmVTZCa09YejN0XzBHOEUwVEM1bDVuMmJVTUowd2swV0hZSkEzRV9md2xvNEFQY1VydGZLWEdyMEtYQ2s5aWpHdnhXUGtKRUp1azRUT01qNjUzSTVMNE9WOA?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "Trump will travel OR visit OR meet OR at"
-  },
-  {
-   "title": "Xi to attend G20 meet in Miami, will meet Trump for 4th time this year - Rediff.com",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbnJJQW9EdU1hcTVBRzZBZ2drdEVBZUVIU3dQZzJyZm1rVl80VTk5QTkzOTNDdndoSnRldHQ4TDVLVThNOTJVSk93dXZnQnZqZjdBYmJILUk2ckNQV05jZ0dSREhGOTZudndiUXBTYUFWbUpMSzJpTXEtS2lyX1ZRaEt3R3ZtcHpaUUVtRDNmVzFkYVplZjE1bDlVWjFzUUlMN24xTWV4Rm9VSDV5ajBYbkdINTNwemZTZTkxdlhldDNVSnNsT19lRDU4ZVNkcld2dWRwZFdMc3ItTGxJUDlhYldVa3p4SHpY?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-12",
-   "q": "Trump will travel OR visit OR meet OR at"
-  },
-  {
-   "title": "Xi Jinping to travel to US for G20 Summit from December 13-16 - The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZTlIeUZSUWxwa2ZTVzVLVC1RU20weEZNMENDalpPNC1FanRsOXZMT1dyanZiUGczLWdJeTBtNy05STJoLTBNQTFUcGtIbEVrX2tJQ042T01MRU9ObklrdDk2Ym1rdzVXSm00OUFESlZOT0NJcFV4dmRGV3BkMkVWclFqc2JLV0x4d3YtRFdsUWdKQzZDX0JfWlduM1dqWFVmdU1hSmZfUi02NjgxZzZaZVk4Sll3QXlrTmcyWHNnU0FmVTJ2X08yQlNZWDBjYUpB0gHWAUFVX3lxTE9uNGZVelZSQndsSFVLYnM4bUNYY0hkMW13NHNNYmIwMDkxXzQ3a1lvemUzcUlScGxHa0JVUXRaX1hsdGZTODdhOEl4c2NKYzV1WE80ZmtuTHB5bkpYYXVKR3Z4OVFHUWpGNUdHUlM4ZEw4aXVsNW0ySGpVTHBqd0liTHdpN2VCVFZtUmpuOFVqQVVaSXQtZTlMdVJlaWxEYmEzVGdUMUVnazhOcjZMb2FadHNORUZLcHhGOFBRenFVOUdnemZzNUFkakdndGtwQ1QtR2hmeVE?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-12",
-   "q": "Trump will travel OR visit OR meet OR at"
-  },
-  {
-   "title": "Xi Jinping to attend G20 leaders’ summit in Miami - 联合早报",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaXJLSU5oUVVycW5fM19idExtREV0ZlZqSjBNTlhURmxpMUtveUdva1dRcXJMY1Z0T19wWTRxMmVIVkptTkE5NUZWbno4c29CUndLa2h0TGdKRnhwTTZOTHNraUlRMURuSExva01BbmVvcDc0MHRqRXZRUDdYVkluWTZCaEV6Zlo3OXc?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "Trump will travel OR visit OR meet OR at"
-  },
-  {
-   "title": "Xi Jinping to attend G20 leaders’ summit in Miami - 联合早报",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ0VETkhIeHZ5ZVZNT0d6NjZFTWp1VDJST2JjZzNNc3VHb3BjZ21qYWpHWEQxMkZTdG9hakpWM2ZQaDFEbnZleDBqX0lZdHVLYm5ibVZsRWc1UjZtN05DWUh5YUh5b3REOGN6eXA5NVFXdzIzU3JvT1E4bkFacllOb05YSTdwQ1Yxa3RpVzl6Rl9BV2JHQU1uS1QwMkdjU1dLWm5fMnl3?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-12",
-   "q": "Trump will travel OR visit OR meet OR at"
-  },
-  {
-   "title": "Xi Jinping to Visit US from Dec. 13–16, Set to Hold Summit with Trump at G20 - news.sbs.co.kr",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fbFZ2elBQVjRRMTNNdzJWUnhscllSSnRxazhkNmFUcmhjSU5RTXhSUzBZaUFlMVl6b0Zzdk1QYl9VQ3VrNG1BemM2UHpMdTIzbVE4UW9Ia09GZVQwVTRkSEZXWWJYalFJWVdXRm1n?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "Trump will travel OR visit OR meet OR at"
-  },
-  {
-   "title": "Xi Jinping to Attend G20 Summit in Miami from December 13-16, China Confirms - Open Magazine",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMUlaZUQwSnFhcEdvQzBJcnhta21GZG1rNHRvcTFWR1JMeGltTmRTbWtpdmhET3g2cENFN0syd2xvVUtYYVNYR2laQUViR3dzR2o4YS1pT01PSTVxWG5QNXNGMlFLLTdyX0hXRW16dEtkNkxSZDhJNlB2NVo3SFBiRFVwTnFYNWlHUzExOS0zU3J5UnI3U3pTQzI2NG04YnEteEw3T2FqWHc2TkNfclE?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "Trump will travel OR visit OR meet OR at"
-  },
-  {
-   "title": "Xi Jinping to Attend G20 Summit in Miami Next Week, China Says - Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mamVFVC0ySkxheTZMd0FHTWFVQ196TkVhX1lKUmJmX2tieDU3bUUxcnh5M3VldU5NQ3Z1TFJqb20ybE9xZldsMVJDa2pxM1QwNXdlY2IwUm92akJXcUstTUhoRllNU0Uzd3BBZWxKV3J4Y29V?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "Xi Jinping OR Putin OR Zelensky to meet "
-  },
-  {
-   "title": "Xi Jinping (China) will attend the G20 summit in Miami - voz.us",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZVFnbkpHYWs2eDNuY2JJejl0bnJMTHhmd2Y0dllQRlN2TmhsM2FNcWZOa2R5QlhRTktPd3hzcmFMTE02Z210a3NEbHliNzZfVDBQdFdubEw4eGVmQUY4TUZldFY0OTJucElLTEN1NUd2bVBVeU8xcXp4cnFRUEp0bHNudHBoQWswRnItWWFHWTFNZmlmdzZuRDU3cE9nQ3p3UTBXMg?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-12",
-   "q": "Xi Jinping OR Putin OR Zelensky to meet "
-  },
-  {
-   "title": "World reacts as Gadi Eisenkot prepares to lead Israel - Al Jazeera",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNXhURkh5UV9Oa3ZkTVlVQS1hVjU2d093Z0ZfaVFCT2lWVVp5OHNWaTdKSFBCTkhnWXpLOFZkZ2tpQWZ1dGhkOGVXcWtJZnlwNGVKVDlvc0haaGdQenoyUmxnWUN1UUgzUzJILWdiZlZVRm9CZjNSS0JjNTliOHZKbnExeDFrcDN3dnJKR3FTUGlaYkZFczZ4YXlyc9IBoAFBVV95cUxPd0VWTklWMERHS2M1ZUhSSFpJZUMwcE44TnRsNUNKbGJRWDlMckdjMzJVdXdpZ1VrSXJWZ08wSWxadmZYM3JPU1N1Ti00dVExRnJZeGRDYVBQQk9heURISUlFSllSdkhIRk9HMm90NWFsN1dKaWllUHFoYmVsQUo1Wnljc18tNURqeHh4cGJlc0lOVjYyeVV4cWZsbVhRcE9H?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "White House official says Trump will att"
-  },
-  {
-   "title": "US-China ties face new uncertainty as Trump and Xi prepare to meet in Miami - South China Morning Post",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeTVPWVRLaHVaUmdrSWpWekdsQnllY1pOdG1xNllqQ1gzZEE2QS1XUmc2bW9vSjhVTTZxaHAwbHQ1R2dvam8xbmVvNzV2RjBhZU9jYXJBNUI2LTMwQXhBaG1ZY2cyel9CcTRBdlJ1R2cxUHVnY3dLVERXc05iVXRvbk5JQzhnQ0lpd1lVWkhxNGQwSzJHUktZZGxVRGxtQ3pDTlZkeFAtMXluREZaSWlWNtIBsAFBVV95cUxOWG9OTmh5Wnk5X2plZ2xBLTQwUUNuVU5TWFViYjFzamtSd3hWa1FSbUVuRjNMckZIbFk4OVpiR2x0R1JiUVpiVEdQemVtZ013ZXhYNTBONjRUSkdlMXJPZ1RMNkd1bHRmTXFNeGpQYlVFYlNoMkh4eHRnVlRqVzk2azFvTTBxTzgyWnhxc3lZTzR1V2FlN1JZYnlDZXkza2V6aWdoYVk1Tkt2ZjFMS2E5eA?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "Xi Jinping OR Putin OR Zelensky to meet "
-  },
-  {
-   "title": "UPDATE - China confirms Xi will attend G20 summit in US - US Muslims",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNX3d0UU5GRGZKa0t2OVhnNGtRdkVTRFJBZzlkdUlGU1lUOFJnQWctcHhiVDRWbDB1elo2SjBqbjlpdjQ3QTdhTnRRZFlDcTVadHM3c0EyUkI4WjlDNzl0Zlk2a1NTMDJMSm1VdlR3R2N0Q3p3aXV2Ymh4ZlFpYXBVaS1xaDZIeG5hbEYxTzNrU2tYRjAwelHSAaYBQVVfeXFMTXdLRS1GNHNJdEJGMkRJZVJGUkZzdzRla1FkRzgxcXMtNFk5Vks5b0ZoYklHcXQ5bXlXZnFycDJQVWxhYTM4MXFKSlh0bGw2WG92WTZfd3pqeHdwZkhWSjNHLXBjcFAwNERfX2JzdHFjb3FCa2RMUFd3VEJhNFdEZFNJZWhFQXhwS2pVaDBuNWhLeTZPWlh1SzR4ckh2TnB6MFhLalB4dw?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-12",
-   "q": "Xi Jinping OR Putin OR Zelensky to meet "
-  },
-  {
-   "title": "Trump to meet Erdogan on sidelines of G20 summit in Miami - TRT World",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9mWGNRVXM1ckdrQWVrblZLMDVmWVNsLVo2TEVFWWNRWG1CN2FtWllZSFhxMklaS1JTTU1EdnNibEYzNlNUVkpMd0JkR2Z3elgxdVh4RzlIazc?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "Trump will travel OR visit OR meet OR at"
-  },
-  {
-   "title": "Trump to host G20 Summit: Five flashpoints to watch at Florida meet - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVWZSZUFSREQwSUVqT3A1NWZFb2FJSjlOa2RTdklBLVVMTmdaR0ktY0tSQmVDR08yQmMzRXVxRENWUy1kR0hQUnJQQ2hlTXJGSFdNb1ZNbGJxd1lXSGZZYy02SDNYRlhfR3kyLVJqTVNRNWtJNTQtSVRlTmxCUlQ1RnJUNjYzd01CRC0xR1FkeEtRWjU1RGFQVzRLT2tnOE9ZZ0EtY3Z0NlFVVm1ETnJFRWt5QnctaDk5MTNxamIyVEptdm9HV1BFZURndVpuWFpfeTFFdVJpdjBRT3ZPRG44VWM2T1LSAeoBQVVfeXFMTzdqazEyVVY0U0xIQ3c5Ym1jU0YyUks2OGNUSl8teXVfY0dHdUkzbVYxUzI3WVBKSGZOOXN3X19fR1Zxd0N0ZGxFT1M2NGJIZkFQVzBWdEpzT2FQN3lIZ2tFOHNDTTZlVG01WWJ4eEdBYWY5RkhoS0QyVV81OG1yZUl2NmFTRTlEb3JiemtlVTU1YWNwa2x2V19ka1BuZmF5Wk5JOUxFVHFfVU5pMUN6Y1JVTTBDRk9QYmVnZG1Fc18wRG9pa21HTVJOU1Jyb2p5WUtmMkJEVkQ5RFJwQVZjam8tRVBqNlU4Szh3?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "Xi Jinping OR Putin OR Zelensky to meet "
-  },
-  {
-   "title": "Trump says he will meet Erdogan on sidelines of G20 summit in Miami - A News",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZTdyejhDNm9VUU80aXlURV9JSE0tbHVmODFNdUx1d2gwbUtaR0NPNWxUU3FTMVZlR0hpdTdLLXZ1TlFFNzlFeWNicHA3UVR5RnBhbEs5WTNTcDRpMUQ2WGt6aUFKejIzY2ppSnA3T3UxVlFhUEdsb3FMazN0WkJDWUdKVzk1VHJyM0xtV2huNXBqd3Y4OVNnOFF6VHREYkVRVXZvbnRWY3dNcDJkLVRsQ3BGcw?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-12",
-   "q": "Trump will travel OR visit OR meet OR at"
-  },
-  {
-   "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi - Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYnpEVXRxYXdtQmtRSFBvN2UtVmI0V3AySTlQa01aam1nTVJsbTluZUMta3lkSHVzTFZrTEM4YlJ3bFFUSkczYWtJdnNhdk1fa2U0UXJCa3lhMTFDenF6eW9FVU5BTVdHZUd1aXdfSGIwNnRlS01pb3duVUlEdkMteA?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-13",
-   "q": "Trump groundbreaking OR ceremony OR fact"
-  },
-  {
-   "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi - The Press Democrat",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaktnNVlMNnFEMnkxUHJNQXdFeVJJanNENVZpU0VwdkRaaS1hblNrcTE0X3NOOXljWnJvVlZmZVh5ZzNkbVdaMnM5LXN4VlNwczlMNXBsUmpKMHBLZk1BS05jWE5WNGtmUVpabDVTaVdHcTR5QnBNVzRoVjczZU1RZXpWaw?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-12",
-   "q": "Xi Jinping OR Putin OR Zelensky to meet "
-  },
-  {
-   "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi - The Morning Call",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5GSERBb25SUXNXUXRRT3R6bW1laFlQM1BXVEtwTGtVYkl6RFI1WkZpZjg4WS10NURmbXRUaDYxQWQ4ckJwLVd2aXB1ZHdfTUxES2VXc1haSWkxcmxTbFd5UkxHN09oV05pQkR1SllDTTlUVHRGVU9qRg?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-12",
-   "q": "Trump groundbreaking OR ceremony OR fact"
-  },
-  {
-   "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi - Hartford Courant",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9jMGhGNUhsWXA2UWh5ckZpV1h1SEs1U0JRMFd4VnZJeVVlT3Z3Zzh6S0xRbmdnV1JrTU5zRV9lNEx4dEd6ejZmMkprOTNpR0VYQ3J6TkhEblk1bmZwRTZzdW53VXhYeE1lMzVtMWo4T2FlbHFtRGJiVnowcw?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "Trump groundbreaking OR ceremony OR fact"
-  },
-  {
-   "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi - Boston Herald",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdllJUVZqbk5zR3VDajd6MzN6TVVIVnhOaG85TFNOYWZBX3B6cDFENGNCSHRNTXFiNHNNOGpLbUZJZG9lV0w2U3JnRnoxcURETTVyN2l0UU56MnY4OUxBOVA3MnJJbDN0c0gyWWZCRFZ3eDZMak1ieXVuSUotTUNTUlN3?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "Xi Jinping OR Putin OR Zelensky to meet "
-  },
-  {
-   "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi - AP News",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-13",
-   "q": "Trump will travel OR visit OR meet OR at"
-  },
-  {
-   "title": "Trump and Xi set for Florida talks with trade truce deadline just around the corner - investingLive",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbm1MeUxrWUJmUXV6Qk5MVDdGRzNad09EVHlHb3FQXzJ4WHpqbTlXZEhlYlRxOWlaaWZHZW1fLUtJS0FCYXVyMC1xNm1aMVVpZU5adE9vcWtsU1dmS2QwV1EyNjF5TUFhVUxVNXhaNjd5c21VMm9IOW1IRzVIblJWTDBuNlQwZzhudWJVUHMwT3VuejJjUzRkRk5ka0dydzdZeEMxcFYtZDhNZjJmdV9vX1gxYnNLUQ?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-12",
-   "q": "Xi Jinping OR Putin OR Zelensky to meet "
-  },
-  {
-   "title": "Trump and Xi Jinping to Meet Next Week, Eyes Turn to U.S.-North Korea Talks Mediation Beyond Trade Truce - 뉴스1",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uSkx0TVg3WFZWNzZPV0lKbWJveGFiblJmRm5Sb1N5ZXJiQjlxSkZ5SXI5c2Fvc3NHd1p2YVdibE4ycFVmT1pNX1diLUVxOXBSeHc?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "Xi Jinping OR Putin OR Zelensky to meet "
-  },
-  {
-   "title": "Trump Calls China’s Xi Jinping as Friction Emerges Ahead of Meeting Next Week - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN2Rvb2czTWQxa056b3NMVHV3bkRQVmlUYURCWk1ITk54RUJWSlpkQVlLNGo4TzZRVDNDelNNTG5EbWw2Ui1ENW52Qk1vZS1ZZFVBUktSOG84SGwwQnlLb0I4b3dDZGdSZVVDYzljVzd0cy1HUUFfblh1T0Jid1NjY08yRlg1UWtBRDVsVEZFY3BtNWVhVk9GREVudnEtZWRKbmpDUkJBYWd1dllidnhMeUx3?oc=5",
-   "d": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "q": "Xi Jinping OR Putin OR Zelensky to meet "
   }
  ]
 }
