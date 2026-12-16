@@ -1,7 +1,28 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "note": "公司官方部落格 RSS 的標題粗篩，只是候選，確認過才加入行事曆",
  "items": [
+  {
+   "src": "Google DeepMind",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "d": "2026-12-17",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "src": "Google DeepMind",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "d": "2026-12-17",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "src": "Google AI",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "d": "2026-12-17",
+   "first_seen": "2026-12-17"
+  },
   {
    "src": "Google DeepMind",
    "title": "How Gemini 4 is helping scientists accelerate their research",
