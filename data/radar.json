@@ -3,6 +3,27 @@
  "note": "公司官方部落格 RSS 的標題粗篩，只是候選，確認過才加入行事曆",
  "items": [
   {
+   "src": "Google DeepMind",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "d": "2026-12-16",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "src": "Google AI",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+   "d": "2026-12-16",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "src": "Google DeepMind",
+   "title": "Gemini Decision 2: A frontier decision model",
+   "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "d": "2026-12-15",
+   "first_seen": "2026-12-16"
+  },
+  {
    "src": "OpenAI",
    "title": "Introducing GPT‑6.3 Astra",
    "link": "https://openai.com/index/introducing-gpt-6-3-astra",
