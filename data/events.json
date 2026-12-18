@@ -1,5 +1,5 @@
 {
- "updated": "2026/12/18 00:59",
+ "updated": "2026/12/18 10:00",
  "events": [
   {
    "d": "2026-08-27",
@@ -35021,6 +35021,50 @@
    "fs": "2026-12-18"
   },
   {
+   "c": "disp",
+   "st": "o",
+   "u": "https://openapi.twse.com.tw/v1/announcement/punish",
+   "a": 1,
+   "mn": 1,
+   "dp": [
+    "2026-12-18",
+    "2026-12-24"
+   ],
+   "dr": [
+    [
+     "2026-12-18",
+     "2026-12-24"
+    ]
+   ],
+   "mk": "twse",
+   "d": "2026-12-18",
+   "t": "美時（1795）處置開始",
+   "n": "證交所處置公告（資料整理於 12/18）；處置期間 12/18–12/24；第一次處置",
+   "fs": "2026-12-18"
+  },
+  {
+   "c": "disp",
+   "st": "o",
+   "u": "https://openapi.twse.com.tw/v1/announcement/punish",
+   "a": 1,
+   "mn": 1,
+   "dp": [
+    "2026-12-18",
+    "2026-12-24"
+   ],
+   "dr": [
+    [
+     "2026-12-18",
+     "2026-12-24"
+    ]
+   ],
+   "mk": "twse",
+   "d": "2026-12-24",
+   "t": "美時（1795）處置結束",
+   "n": "證交所處置公告（資料整理於 12/18）；處置期間 12/18–12/24；第一次處置；此日為最後處置日",
+   "fs": "2026-12-18"
+  },
+  {
    "d": "2026-10-01",
    "c": "cb",
    "t": "聯準會理事沃勒演說：Federal Reserve Economic Data",
@@ -35314,6 +35358,19 @@
    "n": "聯準會官網行事曆（自動抓取）；Vice Chair for Supervision Michelle W. Bowman",
    "mn": 1,
    "fs": "2026-12-11"
+  },
+  {
+   "d": "2026-12-19",
+   "c": "cb",
+   "t": "聯準會監理副主席鮑曼Panel Discussion：Supervision and Regulation",
+   "st": "o",
+   "u": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+   "a": 1,
+   "tm": "美東 12/18 11:00，台灣 12/19 00:00",
+   "pl": "Policy Roundtable: A discussion with federal and state financial regulators and industry leaders, Little Rock, Ark.",
+   "n": "聯準會官網行事曆（自動抓取）；Vice Chair for Supervision Michelle W. Bowman",
+   "mn": 1,
+   "fs": "2026-12-18"
   },
   {
    "d": "2026-07-01",
