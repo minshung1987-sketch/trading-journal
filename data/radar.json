@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "note": "公司官方部落格 RSS 的標題粗篩，只是候選，確認過才加入行事曆",
  "items": [
+  {
+   "src": "OpenAI",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "link": "https://openai.com/index/introducing-gpt-live-1-2",
+   "d": "2026-12-18",
+   "first_seen": "2026-12-19"
+  },
   {
    "src": "Google AI",
    "title": "Introducing EmbeddingGemma for Biomedicine",
