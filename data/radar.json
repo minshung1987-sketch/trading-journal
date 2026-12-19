@@ -80,6 +80,13 @@
    "first_seen": "2026-12-10"
   },
   {
+   "src": "Google DeepMind",
+   "title": "Introducing Gemini Helium",
+   "link": "https://deepmind.google/blog/introducing-gemini-helium/",
+   "d": "2026-12-08",
+   "first_seen": "2026-12-19"
+  },
+  {
    "src": "Google AI",
    "title": "Introducing mid-conversation instructions in the Gemini API",
    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
