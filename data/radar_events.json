@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "note": "Google 新聞標題粗篩，只是候選，確認過才加入行事曆",
  "items": [
   {
@@ -108,6 +108,13 @@
    "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
   },
   {
+   "title": "據報日方曾要求G20峰會安排高市早苗座位靠近習近平 - Now 新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuYzdqRV9kYWhaR2pfUDZNRUpKVVVyWmJGSExWSm53cFNZSmFMSVE5ek9nOHJHQlAxcW4xd09tWUZ3OWUzSDU2LVdCTjFIZzhMZ0p3Q09sOWhoTm5MbzhNbVY5dWsxWVQ3OEJ6Mw?oc=5",
+   "d": "2026-12-20",
+   "first_seen": "2026-12-21",
+   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
+  },
+  {
    "title": "下週是聖誕周，在聖誕前夕提前收市之前，市場將迎來一連串重大事件。 - Longbridge",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBrQUZNYkRZdkw5TUJONUc5S0RiMkpmcDlybVktY2lpWjBFa3dQd3E1UzJsZVVsNGhZUnZvdlhxajdlOXYydHJWeUlELTdQXzR6VTI1WEMtWQ?oc=5",
    "d": "2026-12-20",
@@ -136,11 +143,25 @@
    "q": "下週重要事件與數據預告"
   },
   {
+   "title": "“He needs to be fired TODAY”: Georgia senator says Pete Hegseth unfit to lead military following bizarre “bibles, babies, borders, bullets” speech - primetimer.com",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQdmZLdjNMeEs0TGJyTUw4alBlSjdVaHBMck0zMGI5Tnlhb3dNekZCMU5sX0VLYUMxSjEwVE5lT1Q2N3B2QUlZakwyYnJBNUFIeWNHV0xwXzJhRnNidEkydm1HSlVLUENIQ0gwR1BMTGE5RFExM2NWeU83ZlQ3Z3NXeFBPN0dSWUJfRWtVMGFhbXFyVm90dEIzSS1lOEduM0VWS2pOTDJVVl9JQjA4ZFhsdHJ5emZHVmVEcXVBbHc4bFNIMzFWaGNSSG11bDZIa3hIeVFUWDY3Zk1uNjRDRjJMRWNPS2QxbFZJU29IcG1PdTk4NUh3WUxBQ09pMDFNT2c?oc=5",
+   "d": "2026-12-20",
+   "first_seen": "2026-12-21",
+   "q": "Trump to deliver speech OR address OR ke"
+  },
+  {
    "title": "“He needs to be fired TODAY”: Georgia senator says Pete Hegseth unfit to lead military following bizarre “bibles, babies, borders, bullets” speech - NewsBreak: Local News & Alerts",
    "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPR2x2VzZqUEN2M2FhY21IaW1hVkkyU0Z5ejJlYWRrTmwyNm9EVlVwRm0zOHNRQThMTGd2UUR4TUtMT1FBT19VRGVqajlVYXd1UVRCbVFHUm54VS02OUlGZkxuRWI4cTRtYXliNHNWSjVra0JQMmRNbC10MXJtRTdWQjR6MzFiZzFXaXN5TDhnZ2FEM0dlVmRUb1J4aGVrNENEcUU4SGs1WUQ0b19XNTBWYUZPQWF3ZkJzeFpoR2JlSXg2anFaN3EzckhnODl5QTNOSzFqSlpjcEFMbzh0WGVvNVk1Y2w4V2pjQ2swMVM3eFY2NENqOFk0eXZQWUJGNzhzekJia0pVQTlyR1BEMHltMmRhT2RuY19qOFE0TVp0QXBsWldjVkVF?oc=5",
    "d": "2026-12-20",
    "first_seen": "2026-12-20",
    "q": "Trump to deliver speech OR address OR ke"
+  },
+  {
+   "title": "White House confirms Sec. Lutnick will testify about Nvidia - ABC15 Arizona",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPXzBLcEZNMDVUaUtfdUJoWmtPZDZ3dmxuTWlvdm1YVFZKMW8xMjdlX3NDejhpNWlKbHdVMF9UMVBPSGFwMGt4TnJLSUlRN05xdnlad3E4QzBMTFF2WmthZHFmUGNOTGJ5Y1lnZkRUTzBya1pqNDhodGlvYkpDVEdoSEZYTGxEczdrUXdjeVZrYWlHX3B2NENZeQ?oc=5",
+   "d": "2026-12-20",
+   "first_seen": "2026-12-21",
+   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
   },
   {
    "title": "Vance fights through jeers and boos to give populist speech at Turning Point convention - The Guardian",
@@ -183,6 +204,13 @@
    "d": "2026-12-20",
    "first_seen": "2026-12-20",
    "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
+  },
+  {
+   "title": "'Nothing to hide': US Commerce Secretary to testify on Nvidia - AFP.com",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAwbTFpcVYycEtNeC1iYXhvY3pxc0lXQXFDaUFVdEtSU1RlbDJyNmx6TFdmU1ItSE9ubUtuY0trOWlFaE5vNW1XX1RXRQ?oc=5",
+   "d": "2026-12-20",
+   "first_seen": "2026-12-21",
+   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
   },
   {
    "title": "预计美国总统将于2027年与朝鲜领导人会晤。 - Vietnam.vn",
@@ -325,6 +353,13 @@
    "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
   },
   {
+   "title": "特朗普将会晤以色列新总理寻求就中东多项议题制定“行动方案”_苏里南_新闻 - 华人头条",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KeVBrZVNTT0pCejEzR3lFSmg3cTItUVNlX0pnRHZiem5QVURiNnRXX2toT1VjazNYM053Z0FadDFwV2pCaHVYdTNZc3gtY1dGRFJ2RThzRFNDSDFEVHA4?oc=5",
+   "d": "2026-12-19",
+   "first_seen": "2026-12-21",
+   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
+  },
+  {
    "title": "特朗普再度力挺黄仁勋：没看到任何犯罪行为，希望国会结束听证会！英伟达股价暴跌近9% - FX168财经",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBaZEM2a2JUbXBPSlNOSDE4OVgtNVJhckM1Zlpva2dEQVpOLW5NMUNqOUN6MzlDR3pvZFdRQ0xiYzdsRkhSZDk0aVlITS1UX0Q5ZWhTQ0c0MTM4U2pMaVRrZjg3RGN1RGlCWG1fZFBpNjZXdktXb1FZQw?oc=5",
    "d": "2026-12-19",
@@ -379,6 +414,13 @@
    "d": "2026-12-19",
    "first_seen": "2026-12-20",
    "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
+  },
+  {
+   "title": "川普預計明年會晤金正恩 同時警告南韓恐面臨美軍撤離 | 民視新聞網 - LINE TODAY",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XV2FEdDJrc2lUN3ZqTFBnZFlyeFdRbzhFMktadmswbGdYZU1pTWZ6eWIwQzQ2RTc0RHk2RlZ6dXMyVU53YUV1a3U2ZXhCZWQ4WHYxLWx3?oc=5",
+   "d": "2026-12-19",
+   "first_seen": "2026-12-21",
+   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
   },
   {
    "title": "川普預計明年會晤金正恩 同時警告南韓恐面臨美軍撤離 - 民視新聞網",
@@ -477,6 +519,13 @@
    "d": "2026-12-19",
    "first_seen": "2026-12-20",
    "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
+  },
+  {
+   "title": "‘He Is Out’: Democrats Sink Trump’s Contentious Pick To Lead Watchdog Agency - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYVl6dlJsc291WndCTk1XTDl5QXlFMWh4M3AwZVREemZjMlNRWVdlLW9nOVRGdVpCbmYxekk1dWtPcGx0cFlxRkZBMUIyMVJXelpVRy0ybDFUcE5JWDl6X0RBNzJ0YWhWLVFnT29DZkNrNllIWjlVOXZqbThHNGtnRk5MNnBwWlMw?oc=5",
+   "d": "2026-12-19",
+   "first_seen": "2026-12-21",
+   "q": "White House official says Trump will att"
   },
   {
    "title": "[快讯]韩美首脑会谈开始……李总统与特朗普第四次会晤 - 매일경제",
@@ -668,6 +717,13 @@
    "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
   },
   {
+   "title": "詳訊：高市啟程赴美出席G20峰會 與川普對話受關注 - 共同網",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzR2xQLUdOTVZtTjg1d0hQb2RobnBGazN0MjRjVndfYm4zaFBKZUxsb2o0UVh0NFlwVW5yUTRyX0dUYlF0MkpVRVAzTmJSTUhJYTJBeTh1U2s?oc=5",
+   "d": "2026-12-18",
+   "first_seen": "2026-12-21",
+   "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
+  },
+  {
    "title": "記者編輯部| 【禾流論壇】從臺灣看G20峰會 - 梅花新聞網",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE96UkRIWGhSSmlPSHBKX0ZhV1Rfa2tmblJEcHM4SmFOWWJJeERYTUxVYVZ3OTZ2QUxMSkFzTFdZOUJuY0QwMW9mTnVXYlRRdmpUS3VlVmRyZEo?oc=5",
    "d": "2026-12-18",
@@ -829,6 +885,13 @@
    "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
   },
   {
+   "title": "以色列总理艾森科特将于22日赴美会晤特朗普 - www.hkcna.hk",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pNGstaDRyZUZDZmh4SFRKXy1wZkxoZnl3Nk9IWE5QcEVwd0VhY3VjbmpCQnhrTnp3ZDFpSVJadHZpS3V4VHZONUNuOFR4N0V4X1EwRERzSlRldmN0X0JFVG5rMV93WXFiekZ6SXhrVQ?oc=5",
+   "d": "2026-12-18",
+   "first_seen": "2026-12-21",
+   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
+  },
+  {
    "title": "习近平特朗普今年四度会晤 北京视外交胜利 惟辉达丑闻掀华府反弹｜国际分析 - TVB",
    "link": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxQeEdEXzJ6cU8yeUZlNUl0RmVLRk1vTkNnblhubFBQQ24xQ0VCOWFRVnBBRzRadHNMaVVIZ1dqQVV2S3k2SDljV3FlOFI0N2ZsQ2R3bW5FRk9oOTJ2M2RMd3ZUWGJhVVJkZnVEZ1dsNkdZa2xQRWg4Q2ZydVNSeEdKZFFsQi0xRjV6ZUxnRkJLTFV2NlJkMUt4S2hwbS02eGxxUmVWbVBiZUdMTEFBTXNyLUYwaEFCUmRxVGhUaFJWc2RmenpyeDZlMXI1eDUzNk81MzFsbjJKWlVFcEQ4ekxrWlFIb0dBQzhqdzgyZmxRR0J4Zi1GRGZtTmV0TkV5M1JVQ0s2QVdyUTlWVVlXZWxlQXpxZmJFa1hoNExUQWF3UVBlNHhYdTlBZmxqQ2FpTi1oazZUTEFRLVo4SG1jQ2diWjB5TlpQamhNTTdNbjRWTVUzMUx0R1ktQTlTcWI0aV9KekIyY0lpOHFZSGFsTEc5SWtMMklTN185S1lTU012TzR4NFNZZlYxdmk5NVYwenhRVmhUUUVFMl8tOGZZa3B3RTh6eVF4QVVWVzc5UjZEMlE3Q3pWWmZGTkh4UG5lMkF4aGlLYXhERTR6cEl1M05WRGstMA?oc=5",
    "d": "2026-12-18",
@@ -934,6 +997,13 @@
    "q": "Warsh OR Bessent OR Lutnick OR Greer to "
   },
   {
+   "title": "Senate Wants Bessent, Greer to Testify Next - Newsmax",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeTlYRXNrMmE1cF9aamZfYXFsYk03R09iYXhRbnkxLWdXSXN2OGpFRU43RjRBZHZ4Z0kyODEwYTU0WGwtQlZvQk9aLUI2UFQ5azk3TndEX3ctLWQ0VGZrRnpIVktWWGNMcVQyQW52N3JJQmRqaG1JazRWQnZGS0RaX1F5cUY1LUlkOGpNU253N1NWc2xqak85OGxFeElzNEpGOFE?oc=5",
+   "d": "2026-12-18",
+   "first_seen": "2026-12-21",
+   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
+  },
+  {
    "title": "President Lee Heads to Mar-a-Lago After Peru Visit; S. Korea-U.S. Summit Set for Tomorrow Morning - news.sbs.co.kr",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1lOHNBWEc1S2FOMU5MMmxxSkJhNnB5RmlQT2VaRnMtQmt4cktjeTdTVFFYSDBrS2VSSUpyVlM2TUVWSTliaW90M1BmZ2NHc1dEQmYxZWlKaGMtT0RVVEgyc3F0YTlPaTBmVFFvM0J3?oc=5",
    "d": "2026-12-18",
@@ -966,6 +1036,13 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FQ1lLYm9qNVBIems2NmlTWk92Z3hqcUhQdHVmUV81cXZjQUpFSnl5ZXpQUmVJWnJWQ18zRDVwOTUxbTVWUTRzVHpOVWZYdzdHckhGTk5DSzZtb21MVGowb3pTbHlJbjBjcDg0UDl5dElsZUxDRmdISlVIUDJONzDSAZMBQVVfeXFMUEFjZ3hxY0VhdFM5alIwRmxlRGY2TFl0V1V4dlRVdzlxVGdsbkJVV2piemE3TUZNT2pfY1ZfeXdoVnRBXzFnelkyV3AxbFhyMjNYSG5GdGkteGxqVXRDd1dudllRZDFKUFlYZzR1V20tRHh0ZkI3YVVQZDNaWkNBZGd1QlVTb0R4aWRnOVhtNUp3NmhB?oc=5",
    "d": "2026-12-18",
    "first_seen": "2026-12-19",
+   "q": "Trump will travel OR visit OR meet OR at"
+  },
+  {
+   "title": "Lee Jae-myung and Trump to Hold Talks After 88 Days; Discussions on U.S. Investment and Nuclear Submarines - 재경일보",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBxV1NnQWtPWjNPb29xaU92MXBFalh2S01TOHE1TG5ZVEN2UnRWWk5hamZTVlUyVkFKU3dnWnJZNjAtWGRpYUhRdTRYTG9GMlM0QmJVSXI5LWVYam5CTkpTM25R?oc=5",
+   "d": "2026-12-18",
+   "first_seen": "2026-12-21",
    "q": "Trump will travel OR visit OR meet OR at"
   },
   {
@@ -1016,6 +1093,13 @@
    "d": "2026-12-18",
    "first_seen": "2026-12-19",
    "q": "peace talks OR trade talks OR ceasefire "
+  },
+  {
+   "title": "Commerce Secretary Howard Lutnick to testify on AI chips smuggling investigation - NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOY21URDAzZzBYdlRyaFgwckttQUlfUEI0bmZuQ25xYW9fSGxJTDdmNVU3U1RGN3JtNlJEdkdNXzAtRnh1d1p0ZWxFUzNsc2paOW9TQnE3TGxCM2o3YTNEUGwxUFV2MEhnNmQ2dURPRU9lOWlPYmdsbFlsQmQyc0lfWURGZTFaOHhZMVlMMHJJbGhzUzFuWWJXal94YzhybWh0QTR1WGswa0ZOT3hJYmhtYTdtNXRfUjhYRkgwb3VTNC1rdWVubjg1Y0xBRmtwMDg?oc=5",
+   "d": "2026-12-18",
+   "first_seen": "2026-12-21",
+   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
   },
   {
    "title": "Commerce Secretary Howard Lutnick to testify - Yahoo",
@@ -2717,90 +2801,6 @@
    "d": "2026-12-16",
    "first_seen": "2026-12-16",
    "q": "Trump will travel OR visit OR meet OR at"
-  },
-  {
-   "title": "President Trump and Xi to meet on last day of G20 Summit - Yahoo",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQk9NMUJhWWlQbUhOZjdKc1E5Tm1VSDQtOEM5Qk5jazZRRC1qRm9aUFBqUXpXZ2pQX2lDSTNCWlQzbVBnczFjakV3Zi1CN254bWFLR3JBdXpzU3gyWGpxZ1Q0Q3BlZnM5WXRteHhnWFRlQS1mNU9NUnhNVFMwMy03cUNoUQ?oc=5",
-   "d": "2026-12-16",
-   "first_seen": "2026-12-16",
-   "q": "Trump will travel OR visit OR meet OR at"
-  },
-  {
-   "title": "President Lee to Hold Summit with Trump in Miami on Dec. 19, Fourth Since Taking Office - news.sbs.co.kr",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KbGs0amVvdzRyQ0NSZU8zdVgxYmxtNUs2c1ZjM1JvOGNhQndfSThNY1pWTUExZjBnZXA0WUtqRkR6ZEZnbTRjWEVtUENLVHNYUE8zMVExWGp1amZ0bW9aLWxYalRxdGI5QUVDdkdB?oc=5",
-   "d": "2026-12-16",
-   "first_seen": "2026-12-18",
-   "q": "Trump will travel OR visit OR meet OR at"
-  },
-  {
-   "title": "President Lee to Hold Fourth Summit with Trump at Mar-a-Lago on the 19th, Focus on Shipbuilding Cooperation (Comprehensive) - 아시아경제",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16aHQ1MXA0N3BKSklOS2pMQ0lIUm8tbjJJZm12RXBXVjI0Qk55Ykc1aVQ5cFVkWHJJbDd4QmkwUUtWbHg4Zl9BRGlDNWIyY3pkQnVWYXRJeXppN0VQZ3Y5MlJEc0M?oc=5",
-   "d": "2026-12-16",
-   "first_seen": "2026-12-19",
-   "q": "Trump will travel OR visit OR meet OR at"
-  },
-  {
-   "title": "President Lee Jae Myung to Hold ROK-U.S. Summit With President Donald Trump on 18th - 조선일보",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdGFXOHBWYlJpTDVJNkxEUV8wWVV3WHdoZWVaV1hnNmVEMjIyYlFzNWJFY0daWVJROXFvZHphVVEzdzZOZ3NwenAxTXBvdmc0cXZqUVFZUEM5Z0lnT2FqRVNXdXdLbE8wZ3dwVHhpeHBweWdCZEVZRUdXakhwQmhxNUxPdGl0SUFi?oc=5",
-   "d": "2026-12-16",
-   "first_seen": "2026-12-19",
-   "q": "Trump will travel OR visit OR meet OR at"
-  },
-  {
-   "title": "Lutnick to testify before 24 senators on Nvidia chip scandal - qz.com",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE82aG9vSzJQai01MGIyX09SZ0ZlU24yQ0VYNzJlNkZVRk1fcTR3SnZ4OUxlNFBucUh3RkZhYmU0ZG5NclBmeFVNeTRpRlI0M3gwanpWZ1owdFB1emNvR1d2Qld4dDg2SFlRSVpSNGJkSW50SUU?oc=5",
-   "d": "2026-12-16",
-   "first_seen": "2026-12-18",
-   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
-  },
-  {
-   "title": "Lee, Trump to hold fourth summit at Mar-a-Lago on Friday - The Korea Herald",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5OZUE4d1N5NW1pSmJFbWhublZKM3ZuOF9Sa2FRQldXQmNIaVo4ODQxUmxDLWROWWFobTE3ZXFTZGxNM2VjN3pDTmJCYjVSejZvWExXZDFtaw?oc=5",
-   "d": "2026-12-16",
-   "first_seen": "2026-12-19",
-   "q": "Trump will travel OR visit OR meet OR at"
-  },
-  {
-   "title": "Lee, Trump to hold 4th bilateral summit at Mar-a-Lago Friday - The Korea Times",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ25QOW5yaEp3NWhhRnd5VW1ocjQyMG9LczAtV05raWU3WEFBdVI2U3JZakpvQ3hKT0hrQ1NiUVVsOEFGLVFVZnE3TnZLeV9oUDl4T0dMZnpsMXZzWmRXU1ROa1ZYN1pIRlUtZHZRb0NfNDNNcTdZd1gtV3lvYUlBX1RpdTk5TGZuY0EyZE8wNlJaYWNWaF8zM1dyWS1aMXp0VkZWRUJsVnZnMVBnVHBGZEtn0gG3AUFVX3lxTE1hbGxpMm10UjcydTdWOFFfdk1hei1wV3VVdW03MWZabkhKQVprdHhRM29jcTNUaUR1YXZPNFFFVFNGNW1jcnQ5MFYtNnBLMzRIZTFSLXd3aGV4V0c0empoTW9uc28tZC1JLXA1bVB0ZXBvU0hqV3hmX0U1QkNxNDVhbkljbjRwSGliVEd3S1p5STVVTzdlN25veWEyUXdZNV9xSWtXSFpFUjhJeW84RHVYZy14cmlHdw?oc=5",
-   "d": "2026-12-16",
-   "first_seen": "2026-12-16",
-   "q": "Trump will travel OR visit OR meet OR at"
-  },
-  {
-   "title": "Lee to meet Trump on Dec. 18 for talks on economic and security cooperation - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vUjRUU1RTajZ2OG9RYTVyLXVJUHJjWkhxNHQ5X2tkM0N2LWNicXVGLWREem9lUUtFdzBXYnlpcE12S05Bd0UyYTJMMEdTWjNpRWtNbHlSSUw?oc=5",
-   "d": "2026-12-16",
-   "first_seen": "2026-12-16",
-   "q": "peace talks OR trade talks OR ceasefire "
-  },
-  {
-   "title": "If Democrats Want to Deliver “Affordability,” They Must Cancel Household Debt - Truthout",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZE5Takk5aXQ2YTRpcFpwQlg4dEF1dHhnNmZGV2djUUNrU2pJWE11RlBHZUdLQ1J4ZFZEME1ENlFJSkp5TkhYdnpNREhZRmxMcGdEVllGd3V4UFJONTllXzFzS0dObTQ1NXVjUUlMTGhmblpmM1NjSUVyd19oT0pqOHdWVnhERjVTZUdVMEpCWnBEb2pBRS03ZEQ5aWF4dFpHclhTYjJlNkk?oc=5",
-   "d": "2026-12-16",
-   "first_seen": "2026-12-17",
-   "q": "Trump to deliver speech OR address OR ke"
-  },
-  {
-   "title": "GOP races to pass bills before January, Lutnick to testify on Capitol Hill – The Hill | NEWSNATION - The Hill",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZnBpQlRJaTFMbG5EdzhZR2VfSGgxMEpGM1NPeVNGTGdlclMzV2NENDBTUWdwNkZiTmNaQ2FZTkJjTWF5UTRlMEhIdG84MWJScFdlUjd3aERqT0U1eGgxS0tsVXFGMXQ3MlVYT1d1eFNtcmNXbnFyM3d6TGxDV3VBY20yUUpWZnJHQ1lMUlpkN2ZCWGJVWDA1U2h1LTRQYV9YZUx4VnhUbUJUbUQ1ODE1WlQwLVdwbWxhUEY1OXRKVmtMWThBY05XUzZ2RWFKeml0S2UwTNIB2gFBVV95cUxOZ0FZWmNER2I3YURFYkh2bVFWNUlRandlQkNmbmpDYTFqRTlMRDRLSDYxNFhfbWl3VDBpVTBnSGFmZ0NmbjhqUHlaYXZjcjI4WkxnTmVBcDZNOEQwLXk2REtVNTBzNmdjeWk1ZGMxTXpXYjUtaVRvRXdDMmtiVm55cnQtRy1XTmkzZU5jUC1MUHl5Q2JMTTc1V1F1TEFLT3Rpa09CVFdrRDZkdTU3OGdGbUo5LXVqVkVkR1JzQUJEc1dUT09YR21UeU1SWlU5VjUwS25ibjFLSUxFQQ?oc=5",
-   "d": "2026-12-16",
-   "first_seen": "2026-12-17",
-   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
-  },
-  {
-   "title": "G20第二日峰會聚焦能源及AI發展等 - TDM",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNmVuS3JxQXUyN2s2N2NNR2xENW02Q0pHbWNmSWE3ZFRURnVISmowa2VHdmwwNWhlQTlkR054NU9oZFl6anlBOExOdHlTMDQ3M2xzWHhXb2NfcXlScUxCMUtGTHlkWEZpckYxTTVlTTV0c2JsbmxBSTNTc3JCS09SNTlBMEFhZFhqZ1kwbWJCdEZMcHZmNWJ5UG5jcE9nQlVMRERPcA?oc=5",
-   "d": "2026-12-16",
-   "first_seen": "2026-12-19",
-   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
-  },
-  {
-   "title": "G20峰會｜習近平與特朗普年內第四次會面 據報美方稱願對華出口更多晶片 - TVB",
-   "link": "https://news.google.com/rss/articles/CBMiswNBVV95cUxNelYwR0JGdEZUdEhiN01EYXBiTU9RNE1HUXgxTjZrTFVSQWkyZ0lJZl8tQW5VeUNWbkpaZTllMFFuOXh1WjNZcHZ0U0RIZWx3ZXpfMDM1LWNIbUdqOTBndnZyamFKaU9yeENhYTlnZzVnb2dZdUhkQVREMWF4a0d4c3dhSEQ1WFV3MGhVeWZYTlFwa0RZOW01UXhyRk9vclp4YmlrdUI4RS14ZVFzdHVmcXM5T0R1SnM2Z0hyUkNXYTZ2dVZJaFUzbW92THBHUW55eVhqbDBCRmI2U1BxcXpFNGQ1ejV2d2VzNWtJZDlFck9peFJEbmNFUzc5dWdqd0FzTXkyeVdNdVBPUjlScjdRcTRHRVJHQUNhbDJseW90RWY1c3h3Y0hoQWhZdFR3X0ZkYW1NUFdFUno1MWRVUGdma3d5RmpxLWFRVExBWkU5cFRZajdkbUNValQ4eXZfU1lYTExtWmhtTE1ybjhXRVJXcWFEWEdrUk80NE9pQm1PYlBRTzhqd3FjUDZ5Sm1xaEJDNms5dUxuWGV6VjNjSTZLS2d4R3lzYnpaR1RMNG5jOVV0SkE?oc=5",
-   "d": "2026-12-16",
-   "first_seen": "2026-12-19",
-   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
   }
  ]
 }
