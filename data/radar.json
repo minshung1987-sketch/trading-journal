@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "note": "公司官方部落格 RSS 的標題粗篩，只是候選，確認過才加入行事曆",
  "items": [
+  {
+   "src": "OpenAI",
+   "title": "Introducing OpenAI Voyager",
+   "link": "https://openai.com/index/voyager",
+   "d": "2026-12-21",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "src": "OpenAI",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "link": "https://openai.com/index/gpt-ada-physics",
+   "d": "2026-12-21",
+   "first_seen": "2026-12-22"
+  },
   {
    "src": "OpenAI",
    "title": "Introducing GPT-Live-1.2 with full-duplex video",
