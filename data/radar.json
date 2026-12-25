@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "note": "公司官方部落格 RSS 的標題粗篩，只是候選，確認過才加入行事曆",
  "items": [
   {
@@ -455,13 +455,6 @@
    "title": "Introducing GPT-6.1 Terra",
    "link": "https://openai.com/index/introducing-gpt-6-1-terra",
    "d": "2026-10-27",
-   "first_seen": "2026-11-15"
-  },
-  {
-   "src": "OpenAI",
-   "title": "GPT-6.1 Sol helps CodeRabbit strengthen security across complex codebases",
-   "link": "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
-   "d": "2026-10-26",
    "first_seen": "2026-11-15"
   }
  ]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "note": "Google 新聞標題粗篩，只是候選，確認過才加入行事曆",
  "items": [
   {
@@ -23,11 +23,32 @@
    "q": "下週重要事件與數據預告"
   },
   {
+   "title": "以色列总理与特朗普首次会晤 同意就叙利亚问题展开对话 - 茉莉花新闻网",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE15VXhCM2xkNlRLeUNrWEI2Vnc5dlJHb3l4bW5UbnFPVzZ2MW81NEV6cTd3c1V1eUVOZHNuN3dhMGtjSE85XzNR?oc=5",
+   "d": "2026-12-25",
+   "first_seen": "2026-12-26",
+   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
+  },
+  {
    "title": "World News: Global Leaders Convene to Address Climate and Security Challenges - India News Network",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWE9OODJYcWc5MUNtWWxNUHJVSVpsNktXcFhlTk1ZSnRlUzduVU9kYnFCRmNudGhMQ1dyTm9oUU1pUVVIeEZGZExHZmwtdkdORDBnR0xsNE9pQ0NDQ0VyS09DWUZXNGliVEhreTU1bHA0cHJDdVBKUlVCcHhJUzN0NGNvWV85bW9tNlJJUmRUSzFpMEk2ZGx3RWVBRE8wYVgxRTFGRjBHOVFtVjJkWURxYlRCZDU?oc=5",
    "d": "2026-12-25",
    "first_seen": "2026-12-25",
    "q": "peace talks OR trade talks OR ceasefire "
+  },
+  {
+   "title": "Will meet PM Modi in Miami: US President Donald Trump - DD News",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSlRJNHlfV01WRGRha3FGTTF5a1NtRk1VMjRtYVlPRGpwbHBwY2F0Q0ZCRlp3ZG81bUZMM2NLMVdiVU9mVld3R2JnZkp5bGFaLXRDaV9sQllLaE9yY3MzaWt4clFRcDNYQUdyT0J4UmZrQVZRUy1TcHpfQjQ3S2VrOXVXT1M?oc=5",
+   "d": "2026-12-25",
+   "first_seen": "2026-12-26",
+   "q": "Trump will travel OR visit OR meet OR at"
+  },
+  {
+   "title": "Trump to sign bill tightening chip export controls - Apa.az",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMjFKaXZXRDRaY3Ftdy11VFlKSXRZbHpHVDRTU0NTb2JVV3Zvb0ZDd0RZRzRQckRqd1JQVldHRGpJYkFFWU84SFlKRkZpT0dhX3ZmT1htdkpKRGI2MUsyZWRNbS0taG43T2E3OGNvV2UyT0ZCTzR3ZnlScE9lRmZKYzk4QUJDVFl2ampj?oc=5",
+   "d": "2026-12-25",
+   "first_seen": "2026-12-26",
+   "q": "Trump groundbreaking OR ceremony OR fact"
   },
   {
    "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Dawn",
@@ -98,6 +119,13 @@
    "d": "2026-12-25",
    "first_seen": "2026-12-25",
    "q": "Xi Jinping OR Putin OR Zelensky to meet "
+  },
+  {
+   "title": "Donald Trump ready to sign bill to restrict China's chip access - TVB",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR2R4RDI5c2dCaHJHcVhpYmFZZm9GOHpKbTZPNVE3ZUFNLVN5ZVRFTHNoZFN3U2UxZk93MG1TNEtFLXE1aFREUGl5WHM0ckRmNlJfbXI5d1FHOUVMdlQyYlFRMGFESjU5SUhtYlVpM1N1cUE0TGNCOWM1aXNIbkREcENPcGxnY1ZLUGU2Mw?oc=5",
+   "d": "2026-12-25",
+   "first_seen": "2026-12-26",
+   "q": "Trump groundbreaking OR ceremony OR fact"
   },
   {
    "title": "預測下週：只有美聯儲會議紀要。 - FXStreet",
@@ -261,6 +289,13 @@
    "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
   },
   {
+   "title": "特朗普首次会晤以色列新总理艾森科特 - 中国评论新闻 - 中國評論新聞",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1xeF9KT0V4MWxDbWVJa2REdHJQLTUtYnI1QVg2LUNpcjZBalpobG1fNURtbEZEWXBldnlUaTRqeEZuQXVOSGlZMGg0SXRsb0ZSNlRpZ3ZPdE1iRGRKLU9MSDRn?oc=5",
+   "d": "2026-12-23",
+   "first_seen": "2026-12-26",
+   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
+  },
+  {
    "title": "特朗普突发重大表态！事关伊朗特朗普与以色列新总理会晤后释放重要信号_财经要闻 - 黄金网",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iZ2I0S09ZSHFpdVFtelNKbWtZUDdhbHlPYTdxV1ZpUzRaYTNfYTJEbVBTYnNLZU9jZ0kzYW9XakVKQ21abllnTFpSc3NhVVkySk1GR1dQcmtkamtjUWRQTF9JOXFyZkxBcFFBaA?oc=5",
    "d": "2026-12-23",
@@ -356,6 +391,13 @@
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DWXlKWkNlaHg0Y2dBUUNSczhZNHJoZUttRi1CVk5ycVB4N3VUd0RtRW5wODIzNTVXdmI4Qlp3XzAzSmc2clVTbmEzNGdfMDF4NXdMMzRXVW5Rdw?oc=5",
    "d": "2026-12-23",
    "first_seen": "2026-12-23",
+   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
+  },
+  {
+   "title": "特朗普与艾森科特会晤讨论伊朗及哈马斯问题 - MetroTVNews.com",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RdmxRVDZDWVFOLUdDSDdPaHF0cS1zQnkxRjFLRjUySjlyQml0dmRURzJoY3pIbDFxZFFDRXJoSThodDlFUEFXVEpYV0NsMUgtMEF3cE9DaWdxLXlwWk5RN09n?oc=5",
+   "d": "2026-12-23",
+   "first_seen": "2026-12-26",
    "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
   },
   {
@@ -553,6 +595,13 @@
    "d": "2026-12-23",
    "first_seen": "2026-12-24",
    "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
+  },
+  {
+   "title": "以色列新总理艾森科特与特朗普首度会晤料谈及伊朗及加沙局势 - VanPeople",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBqaXpud18xNFVRVWxHT1Jjc2s1SEowVk03NEpYX1AxSDVyN0dpZGZzemhCa2xIQmY4YjNhTThFUUU5UkdBSVU2RFFHeHFVUzZx?oc=5",
+   "d": "2026-12-23",
+   "first_seen": "2026-12-26",
+   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
   },
   {
    "title": "以色列新总理艾森科特 与特朗普首度会晤 料谈及伊朗及加沙局势 - 星島頭條",
@@ -2751,55 +2800,6 @@
    "d": "2026-12-19",
    "first_seen": "2026-12-20",
    "q": "Trump will travel OR visit OR meet OR at"
-  },
-  {
-   "title": "Ruto, Tinubu to Attend G20 Summit in US After Trump Invitations - UG Diplomat",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR2tKa1V5TDY3ODZkVlVHWWdRTnJrMHJPdTlVeVpha3V5MFhvUWJ0ZDV4ejlMMWR1RWRoX0FrZkJGWWVPUmhQLXdjQlYxWFh3ZUlWQ3pQNVR5Y2s4SE1pd05WejVVNktqbk9YWG1rVDNObkNmVDlCbHgzM3hEZHFjc2VwU2NXUjhvQzlOVE1WTTFrYXBZdzNjM1p3?oc=5",
-   "d": "2026-12-19",
-   "first_seen": "2026-12-20",
-   "q": "Trump will travel OR visit OR meet OR at"
-  },
-  {
-   "title": "President Trump says he will meet Kim Jong Un next year — The Japan Times - UA.NEWS",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbEpJR3JCX0IwU2NtVzlxc01aMk5LenRoSnBoV3UwOW4wRUxmQTlzOU92TXBSeWVvTzhudGYxcVc4eWd5d0hPTmtSNFBtVjBfTXI3NUxNdGpHRlU3d3I2YnR3cmhRUy1FWDUyeGhrSW1KNFBxOHQ5UkFBTHMwT1pYVGtmV0RwQ3pPaVY2V0JWaWpCVXRCTGx4SDZ4Rm1nbjA3T1IxTU9hUS1kT1FTN2Z5bHFDbkh4VEZHX2c?oc=5",
-   "d": "2026-12-19",
-   "first_seen": "2026-12-20",
-   "q": "Xi Jinping OR Putin OR Zelensky to meet "
-  },
-  {
-   "title": "President Trump announces his intention to meet with Kim Jong Un again - media reports - Ukranews",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQME9wVmVaLXdmbWlNcEFFZlBBeFNQZmhLcW5mTGJ6VTVBSzlKNS1ob29SUXBQVmZPRXNzbTU1OHgxbDRucHktZncxTVFpenJraXVBMWRkRU5wMG42MGpqRFlnc2xZbkF6R2FsVjZDSEZaN1ZDWmIxRnFHT3ZKX0UtcG11aUxzZHdEQUxuanhoVDVGTzh6QVRuNkpvMVpmYTdvbFlZNWotckxOUkNMZE81Zjk5M1ZDOFZTeV9jQm9DNDdUdUJMY0RLbFFB0gHPAUFVX3lxTE5uRkJMakRfY1BPdk5xSVVfUl9TZGNNTmdrc0hPTDVad05CYllRQWlrN1hVMEFaanR0aDh3WTJ2OTJ0RmEwOXNsZ3gxdmFWRTRRVFVWVmJ0dWUtNDRlYThuM3FDLVdTM2hQazNSSTZpNlZuMUYxemdEcTlaMVVJTV9oQmJXMGNobkVuQnA2dEZCWW5tanRMWE0tNU9TcmhnRGRrWHhRV3ZqaW1lc2ZzcVRTaWlJVGxxM0xpaFRvYTlkWVlaUndIeWt6Ql9LWFk5TQ?oc=5",
-   "d": "2026-12-19",
-   "first_seen": "2026-12-19",
-   "q": "Xi Jinping OR Putin OR Zelensky to meet "
-  },
-  {
-   "title": "President Trump announces his intention to meet with Kim Jong Un again - media reports - Ukranews",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQUNPa1NrTU1GcWgySUlpOTJtX01GQ0E5UTNKVUxDejFfczhZWTN4Q2ZObm1ERFRzTlEybWNpU2JZNjNvWTFWVGRZaDFxWVZwZ1oyWGFmeHF0enhFVm9OZEVhVXNHYi1yZEd2VHh0N1d3b2ctb2xRZTRZdmRUb2RNVjZQQmRKdUhyMkRnUWJwaTJRQkZFV3laM0hrTHI1UFplM1NHVUV2NTE2cGRxdkpNaGNNZy1ycmtYX3l5Q0ZR0gHDAUFVX3lxTE1xMkhtRmhucHFQdllTSndqQkZDeUJsMXktTmxGdEdSWjBiZkhZcjdMYmRNMjlwQV9ydkxEWDFtLUY2WFg2cGtUaDh1VWZ6bjZvU2Y3cTR0amZJaW50ekFIcWE5M3lTeDJBcFpuQl9TaWZoZnZQX2g4YXRERGY3LUJaa3RFSXZzQk1lWjdUTU5TMVVjdUlfcDJaMjEyNHl5NnctNHpLZ2t1NVFGTDIwd0ZMazRzcVRiT0NLUzNLa2RBdEhVZw?oc=5",
-   "d": "2026-12-19",
-   "first_seen": "2026-12-20",
-   "q": "Xi Jinping OR Putin OR Zelensky to meet "
-  },
-  {
-   "title": "International court to announce findings in Chile, Bolivia sea dispute - Yeni Safak English",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPV2psc29CSWZwTmdzZVBvR1RyS2RHRTB1Sld5aTQ4V0dvRHBRLUlMVlFuRVRPLTNfWDZ3MVlUTXN0SHFzNWhUWVZiOUJ0TFFrN1VSVS0xNXAza3g2YVNyY1VteHV4SzdrOGJPeWI2Rkc5aFFkQld3RjYtd0N3MjBIV3lwRHZkZ1Jlb1R3M3d1cGZFVTNmOFhyekJVcmFnOVF2ejJ4d3d1d2VNVU5McXRZ?oc=5",
-   "d": "2026-12-19",
-   "first_seen": "2026-12-20",
-   "q": "peace talks OR trade talks OR ceasefire "
-  },
-  {
-   "title": "GOP races to pass bills before January, Lutnick to testify on Capitol Hill – The Hill | NEWSNATION - The Hill",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZnBpQlRJaTFMbG5EdzhZR2VfSGgxMEpGM1NPeVNGTGdlclMzV2NENDBTUWdwNkZiTmNaQ2FZTkJjTWF5UTRlMEhIdG84MWJScFdlUjd3aERqT0U1eGgxS0tsVXFGMXQ3MlVYT1d1eFNtcmNXbnFyM3d6TGxDV3VBY20yUUpWZnJHQ1lMUlpkN2ZCWGJVWDA1U2h1LTRQYV9YZUx4VnhUbUJUbUQ1ODE1WlQwLVdwbWxhUEY1OXRKVmtMWThBY05XUzZ2RWFKeml0S2UwTNIB2gFBVV95cUxOZ0FZWmNER2I3YURFYkh2bVFWNUlRandlQkNmbmpDYTFqRTlMRDRLSDYxNFhfbWl3VDBpVTBnSGFmZ0NmbjhqUHlaYXZjcjI4WkxnTmVBcDZNOEQwLXk2REtVNTBzNmdjeWk1ZGMxTXpXYjUtaVRvRXdDMmtiVm55cnQtRy1XTmkzZU5jUC1MUHl5Q2JMTTc1V1F1TEFLT3Rpa09CVFdrRDZkdTU3OGdGbUo5LXVqVkVkR1JzQUJEc1dUT09YR21UeU1SWlU5VjUwS25ibjFLSUxFQQ?oc=5",
-   "d": "2026-12-19",
-   "first_seen": "2026-12-21",
-   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
-  },
-  {
-   "title": "G20邁阿密峰會成果如何？川習會難解AI治理分歧、川普不顧歐洲抨擊挺普丁 - Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMiuANBVV95cUxOa0RMVG5DbWRMT1NjajRmYTFEQTlObzRkcmFUazMteVFyb2tzc0NZc1dGVUFncWQxcnJVLTRKSzhRbS04anhlM1NYYVYxNFZHbUt2T0tOU2RPYW1pNHU5bVRESU4wMFZGNDhrTVlmTmU2MlVhekxjREoxVVp6NHIteUJYUnNVNkZ0UldYajhuU1prMUU5VFFwVGZUS1BmUGVXdzEwQW5nWXplRHp3RWVCdFMyTVpnQ0R2LXp0cTRZeHNfYkVKYkQ1ZkJHdnZZNTVRWFJ6VndJcWFBUVg1VU9fMHQwZGFWWk0xTW9KMEoxeHBLOU9IbUVmX3FPWENPTDRTYlB6cFZHZUtrWmhmZlNjRzlsMjdLQy1zdU05OXozV05iNm03LVc2M3BsQ2lWQkZSaEhjNWRKUnhITEZHaUNoQ2g0eVNTcTZyWUxvOC02b3VHbTJyZHZ2OWNZMHBLMVVLQlF3aWtJS3FSYkJwX09PZ3NDT0JVMW1lWlRkazdyWDBURE5OR0FIeDR5Smw3SFhmSS1sa3FWX1UxLXFFeHBtdDdLTzM4MDNTRlJ2cE0zdUxWSXhSSlJ3Zg?oc=5",
-   "d": "2026-12-19",
-   "first_seen": "2026-12-20",
-   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
   }
  ]
 }
