@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "note": "公司官方部落格 RSS 的標題粗篩，只是候選，確認過才加入行事曆",
  "items": [
   {
@@ -441,20 +441,6 @@
    "title": "Genie 4: A new generation of world simulation",
    "link": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
    "d": "2026-10-28",
-   "first_seen": "2026-11-15"
-  },
-  {
-   "src": "OpenAI",
-   "title": "Greptile takes bug detection beyond code review with GPT-6 Astra",
-   "link": "https://openai.com/index/greptile-code-review-codex-astra",
-   "d": "2026-10-27",
-   "first_seen": "2026-11-15"
-  },
-  {
-   "src": "OpenAI",
-   "title": "Introducing GPT-6.1 Terra",
-   "link": "https://openai.com/index/introducing-gpt-6-1-terra",
-   "d": "2026-10-27",
    "first_seen": "2026-11-15"
   }
  ]

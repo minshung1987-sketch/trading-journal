@@ -1,5 +1,5 @@
 {
- "updated": "2026/12/26 10:50",
+ "updated": "2026/12/27 00:42",
  "events": [
   {
    "d": "2026-08-27",
@@ -39016,6 +39016,16 @@
    "fs": "2026-11-29"
   },
   {
+   "d": "2028-01-31",
+   "c": "mkt",
+   "t": "美股庫藏股靜默期大致結束（財報高峰過後）",
+   "st": "e",
+   "u": "https://www.cnbc.com/2018/10/12/companies-buying-their-own-shares-could-fuel-the-next-market-rally.html",
+   "n": "多數大型公司已公布財報，庫藏股買盤陸續恢復；實際依各公司規定。（市場慣例、非法規強制；說明來自財經媒體報導）",
+   "a": 1,
+   "fs": "2026-12-27"
+  },
+  {
    "d": "2026-01-22",
    "c": "tech",
    "t": "AAAI 2026（AAAI 人工智慧會議）",
@@ -39068,18 +39078,6 @@
    "fs": "2026-11-15"
   },
   {
-   "d": "2026-06-02",
-   "c": "tech",
-   "t": "ICRA 2026（IEEE 機器人與自動化國際會議）",
-   "st": "o",
-   "a": 1,
-   "u": "https://2026.ieee-icra.org/",
-   "n": "學術會議日期取自開源資料庫 ccf-deadlines（社群維護，第二手資料），官方日期請以會議官網為準",
-   "e": "2026-06-04",
-   "pl": "Vienna, Austria",
-   "fs": "2026-11-15"
-  },
-  {
    "d": "2026-06-05",
    "c": "tech",
    "t": "CVPR 2026（電腦視覺與圖形辨識會議）",
@@ -39089,32 +39087,6 @@
    "n": "學術會議日期取自開源資料庫 ccf-deadlines（社群維護，第二手資料），官方日期請以會議官網為準",
    "e": "2026-06-07",
    "pl": "Denver, Colorado, United States (Hybrid)",
-   "fs": "2026-11-15"
-  },
-  {
-   "d": "2026-06-29",
-   "c": "tech",
-   "t": "ISCA 2026（國際電腦架構研討會）",
-   "st": "o",
-   "a": 1,
-   "u": "https://iscaconf.org/isca2026/",
-   "n": "學術會議日期取自開源資料庫 ccf-deadlines（社群維護，第二手資料），官方日期請以會議官網為準",
-   "e": "2026-07-01",
-   "pl": "Raleigh, USA",
-   "mn": 1,
-   "fs": "2026-11-15"
-  },
-  {
-   "d": "2026-07-05",
-   "c": "tech",
-   "t": "ACL 2026（計算語言學學會年會）",
-   "st": "o",
-   "a": 1,
-   "u": "https://2026.aclweb.org/",
-   "n": "學術會議日期取自開源資料庫 ccf-deadlines（社群維護，第二手資料），官方日期請以會議官網為準",
-   "e": "2026-07-07",
-   "pl": "San Diego, California, United States (Hybrid)",
-   "mn": 1,
    "fs": "2026-11-15"
   },
   {
@@ -39140,18 +39112,6 @@
    "e": "2026-07-17",
    "pl": "Sydney, Australia",
    "mn": 1,
-   "fs": "2026-11-15"
-  },
-  {
-   "d": "2026-07-26",
-   "c": "tech",
-   "t": "DAC 2026（設計自動化會議）",
-   "st": "o",
-   "a": 1,
-   "u": "https://dac.com/2026/call-for-contributions",
-   "n": "學術會議日期取自開源資料庫 ccf-deadlines（社群維護，第二手資料），官方日期請以會議官網為準",
-   "e": "2026-07-29",
-   "pl": "Long Beach, CA",
    "fs": "2026-11-15"
   },
   {
@@ -39193,32 +39153,6 @@
    "fs": "2026-11-15"
   },
   {
-   "d": "2026-09-27",
-   "c": "tech",
-   "t": "IROS 2026（IEEE／RSJ 智慧型機器人與系統國際會議）",
-   "st": "o",
-   "a": 1,
-   "u": "https://2026.ieee-iros.org/",
-   "n": "學術會議日期取自開源資料庫 ccf-deadlines（社群維護，第二手資料），官方日期請以會議官網為準",
-   "e": "2026-10-01",
-   "pl": "Pittsburgh, PA, USA",
-   "mn": 1,
-   "fs": "2026-11-15"
-  },
-  {
-   "d": "2026-10-25",
-   "c": "tech",
-   "t": "EMNLP 2026（自然語言處理經驗方法會議）",
-   "st": "o",
-   "a": 1,
-   "u": "https://2026.emnlp.org/",
-   "n": "學術會議日期取自開源資料庫 ccf-deadlines（社群維護，第二手資料），官方日期請以會議官網為準",
-   "e": "2026-10-27",
-   "pl": "Budapest, Hungary (Hybrid)",
-   "mn": 1,
-   "fs": "2026-11-15"
-  },
-  {
    "d": "2026-11-02",
    "c": "tech",
    "t": "MICRO 2026（國際微架構研討會）",
@@ -39242,18 +39176,6 @@
    "e": "2026-11-12",
    "pl": "San Jose, California, USA",
    "mn": 1,
-   "fs": "2026-11-15"
-  },
-  {
-   "d": "2026-12-08",
-   "c": "tech",
-   "t": "NeurIPS 2026（神經資訊處理系統大會）",
-   "st": "o",
-   "a": 1,
-   "u": "https://neurips.cc/Conferences/2026",
-   "n": "學術會議日期取自開源資料庫 ccf-deadlines（社群維護，第二手資料），官方日期請以會議官網為準",
-   "e": "2026-12-11",
-   "pl": "Sydney, Australia; Atlanta, USA; Paris, France",
    "fs": "2026-11-15"
   },
   {
@@ -39309,31 +39231,6 @@
    "fs": "2026-11-15"
   },
   {
-   "d": "2027-05-24",
-   "c": "tech",
-   "t": "ICRA 2027（IEEE 機器人與自動化國際會議）",
-   "st": "o",
-   "a": 1,
-   "u": "https://2027.ieee-icra.org/",
-   "n": "學術會議日期取自開源資料庫 ccf-deadlines（社群維護，第二手資料），官方日期請以會議官網為準",
-   "e": "2027-05-28",
-   "pl": "Seoul, Republic of Korea",
-   "fs": "2026-11-15"
-  },
-  {
-   "d": "2027-06-05",
-   "c": "tech",
-   "t": "ISCA 2027（國際電腦架構研討會）",
-   "st": "o",
-   "a": 1,
-   "u": "https://iscaconf.org/isca2027/",
-   "n": "學術會議日期取自開源資料庫 ccf-deadlines（社群維護，第二手資料），官方日期請以會議官網為準",
-   "e": "2027-06-09",
-   "pl": "Atlanta, Georgia, USA",
-   "mn": 1,
-   "fs": "2026-11-15"
-  },
-  {
    "d": "2027-06-22",
    "c": "tech",
    "t": "CVPR 2027（電腦視覺與圖形辨識會議）",
@@ -39363,18 +39260,6 @@
    "fs": "2026-11-15"
   },
   {
-   "d": "2027-07-11",
-   "c": "tech",
-   "t": "DAC 2027（設計自動化會議）",
-   "st": "o",
-   "a": 1,
-   "u": "https://dac.com/2027/authors/call-for-contributions",
-   "n": "學術會議日期取自開源資料庫 ccf-deadlines（社群維護，第二手資料），官方日期請以會議官網為準",
-   "e": "2027-07-14",
-   "pl": "San Jose, CA",
-   "fs": "2026-11-15"
-  },
-  {
    "d": "2027-08-02",
    "c": "tech",
    "t": "ICML 2027（國際機器學習大會）",
@@ -39400,55 +39285,92 @@
    "fs": "2026-11-15"
   },
   {
-   "d": "2027-08-20",
+   "d": "2026-06-02",
    "c": "tech",
-   "t": "ACL 2027（計算語言學學會年會）",
+   "t": "ICRA 2026（IEEE 機器人與自動化國際會議）",
    "st": "o",
    "a": 1,
-   "u": "https://2027.aclweb.org/",
+   "u": "https://2026.ieee-icra.org/",
    "n": "學術會議日期取自開源資料庫 ccf-deadlines（社群維護，第二手資料），官方日期請以會議官網為準",
-   "e": "2027-08-22",
-   "pl": "Kyoto, Japan",
+   "e": "2026-06-04",
+   "pl": "Vienna, Austria",
+   "fs": "2026-11-15"
+  },
+  {
+   "d": "2026-06-29",
+   "c": "tech",
+   "t": "ISCA 2026（國際電腦架構研討會）",
+   "st": "o",
+   "a": 1,
+   "u": "https://iscaconf.org/isca2026/",
+   "n": "學術會議日期取自開源資料庫 ccf-deadlines（社群維護，第二手資料），官方日期請以會議官網為準",
+   "e": "2026-07-01",
+   "pl": "Raleigh, USA",
    "mn": 1,
    "fs": "2026-11-15"
   },
   {
-   "d": "2027-09-27",
+   "d": "2026-07-05",
    "c": "tech",
-   "t": "IROS 2027（IEEE／RSJ 智慧型機器人與系統國際會議）",
+   "t": "ACL 2026（計算語言學學會年會）",
    "st": "o",
    "a": 1,
-   "u": "https://2027.ieee-iros.org/",
+   "u": "https://2026.aclweb.org/",
    "n": "學術會議日期取自開源資料庫 ccf-deadlines（社群維護，第二手資料），官方日期請以會議官網為準",
-   "e": "2027-10-01",
-   "pl": "Florence, Italy",
+   "e": "2026-07-07",
+   "pl": "San Diego, California, United States (Hybrid)",
    "mn": 1,
    "fs": "2026-11-15"
   },
   {
-   "d": "2027-10-05",
+   "d": "2026-07-26",
    "c": "tech",
-   "t": "ICCV 2027（國際電腦視覺大會）",
+   "t": "DAC 2026（設計自動化會議）",
    "st": "o",
    "a": 1,
-   "u": "https://iccv.thecvf.com/Conferences/2027",
+   "u": "https://dac.com/2026/call-for-contributions",
    "n": "學術會議日期取自開源資料庫 ccf-deadlines（社群維護，第二手資料），官方日期請以會議官網為準",
-   "e": "2027-10-07",
-   "pl": "Hong Kong, China",
+   "e": "2026-07-29",
+   "pl": "Long Beach, CA",
+   "fs": "2026-11-15"
+  },
+  {
+   "d": "2026-09-27",
+   "c": "tech",
+   "t": "IROS 2026（IEEE／RSJ 智慧型機器人與系統國際會議）",
+   "st": "o",
+   "a": 1,
+   "u": "https://2026.ieee-iros.org/",
+   "n": "學術會議日期取自開源資料庫 ccf-deadlines（社群維護，第二手資料），官方日期請以會議官網為準",
+   "e": "2026-10-01",
+   "pl": "Pittsburgh, PA, USA",
    "mn": 1,
    "fs": "2026-11-15"
   },
   {
-   "d": "2027-11-14",
+   "d": "2026-10-25",
    "c": "tech",
-   "t": "SC 2027（超級電腦大會）",
+   "t": "EMNLP 2026（自然語言處理經驗方法會議）",
    "st": "o",
    "a": 1,
-   "u": "https://sc27.supercomputing.org/",
+   "u": "https://2026.emnlp.org/",
    "n": "學術會議日期取自開源資料庫 ccf-deadlines（社群維護，第二手資料），官方日期請以會議官網為準",
-   "e": "2027-11-19",
-   "pl": "Denver, Colorado, USA",
-   "fs": "2026-12-03"
+   "e": "2026-10-27",
+   "pl": "Budapest, Hungary (Hybrid)",
+   "mn": 1,
+   "fs": "2026-11-15"
+  },
+  {
+   "d": "2026-12-08",
+   "c": "tech",
+   "t": "NeurIPS 2026（神經資訊處理系統大會）",
+   "st": "o",
+   "a": 1,
+   "u": "https://neurips.cc/Conferences/2026",
+   "n": "學術會議日期取自開源資料庫 ccf-deadlines（社群維護，第二手資料），官方日期請以會議官網為準",
+   "e": "2026-12-11",
+   "pl": "Sydney, Australia; Atlanta, USA; Paris, France",
+   "fs": "2026-11-15"
   },
   {
    "d": "2027-01-06",
@@ -45302,6 +45224,90 @@
    "n": "來源：Yahoo Finance 財報日曆（自動抓取）；多數為依歷史規律推估的日期，公司公告後會改為官方",
    "mn": 1,
    "fs": "2026-12-26"
+  },
+  {
+   "d": "2027-03-11",
+   "c": "us",
+   "t": "Adobe Inc.（ADBE）財報",
+   "tm": "美股盤後公布",
+   "st": "e",
+   "u": "https://finance.yahoo.com/calendar/earnings?symbol=ADBE",
+   "a": 1,
+   "n": "來源：Yahoo Finance 財報日曆（自動抓取）；多數為依歷史規律推估的日期，公司公告後會改為官方",
+   "mn": 1,
+   "fs": "2026-12-27"
+  },
+  {
+   "d": "2027-03-11",
+   "c": "us",
+   "t": "Ciena（CIEN）財報",
+   "tm": "美股盤前公布",
+   "st": "e",
+   "u": "https://finance.yahoo.com/calendar/earnings?symbol=CIEN",
+   "a": 1,
+   "n": "來源：Yahoo Finance 財報日曆（自動抓取）；多數為依歷史規律推估的日期，公司公告後會改為官方",
+   "mn": 1,
+   "fs": "2026-12-27"
+  },
+  {
+   "d": "2027-03-11",
+   "c": "us",
+   "t": "Cooper Companies (The)（COO）財報",
+   "tm": "美股盤後公布",
+   "st": "e",
+   "u": "https://finance.yahoo.com/calendar/earnings?symbol=COO",
+   "a": 1,
+   "n": "來源：Yahoo Finance 財報日曆（自動抓取）；多數為依歷史規律推估的日期，公司公告後會改為官方",
+   "mn": 1,
+   "fs": "2026-12-27"
+  },
+  {
+   "d": "2027-03-11",
+   "c": "us",
+   "t": "Dollar General（DG）財報",
+   "tm": "美股盤前公布",
+   "st": "e",
+   "u": "https://finance.yahoo.com/calendar/earnings?symbol=DG",
+   "a": 1,
+   "n": "來源：Yahoo Finance 財報日曆（自動抓取）；多數為依歷史規律推估的日期，公司公告後會改為官方",
+   "mn": 1,
+   "fs": "2026-12-27"
+  },
+  {
+   "d": "2027-03-11",
+   "c": "us",
+   "t": "Lennar（LEN）財報",
+   "tm": "美股盤後公布",
+   "st": "e",
+   "u": "https://finance.yahoo.com/calendar/earnings?symbol=LEN",
+   "a": 1,
+   "n": "來源：Yahoo Finance 財報日曆（自動抓取）；多數為依歷史規律推估的日期，公司公告後會改為官方",
+   "mn": 1,
+   "fs": "2026-12-27"
+  },
+  {
+   "d": "2027-03-11",
+   "c": "us",
+   "t": "Oracle Corporation（ORCL）財報",
+   "tm": "美股盤後公布",
+   "st": "e",
+   "u": "https://finance.yahoo.com/calendar/earnings?symbol=ORCL",
+   "a": 1,
+   "n": "來源：Yahoo Finance 財報日曆（自動抓取）；多數為依歷史規律推估的日期，公司公告後會改為官方",
+   "mn": 1,
+   "fs": "2026-12-27"
+  },
+  {
+   "d": "2027-03-11",
+   "c": "us",
+   "t": "Ulta Beauty（ULTA）財報",
+   "tm": "美股盤後公布",
+   "st": "e",
+   "u": "https://finance.yahoo.com/calendar/earnings?symbol=ULTA",
+   "a": 1,
+   "n": "來源：Yahoo Finance 財報日曆（自動抓取）；多數為依歷史規律推估的日期，公司公告後會改為官方",
+   "mn": 1,
+   "fs": "2026-12-27"
   },
   {
    "d": "2026-12-22",
