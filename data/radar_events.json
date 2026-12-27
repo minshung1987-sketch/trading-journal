@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "note": "Google 新聞標題粗篩，只是候選，確認過才加入行事曆",
  "items": [
   {
@@ -7,6 +7,27 @@
    "title": "[芝加哥聯儲官網] t Presidents 2027 Wisconsin Bankers Association Midwest Economic Forecast Forum January 13, 2027 Austan Goolsbee, president and CEO of the Chicago Fed, will participate virtually in a moderated Q&A at the Wisconsin Banke",
    "link": "https://www.chicagofed.org/utilities/about-us/office-of-the-president/office-of-the-president-speaking#202701130",
    "first_seen": "2026-12-22"
+  },
+  {
+   "title": "斯洛伐克總理傳赴莫斯科會晤普丁 反對黨痛批未獲授權 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQVzQxTnM2UEM5VWxRcnpMdV9qcjNGS21lMEk0a2hoZ3FfOE4tM0k2cGRScmY3QndZZE0xQ1JURGx0c0JjZ1hzY3hLQUNjZk8tSEtXekpXOG84VG1ZQXVDeQ?oc=5",
+   "d": "2026-12-27",
+   "first_seen": "2026-12-28",
+   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
+  },
+  {
+   "title": "中国外长王毅明日访朝…美中峰会前访问引关注 - 朝鮮日報中文版",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQenMyYjhlNGJuTjRNZFp4NHdDS29kcGVvYXB2b3RiSUNTOTVPei0yRFhtdG4wZmhYUWZCeDJCNGtlOTJ5VU9PbmkweldLSDhkNlAza0dyRkUxZFkzMTlQVGxVZHNlTEYxLUVBUE00Unp3Y0s3TFlhaHhRdTRGbUNRRDFtQzBodWt1c1htdzZB?oc=5",
+   "d": "2026-12-27",
+   "first_seen": "2026-12-28",
+   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
+  },
+  {
+   "title": "下周重磅日程：美联储纪要、中国PMI、特朗普签署芯片法案的最后期限 - 搜狐网",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOV9qRVZiS1dDMURYSWJmTEY4U3JTd3JMS09HSHNrcEdXMk5WV0ZSR3JtRVpNTFhvaUg1bUJQSnB4eENyMXNUYUFuYVdoYk5lS2d0UWZFdmlhQVlubTBHQ3RrODJnV282WHhIT2I4VlpwNmVueU5IYnpLS24wcFhicUVwZnJrRWdU?oc=5",
+   "d": "2026-12-27",
+   "first_seen": "2026-12-28",
+   "q": "下周重磅日程"
   },
   {
    "title": "一週展望：美聯儲紀要聚焦加息分歧，俄烏停火窗口迎考驗！跨年周 - 群益期貨",
@@ -21,6 +42,13 @@
    "d": "2026-12-27",
    "first_seen": "2026-12-27",
    "q": "Xi Jinping OR Putin OR Zelensky to meet "
+  },
+  {
+   "title": "UN set for vote on Darfur force - Islam web - English - إسلام ويب",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0UjRNUk5RZXlBdGFyQk1tVkh4LTJHdDRXS0ZjLTAwSXRoejB0dlJudnRGTmpLSmE1VGZPb0VvYjB1Sk5HcldpZTZvcVFLaUxabkp2cmdnZlhNVXlsZ3Vod3VfaGxvdjZHcDVTQTY1UnI1dTQtN1I0aXg1VFB2dDA?oc=5",
+   "d": "2026-12-27",
+   "first_seen": "2026-12-28",
+   "q": "peace talks OR trade talks OR ceasefire "
   },
   {
    "title": "Tinubu Departs For US Wednesday To Attend G20 Summit - LEADERSHIP Newspapers",
@@ -48,6 +76,13 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBONC1veVV1dFJoSVJZT2ZtZktnRHFTeDFHa1ZjclNFelk4d1ROY3c0bDREaTRVMUtHbXZLVm43OXB6eFJmcDhxTDVzcmNFY1dFQWxQSC1HTzN4VFFFY1lhc1JicllwdWVpYnRwZndnXzNWa2l4MG14VG1xUEkwS0XSAWJBVV95cUxQY3JQbWJIdVVpMDNmQXdrT3Z4UjZLTXZ0Uk5oTTZMS2R6OW5Ya3VZVndnTUt1OEVaMmFhck90QVhXQmVoaE85OGQ0MDhlajRwR05RWk5oajF5cEZlV2xUTGxEUQ?oc=5",
    "d": "2026-12-26",
    "first_seen": "2026-12-26",
+   "q": "一週展望 美聯儲"
+  },
+  {
+   "title": "美股點燃耶誕行情 但半導體股走跌 下周關注 Fed 會議紀錄 - 經濟日報",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE10WElpVmV1TE1KQ0I1eHh5TEU5Q1FreXQtMktzeUgxU2lURkh3MFk2VjRhYVQtcDVCeWRXSTBhRTVaaWQ0ZlpGOXVTTEQyLU1CTkxaRGFoajREWDlH0gFiQVVfeXFMUGNyUG1iSHVVaTAzZkF3a092eFI2S012dFJOaE02TEtkejluWGt1WVZ3Z01LdThFWjJhYXJPdEFYV0JlaGhPOThkNDA4ZWo0cEdOUVpOaGoxeXBGZVdsVExsRFE?oc=5",
+   "d": "2026-12-26",
+   "first_seen": "2026-12-28",
    "q": "一週展望 美聯儲"
   },
   {
@@ -2762,41 +2797,6 @@
   {
    "title": "特朗普：“明年某个时候”将与金正恩会晤 - 诗华日报",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB3VmN3VWNYRTNpMVFpano0dUZJNlh3UXBzdzVtYzRyUTBNdWlFZU92cWtSZmNpcmtXRmU4UzJETnJadlZfZlJzU04tSzYydw?oc=5",
-   "d": "2026-12-19",
-   "first_seen": "2026-12-19",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "特朗普透露了他与朝鲜领导人金正恩会晤的时间。 - Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcDVxQjhHYXVBekE2RFZGRE54cTdPRWx4WmZvUzlvTzJWbDBobDNaY0h0THg5VGRyVmlUSW83dnlfb1FGMHdTOTBCNEFwVUI2bnl6Zm81NXNUN3JyMnJtZFZYazU5ajhMSWZXaGVIbXhQd0kxY0JRZnR0ZUV5QnF1dklOQ0RYeGM2Y0E4bmhwV0taRVBEVEVB?oc=5",
-   "d": "2026-12-19",
-   "first_seen": "2026-12-19",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "特朗普警告削减驻韩美军：将驻军规模作为对韩贸易谈判筹码，称2027将与金正恩会晤 - DW.com",
-   "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQcUpGSXdxNkV4dEV0bXBTVnpuUUNyOGhyM2ZlTi1JOUVZdlJoeF84TjlzLWtXMkRVNWMxUFJUZGZVRHl4OV9oZTRNYVhab2NJOGl6NF9UaHh4TzlKUUd2aXZVMXZhUVhCcURMVi15SU5nYWdweU9sMjVONUFFZUxnbkRucWhLSnN3ZFZiTE5kZ1pJQm92bWhBVVBlTWltY2ExSFdXRDJYOG9tbWg5bUlBU3hBZTVmWUp4dGM0VDNRMF83OVNpTzYyakV3NTRHVzVHSURnYlRIWk9ZOWt1MUhibWxVZ0NJN3lDVUtqUkNqVTEzR2o4dG5YVUNJRXpCc2s1a3AzR1hMWmdReUdZcWZlcExSZnJyYlUtdVlnczh0Y3phVGotSmdEV0pRSm5EWVcwX0dB0gGzAkFVX3lxTE4weWNpREJoZmgtai1CN0ZSNFZCeFhoVWNERmF3ZzBFZkRyQno5R3hqYkJxREdLNl95TDBnT1VwMTM1LThiN0tPQmFZOHVMZ3lkeDJPWTFtTFh0NTRsYzRVaVk4TlVqaGVZYllhQTMzMnJXS2VVdno3OG5oWUozZ05BbGdlRDJXa2hYUWlEaHdkZ2hkdWphbk5FUjRvcFUtUVd5X1I2NGhCcGl0WWRuQVZSZVZMaUQtUzJrRGNTTjJ3ajlORTd6M1J5b2pDeGEtLXdSYWpobHZnNkFpUXo5cXBaUlZFcktJNmE1Y2kxS1o1MlFfWWxNYXh5ZXUtbHFNWHZ3b054bm9IQldUbk1PV0Q0QWd1RVc4ZmN1bXVaTUJBazJuY3FoS1VaWk5qMV9YSl9jR0k?oc=5",
-   "d": "2026-12-19",
-   "first_seen": "2026-12-19",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "特朗普称驻韩美军规模可作筹码 盼2027年会晤金正恩 - 茉莉花新闻网",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9IczRuVUdGT1VhWlhuSzZleTZuc3owV0xNYlZNUnd2QlhxSk9YRWFmLWNRR1ZnRnljZXpHXzRTMVQ0QXBKN2c?oc=5",
-   "d": "2026-12-19",
-   "first_seen": "2026-12-19",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "特朗普称与金正恩的会晤或将于\"明年某个时候\"举行 - TRT中文",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1qR01HeVktdDhsbm1nM05PSXVobldsMEd2X3AyVmVEQzI5bEpUdHQyc1ZNTHRjWUI0U1E1alpfV1VoUFNHQ2RGbFhkeURqWF9iVnRIZ0pLdnpEb0hV?oc=5",
-   "d": "2026-12-19",
-   "first_seen": "2026-12-19",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "特朗普称“明年某个时候”会晤金正恩 再向韩警告撤走美军 - 国际 - 即时国际 - Sin Chew",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oZnRINFdlWjBXRklZbThtV1VfM2ZvU09rbDYtc2o1OHZpc1psUEJ5UExTVkR5RjdSN1c3NllycEsweVF1RnFhbjlPOFJVbFBRQUNsMEk3UTl6OS14dVk1ckczMm0xR2EtejVmVGp5dw?oc=5",
    "d": "2026-12-19",
    "first_seen": "2026-12-19",
    "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"

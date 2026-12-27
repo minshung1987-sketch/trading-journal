@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "note": "公司官方部落格 RSS 的標題粗篩，只是候選，確認過才加入行事曆",
  "items": [
+  {
+   "src": "Google DeepMind",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "d": "2026-12-27",
+   "first_seen": "2026-12-28"
+  },
   {
    "src": "OpenAI",
    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -434,13 +441,6 @@
    "title": "Gemini 4 Carbon: Our next frontier model",
    "link": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
    "d": "2026-10-29",
-   "first_seen": "2026-11-15"
-  },
-  {
-   "src": "Google DeepMind",
-   "title": "Genie 4: A new generation of world simulation",
-   "link": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
-   "d": "2026-10-28",
    "first_seen": "2026-11-15"
   }
  ]
