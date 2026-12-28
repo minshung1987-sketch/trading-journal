@@ -1,5 +1,5 @@
 {
- "updated": "2026/12/28 07:51",
+ "updated": "2026/12/28 10:44",
  "events": [
   {
    "d": "2026-08-27",
@@ -39563,17 +39563,6 @@
   {
    "d": "2027-01-14",
    "c": "us",
-   "t": "JPMorgan Chase（JPM）財報",
-   "tm": "美股盤前公布",
-   "st": "e",
-   "u": "https://finance.yahoo.com/calendar/earnings?symbol=JPM",
-   "a": 1,
-   "n": "來源：Yahoo Finance 財報日曆（自動抓取）；多數為依歷史規律推估的日期，公司公告後會改為官方；道瓊成分股",
-   "fs": "2026-12-22"
-  },
-  {
-   "d": "2027-01-14",
-   "c": "us",
    "t": "Morgan Stanley（MS）財報",
    "tm": "美股盤前公布",
    "st": "e",
@@ -39890,18 +39879,6 @@
    "tm": "美股盤前公布",
    "st": "e",
    "u": "https://finance.yahoo.com/calendar/earnings?symbol=MKC",
-   "a": 1,
-   "n": "來源：Yahoo Finance 財報日曆（自動抓取）；多數為依歷史規律推估的日期，公司公告後會改為官方",
-   "mn": 1,
-   "fs": "2026-12-22"
-  },
-  {
-   "d": "2027-01-21",
-   "c": "us",
-   "t": "Netflix（NFLX）財報",
-   "tm": "美股盤後公布",
-   "st": "e",
-   "u": "https://finance.yahoo.com/calendar/earnings?symbol=NFLX",
    "a": 1,
    "n": "來源：Yahoo Finance 財報日曆（自動抓取）；多數為依歷史規律推估的日期，公司公告後會改為官方",
    "mn": 1,
