@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "note": "Google 新聞標題粗篩，只是候選，確認過才加入行事曆",
  "items": [
   {
@@ -9,6 +9,20 @@
    "first_seen": "2026-12-22"
   },
   {
+   "title": "斯洛伐克總理赴莫斯科會晤普丁 提議俄烏應增加停火次數 | 民視新聞網 - LINE TODAY",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WTHhKdVZqaGViZl9mMkUzTThPUk5ydVlEV0FDbl9OeURENW95THJaX1JLUUs3THVHajBfMHJZbUpfbTA0WC1ITzk1NUdWQzJjOWg4aHhR?oc=5",
+   "d": "2026-12-29",
+   "first_seen": "2026-12-29",
+   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
+  },
+  {
+   "title": "Top Democrat Says Rubio Will Be Called in to Testify Before Congress on Cuba Strikes - NOTUS",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBoUjdCV0Z3LXNJeUluNlluMzRHR3N3dzlnc0xlYmhfM2Vta21nNV9DeVc4RWFpTjVnS1ZTMGxxZHhyTm02RFRPMkdvVkk5RDBnaC1ScnR4M1pzSVNGTFE1SHp2cTlnRUJfcUlmWUc0Y1FGSG82MVplZw?oc=5",
+   "d": "2026-12-29",
+   "first_seen": "2026-12-29",
+   "q": "Warsh OR Bessent OR Lutnick OR Greer to "
+  },
+  {
    "title": "走過2026｜一年四度習特會 APEC峰會促成中美俄元首聚頭 關稅戰緩和惟分歧未解 - i-CABLE",
    "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPVTlxVHAyajV3WnBOMDM5M0w5Zkc2ZXAzcUYzVXFiRk9LbFFuWTFOeEoyWksxWFVHdUN1RnpZaE84SmU5R3oydTdpTllhcHFrUXNUZXRuT1AzMFNfMjg2SHlsdzBHajAteEpMWkZjWVJzMmNLbU1UZUJnanRPMzZMUURIVjVmMWlxQ19hZGMwNS1HLUZ1MzI1ODEySldMTXUzTkE4aHNMdUt2VXh4NHMybzBlZjJFam51ckxUWVBxN0xGREdSY21LeFkwU2duZ3RtdHBPNDdtYVZtcVR3TUw5ZlZVUjk2c3R1Y3hRdFhaUFZhdnZyZzZ4eE9rcXVyTUVRVW1zcFV5WEtldHR4N1BHOERVQllZdE5UbmhMT0NETmlybGdMUHRzM2VvTDBiVUE4d1VLWUJFQklKX0VaanBDTUZfV1FvR1RwWEYwMnowSk1iUmgzRE5WQ1dvN2poRmdFVW1TMnl2ckU?oc=5",
    "d": "2026-12-28",
@@ -16,11 +30,25 @@
    "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
   },
   {
+   "title": "美軍空襲古巴 川普預告將於海湖莊園發表全國演說 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41eTNhUEZMYldGQWRxdGR0ajdQQmxUVFl2cDhfMVgzaXM2V09SRDNMYW5mb1RpMzBwX05Kc016cXdnYnBOLW5Rci1iTzZnd1lWdnB0bWxYUnJoYldHZFowSw?oc=5",
+   "d": "2026-12-28",
+   "first_seen": "2026-12-29",
+   "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
+  },
+  {
    "title": "緬甸領導人結束中國行程轉訪香港 將會晤特首John Lee | 民視新聞網 - LINE TODAY",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4SXEwVEpCcHNZNkhWY2hncHZMcy1QTnFNZG5XRExqcXhid3Z0NTRjdWE5ZEtNSG9aN2RiNnRZa1FIcU91Q1JxRm5hT1dDT0gzWVE3UGJ3?oc=5",
    "d": "2026-12-28",
    "first_seen": "2026-12-28",
    "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
+  },
+  {
+   "title": "白銀價格預測：在美聯儲預計於2027年初採取偏鷹派政策的情況下，白銀/美元跌至接近41.70美元 - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPQ1pIU2ZnU0Uta1Rza3A4dmVnSGVfRV83aTRTMUl5aF96c2Nyc0tIYmxObkNESUt2XzVDaHdnd1BnR3BpSU9LMldOUUVVNTdKaG9ZZG9OaU1OSEZNTzdOQjZsM0RhT3dlMkEzanpES0VfVjV6cnl0cnRpUXhUQUVLNVgzeGY0bzZWcnI1TkV4T0FvUWsyYWxaWlo0N1h4OEZsQ0drWlN0UDRxUnhDVDR3Rm8yUTJyemRfaXJNSjNleUx6NW1kRW5BRzRpR0w1NmZrcVR6OTZZT1pZSlo4eTJoWXFmUjFWWGl3dUY2elBfTnMxMGgycUNrcnItdll1eGxTUTFNbzNfWE8?oc=5",
+   "d": "2026-12-28",
+   "first_seen": "2026-12-29",
+   "q": "一週展望 美聯儲"
   },
   {
    "title": "特朗普無行使否決權 《出口管制現代法案》將於明年元旦自動生效 - TVB",
@@ -72,6 +100,13 @@
    "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
   },
   {
+   "title": "《耶路撒冷邮报》：美国寻求在1 月举行以色列与叙利亚会晤 - UA.NEWS",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOURMaEZ2NzNvRVdIc3JncjZiRTVfeThDam9ibC1ScGl1Qjc0TnYwT3lmU3FLRXRqRlI1S1pZLWd5WEhMVFhUQ2F6RDZZRnlmSnhFeGZYaEFsWGFQdnVvdi1lOGNEMHB4M1UtLWgwQ2ZXN3BPbHFFdmVsZjVmRWF2U1RBbXg2amcxal9Nc2NhUW9OeVh1UnR4ZFQwR0JqcU1yRnRvMkh5cTlpSFE?oc=5",
+   "d": "2026-12-28",
+   "first_seen": "2026-12-29",
+   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
+  },
+  {
    "title": "Vance, Bessent urged Iran to hold direct talks ‘within days’: Report - Yeni Safak English",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVmRSaVpydmxCNDVjYVFMUXV1amV4SG1kRDhkbWJ6UWRkOTVBZ1FYZEYyZkFhcTlZSUd3STI4TXJSMU9HaEpVNU9QSkFYOHlMQzh5M3JteXY2ME9OWDRhSXRmTlB0eEt6cFlLUU5QOW1fTlY4Wm9wekRLYkdfY2hlU1U1QzFnTUF3OE93aXI4SlpPcnVuOWZwTnZpa1RQcUtYb0FRX3l3?oc=5",
    "d": "2026-12-28",
@@ -83,6 +118,13 @@
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMb2MtSUtCdUN1MV84NGcwZ1dHT3BMZkI1VkczeWNkbWdPbksybG5iM29NbW5lZnlya0c1N2VqdkZMUDYyTE5DNHRjc1lIM0tKTDBJOUtON3VjZ0kxZHFCeDdmZmlrVF83VkZtOEUtNzZNUzVRcHc?oc=5",
    "d": "2026-12-28",
    "first_seen": "2026-12-28",
+   "q": "Trump will travel OR visit OR meet OR at"
+  },
+  {
+   "title": "Trump says will meet Modi - New Age BD",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMVh3NTY1cVZFakJwWWp3elZrcl9EakVuN3E5VDNUUmFKSEc2N05iNnJRejYxTGMydnZlOG9WQ2xodkNHS0JYSy11eWJKZFFvTF9qRFV6YmNMT0pRQ3JpVDdBSmxoY2lsOTVXT05vNzRsbFN5WVJqRWI4QW01QkhuOVI3V1ZxZENBcWY2RU1fT05jX0Zzc0E?oc=5",
+   "d": "2026-12-28",
+   "first_seen": "2026-12-29",
    "q": "Trump will travel OR visit OR meet OR at"
   },
   {
@@ -100,6 +142,13 @@
    "q": "Trump to deliver speech OR address OR ke"
   },
   {
+   "title": "Trump announces U.S. military strikes against Cuba, expected to deliver remarks Monday - KBSI Fox 23 Cape Girardeau News | Paducah News",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN3c0VFNEOThnZDVyV1ZkMUduS2ktQngzYXBJdkZqWURFS0F0VGVlZF9zRnNfTFZwMTBOQktRRnB4c203Sl9jWXFOR09TbjdqYjVVSThTV0ZHUFlCbDh4Q0RUYm50aGJ0NjZ3dGF5MlRPYTNwYlJkaTU4cjA0Q2lYekNDMnY1U0YwRXFjZE1TT3FZRlJxV2F3eUU5clBFclJ1ajE5WURKdGxnUVhkSFR0VlRydw?oc=5",
+   "d": "2026-12-28",
+   "first_seen": "2026-12-29",
+   "q": "Trump to deliver speech OR address OR ke"
+  },
+  {
    "title": "Trump Declines to Sign Advanced Semiconductor Export Control Bill Targeting China, but Allows It to Become Law Without Signature - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QVENTWG14enpRMURXbDJqVlVnekhEY1BNVHRUTUdLVnVlRDA3UWVzenNtMlhnUENQNE1uS1RqVnEybXpqa2VNRkNFUXZ1bjZKTGpTMkpkZ1k2eGJ3cFUtOXFhVW56MVFrckoxQTRfSEhsMkpsNFE?oc=5",
    "d": "2026-12-28",
@@ -114,11 +163,25 @@
    "q": "Trump groundbreaking OR ceremony OR fact"
   },
   {
+   "title": "NVIDIA and SK hynix shares fall after Trump declines to sign chip export bill - Mugglehead Investment Magazine",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZlRtek1heTFhek5jb1BCUFN3cWpTTTRIN2EwcjJTRVVJbllSRTJETzM3NFZQVm1aLXhzNVVRMi1XMElsRHpISmpHQ0J4dl9uZWhqYXg0dGltQVdCeHNSMGQ0aWhkMTRUa1BnQlEtMnFyN1V2aGxKMHlXX2xfRzRtdEtQRk5GUVk?oc=5",
+   "d": "2026-12-28",
+   "first_seen": "2026-12-29",
+   "q": "Trump groundbreaking OR ceremony OR fact"
+  },
+  {
    "title": "JD Vance, Scott Bessent Secretly Urged Iran to Hold Direct Talks With US as Trump Weighed Next Move In War: Report - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd1NjM1lQYVRicXRtdDQtMFlULTRkNVRjVWF0blY3REtIQktWanJJblZLaVI3QVpyUGRvRXh6eFYzUjVQQVhVeDQ0OXBBbHc3ZDJ0N0QwXy1QLWNxdVBKSS1qTlFsckxKZDdkUlhFUEFqbEhwbUxSWEdwc1JvdHVlV21EVEJqcFdM?oc=5",
    "d": "2026-12-28",
    "first_seen": "2026-12-28",
    "q": "Trump to deliver speech OR address OR ke"
+  },
+  {
+   "title": "FM Lim to hold 1st meeting with US Ambassador Steel to discuss bilateral ties - The Korea Herald",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQV0Z0MzZ2TlE5Q1czMDl5WVUtNXhEV19fMWV0cXFlVFlKdVlRa2FOd1VwVDJIWFpQdC1XanFad3o1NmRNU3oxbVRyX1RBTlJiZDBNRUR6UQ?oc=5",
+   "d": "2026-12-28",
+   "first_seen": "2026-12-29",
+   "q": "Trump will travel OR visit OR meet OR at"
   },
   {
    "title": "FM Lim to hold 1st meeting with U.S. Ambassador Steel to discuss bilateral ties - Yonhap News Agency",
@@ -154,6 +217,20 @@
    "d": "2026-12-28",
    "first_seen": "2026-12-28",
    "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
+  },
+  {
+   "title": "'Not fit to lead': Ex-Trump security chief leads revolt on the right over Cuba attack - Raw Story",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9USGVNNnBjTnR6b2l5R01qZFhZSDBJdWxycTBaNVhOUGU5VkU0dmwxTHBtMDQxNjRJeWI5WDVpZDhoZGVNY2tjdzZ0b2xzMHZnX09F0gFmQVVfeXFMTnE4OGhtZ1VBOE00SEJtc2xWcnBrRFphNFNpc3REdGVvcElCaXRjX254X1dKeG10ZjBxSm14MDBOa2JmOHBiU21oOEJXZ1NUbWh5aFlBUFQ3bnNKbmFNVFpPUUlCemNB?oc=5",
+   "d": "2026-12-28",
+   "first_seen": "2026-12-29",
+   "q": "White House official says Trump will att"
+  },
+  {
+   "title": "\"A fight that could end up, literally, in World War III?\": Trump refuses to sign chip bill, but won't stop it from becoming law - primetimer.com",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMFpwUmlWbUV0NTYtNHFZNUJxTVgxWDQxM0Y0VU1US0dXb1pSTnVPamh5em1CWU51eldJb2VyN01yZGI3OWc4dFpxWUlGMEJTM01vMWZha09Fc216V05tQ1hnNG94V01YUm9yUUFFNWJyOXNoeWNhdXVaZ2duM0xFYlpHMlp3Y0o5elk4TVZyTF9UdFd3QXdMOXhramtoYm1xSHRNMjFGREUyUVpUbFZPT082cXgyTEt2MVVWYXAwV29PaHRJRGFtT0lSTUR2elMwR0UtT0F2ZHZLRkllUE1GS0lBaHJGV0FXZk8w?oc=5",
+   "d": "2026-12-28",
+   "first_seen": "2026-12-29",
+   "q": "Trump to deliver speech OR address OR ke"
   },
   {
    "title": "斯洛伐克總理傳赴莫斯科會晤普丁 反對黨痛批未獲授權 - 民視新聞網",
@@ -359,6 +436,13 @@
    "q": "Xi Jinping OR Putin OR Zelensky to meet "
   },
   {
+   "title": "Myanmar's military-backed leader to visit China ahead of peace conference - Centre Daily Times",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE90MndUcEhqUmQ4NmJtN0xRMkNBbDVaZXdnWUFVLWpCazFMeDZ0Mmh1NTRlRkpPT3p0VDM4dmNkbUZmSFk4TEM4TEg1QkxhT194N3RaNmVpakVaaUdIeW9NTkJtZzhRNWY3VmYybnNkUjhwWWlMaGxMMFpKNlhmQQ?oc=5",
+   "d": "2026-12-26",
+   "first_seen": "2026-12-29",
+   "q": "Xi Jinping OR Putin OR Zelensky to meet "
+  },
+  {
    "title": "Myanmar's military-backed leader to visit China ahead of peace conference - AOL.com",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUkY0UnJEalVwaTVkMDJZU2xQYUlFZVJWeDVfanB4WldVMnhZQUUtYl9hb3NBR0J2aUFtVE1oSkxlWk9hV1g1Z3ZXWEhoLUtWbWhUWG83a1M3dkhkb3R3bk1lUjZ2NnJPU0o3aGRUT3dJb2FhMVlCMlBYQ1h6elZlY0NWVFFaNnBM?oc=5",
    "d": "2026-12-26",
@@ -398,6 +482,13 @@
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XQ0JhekMtM0x4cVl2SkdkczZzNnRwZ1pZR2RJdHo5Zjhrc2s2S0o3VV9FejZSRkc1Rnc0RjRHVk15c2kyRjZ5bnFKUXlId0ZhcFQ0LUo1N2RvaXlZVWlFclBCMks2VFFDZGVUVS1ja3Iwb2pS?oc=5",
    "d": "2026-12-26",
    "first_seen": "2026-12-28",
+   "q": "Trump will travel OR visit OR meet OR at"
+  },
+  {
+   "title": "Myanmar president to visit China for regional summit ahead of peace conference - New Age BD",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZcTNoOVUzekcwOF96ZWUtMzlMaGFGWS03R1gyRk9ORkFzWFdpU2ZIVWJadmJfTU9YV3JvSDE3VHFwT2tyc0ZxSGRmUW1iUE9NVVJFVWI1UDJ4b0VpSnNDcE51ZGw?oc=5",
+   "d": "2026-12-26",
+   "first_seen": "2026-12-29",
    "q": "Trump will travel OR visit OR meet OR at"
   },
   {
@@ -2709,97 +2800,6 @@
    "d": "2026-12-20",
    "first_seen": "2026-12-22",
    "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
-  },
-  {
-   "title": "據報日方曾要求G20峰會安排高市早苗座位靠近習近平 - Now 新聞",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuYzdqRV9kYWhaR2pfUDZNRUpKVVVyWmJGSExWSm53cFNZSmFMSVE5ek9nOHJHQlAxcW4xd09tWUZ3OWUzSDU2LVdCTjFIZzhMZ0p3Q09sOWhoTm5MbzhNbVY5dWsxWVQ3OEJ6Mw?oc=5",
-   "d": "2026-12-20",
-   "first_seen": "2026-12-21",
-   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
-  },
-  {
-   "title": "以色列新總理艾森科特下周會川普談伊朗！納坦雅胡號召推翻新政府 - 鉅亨網",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZT1hWQm52dkJFcDhLczdxdVlsZ0JHZmllRVJmOF9oOW5LNEtkMExvZXVHTFJnNDBzUEs2Tm10VFVoT201WnVuSklQTXg1VVBZS2RB?oc=5",
-   "d": "2026-12-20",
-   "first_seen": "2026-12-22",
-   "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
-  },
-  {
-   "title": "以色列新總理艾森科特下周會川普談伊朗！納坦雅胡號召推翻新政府 - 鉅亨網",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBUNU9sY2xqX3BHSEVyaWZJN0gzQ0U0UzRCSFc5R2V0eFEtaGZINF92QnlIWDU4dC1qQm9fRlNsc09PQWRlc3NUX2lHTXpRYXM?oc=5",
-   "d": "2026-12-20",
-   "first_seen": "2026-12-23",
-   "q": "川普 將於 演說 OR 出席 OR 會晤 OR 訪問"
-  },
-  {
-   "title": "付鹏：明年年中将是AI盈利生死线，一旦三季度美国经济放缓，全球将进入“比烂”游戏｜Alpha峰会 - 富途牛牛",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONUNnNHhSQ1VPSWNxelNGZ2NvWlByRVlfLS01aXlDQ1ZEVzVjZDlnMGpNX1g3dTZlVDNKejJDNHFDa2FlY2tLMjRCVUZ4RG15UEFsd0lROXd5RlhkQkhROVNYWmF2cGxjOUNGbnJtVW9mWkNleXNmYXZpUHZpTWdtazBSMmR1ZWpndEQ4RXNrNzVKS291Y2pwcEtaUXh6ZDJLZlFCZE1iYVVGNjdvM3BlcVlpOUY0RVhMVzRuQWVFdkhKMU1aM0E?oc=5",
-   "d": "2026-12-20",
-   "first_seen": "2026-12-22",
-   "q": "金十数据 将于 举行 会谈 OR 听证会 OR 峰会"
-  },
-  {
-   "title": "习近平将赴美出席二十国集团领导人峰会 - TDM",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNR2J3R3JEQldzR2NodGZTUGRBQS10NjNUXzQ0U3FkMVE4V0VWb202Rmt3bDE4ZkZWY3ZtYmcyOEhzMWhqdkJlbkpVYWYwcXRBVFZrTzdHUl8wQ29NWkVyRzQ0OHdzNjFNbmgtV2MycnBVbFppMzh3dWZ3cFdRVU9MSzg5bEFUa3VnbS1IVFhjY1BsNFllU09ZOEZtdE05T2ZvZkFnQ180MA?oc=5",
-   "d": "2026-12-20",
-   "first_seen": "2026-12-22",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "中俄美元首周四深圳会晤 - 澳門廣播電視股份有限公司",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZl9XMENGYTZRN1p4WWd4VFNsc0wwY2tLN3haOVQ3aWlEYTI0bHhfUWVDRmlLRXBDckcxMHNtWWM2X3R6eVJvVDBzd1MyUkpPZk04WmJveUE5WXRabVA4bmM2d09aVFk2NEtpQllEN1RJVFlTSGRCV3hGcTlWUUhNbXRaRXE?oc=5",
-   "d": "2026-12-20",
-   "first_seen": "2026-12-22",
-   "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
-  },
-  {
-   "title": "下週是聖誕周，在聖誕前夕提前收市之前，市場將迎來一連串重大事件。 - Longbridge",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBrQUZNYkRZdkw5TUJONUc5S0RiMkpmcDlybVktY2lpWjBFa3dQd3E1UzJsZVVsNGhZUnZvdlhxajdlOXYydHJWeUlELTdQXzR6VTI1WEMtWQ?oc=5",
-   "d": "2026-12-20",
-   "first_seen": "2026-12-20",
-   "q": "本週重要事件與數據預告"
-  },
-  {
-   "title": "下周重磅日程：美联储最爱通胀指标来袭、Anthropic入纳指，圣诞行情会如约而至吗？ - 全天候科技",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9jR0RZdzlJMmxfNHBrTFBmLVE3WlBwRU9YSUNQbE9NbzJRZkRhdDBWTWJkTDZ3d19yWU1nSjVXUGtNZ1VuUzRkNDNR?oc=5",
-   "d": "2026-12-20",
-   "first_seen": "2026-12-20",
-   "q": "下周重磅日程"
-  },
-  {
-   "title": "下周重磅日程：美联储最爱通胀指标来袭、Anthropic入纳指，圣诞行情会如约而至吗？ - yeeyi",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EZXZmWmVfUjRILU9ZZm1jMWpWcmp3MzcwVG1MQ3hHYWtud3VjMDNqT0x6VGp4RFQtbEVEdWx0dU8wNHU4WlMyRDJ1NVFMNjd1Z2JuSUhn?oc=5",
-   "d": "2026-12-20",
-   "first_seen": "2026-12-20",
-   "q": "下周重磅日程"
-  },
-  {
-   "title": "下周重磅日程：美联储最爱通胀指标来袭、Anthropic入纳指，圣诞行情会如约而至吗？ - QQ News",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tNzlZLTVtcG9aOWgyeVZRbkdHVWNaekFrRlZCNjlHdFhiLV95cllzQl9VaDUxZklmZTl4RENNdFlCb3VnbGFYbURJanh2Tm9KT0ZMSUpB?oc=5",
-   "d": "2026-12-20",
-   "first_seen": "2026-12-21",
-   "q": "下周重磅日程"
-  },
-  {
-   "title": "一週展望：PCE攜GDP數據把脈美聯儲1月加息，黃金能否在聖 - 群益期貨",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOa2YwNkp5OEZWbG5peW5qUGdxdFRsZ0NZWGdCLXR1UG1FUUFwOVVuZ3BybmhrSUVlYmpmN21Ja01VcElkVTdnSW5CVWwtekxMUno0MDMzTTZ6bzZaX3ZUVVFTS2ZBNXE4MjhDWmpiYVpIRUM3Q1pZejNXYlBfXzBTLUJadVJfS0hObFczLW9pZw?oc=5",
-   "d": "2026-12-20",
-   "first_seen": "2026-12-20",
-   "q": "下週重要事件與數據預告"
-  },
-  {
-   "title": "一周展望：PCE携GDP数据把脉美联储1月加息，黄金能否在圣诞周“逆袭”？-市场参考 - 金十数据",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9pRUxxcTh2WGhDTzd0alVQODlQTG01dWZSUjNMMVZrbGFBR3RRVnZRbXprUEJZQk9YX3U3VHRNcGFjakZNQTJERjhZeXNTOGs?oc=5",
-   "d": "2026-12-20",
-   "first_seen": "2026-12-22",
-   "q": "金十数据 将于 举行 会谈 OR 听证会 OR 峰会"
-  },
-  {
-   "title": "“He needs to be fired TODAY”: Georgia senator says Pete Hegseth unfit to lead military following bizarre “bibles, babies, borders, bullets” speech - primetimer.com",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQdmZLdjNMeEs0TGJyTUw4alBlSjdVaHBMck0zMGI5Tnlhb3dNekZCMU5sX0VLYUMxSjEwVE5lT1Q2N3B2QUlZakwyYnJBNUFIeWNHV0xwXzJhRnNidEkydm1HSlVLUENIQ0gwR1BMTGE5RFExM2NWeU83ZlQ3Z3NXeFBPN0dSWUJfRWtVMGFhbXFyVm90dEIzSS1lOEduM0VWS2pOTDJVVl9JQjA4ZFhsdHJ5emZHVmVEcXVBbHc4bFNIMzFWaGNSSG11bDZIa3hIeVFUWDY3Zk1uNjRDRjJMRWNPS2QxbFZJU29IcG1PdTk4NUh3WUxBQ09pMDFNT2c?oc=5",
-   "d": "2026-12-20",
-   "first_seen": "2026-12-21",
-   "q": "Trump to deliver speech OR address OR ke"
   }
  ]
 }

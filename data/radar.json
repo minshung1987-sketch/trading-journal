@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "note": "公司官方部落格 RSS 的標題粗篩，只是候選，確認過才加入行事曆",
  "items": [
   {
@@ -434,13 +434,6 @@
    "title": "Introducing the Grid Protectors Program",
    "link": "https://openai.com/index/grid-protectors-program",
    "d": "2026-11-02",
-   "first_seen": "2026-11-15"
-  },
-  {
-   "src": "Google DeepMind",
-   "title": "Gemini 4 Carbon: Our next frontier model",
-   "link": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
-   "d": "2026-10-29",
    "first_seen": "2026-11-15"
   }
  ]
