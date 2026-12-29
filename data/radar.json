@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "note": "公司官方部落格 RSS 的標題粗篩，只是候選，確認過才加入行事曆",
  "items": [
+  {
+   "src": "Google AI",
+   "title": "60 of our biggest announcements in 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "d": "2026-12-29",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "src": "Google AI",
+   "title": "The latest AI news we announced in December 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "d": "2026-12-29",
+   "first_seen": "2026-12-30"
+  },
   {
    "src": "Google DeepMind",
    "title": "Dedicated cryptanalysis safeguards for Gemini",
