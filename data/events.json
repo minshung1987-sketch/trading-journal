@@ -1,5 +1,5 @@
 {
- "updated": "2026/12/30 11:22",
+ "updated": "2026/12/31 02:10",
  "events": [
   {
    "d": "2026-08-27",
@@ -5770,6 +5770,352 @@
    "fs": "2026-12-28"
   },
   {
+   "d": "2026-12-31",
+   "c": "tw",
+   "t": "盛達（3027）法說會",
+   "tm": "15:00",
+   "st": "o",
+   "u": "https://tw.stock.yahoo.com/calendar/earnings-call",
+   "a": 1,
+   "pl": "https://cathay.webex.com/cathay/j.php?MTID=m981bfdab2b169bd52f73b4d7db864dae",
+   "n": "本公司召開線上法人說明會",
+   "mn": 1,
+   "fs": "2026-12-25"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "tw",
+   "t": "光耀（3666）法說會",
+   "tm": "14:00",
+   "st": "o",
+   "u": "https://tw.stock.yahoo.com/calendar/earnings-call",
+   "a": 1,
+   "pl": "WEBEX線上會議",
+   "n": "參加福邦證券舉辦之法說會",
+   "mn": 1,
+   "fs": "2026-12-31"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "tw",
+   "t": "友華（4120）法說會",
+   "tm": "14:00",
+   "st": "o",
+   "u": "https://tw.stock.yahoo.com/calendar/earnings-call",
+   "a": 1,
+   "pl": "Teams 線上直播：https://reurl.cc/QmjEV0",
+   "n": "本公司召開線上法人說明會",
+   "mn": 1,
+   "fs": "2026-12-31"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "tw",
+   "t": "大略-KY（4804）法說會",
+   "tm": "14:30",
+   "st": "o",
+   "u": "https://tw.stock.yahoo.com/calendar/earnings-call",
+   "a": 1,
+   "pl": "台北市中山區建國北路一段96巷13樓(台北廳會議室)",
+   "n": "參加台新證券舉辦之法人說明會",
+   "mn": 1,
+   "fs": "2026-12-31"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "tw",
+   "t": "東聯互動（7738）財務業務概況座談會",
+   "tm": "14:30",
+   "st": "o",
+   "u": "https://tw.stock.yahoo.com/calendar/earnings-call",
+   "a": 1,
+   "pl": "德信證券(新生南路一段50號3樓)",
+   "n": "參加德信證券所舉辦之法人座談會",
+   "mn": 1,
+   "fs": "2026-12-31"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "tw",
+   "t": "泰霖（8080）法說會",
+   "tm": "15:30",
+   "st": "o",
+   "u": "https://tw.stock.yahoo.com/calendar/earnings-call",
+   "a": 1,
+   "pl": "線上法說會",
+   "n": "參加群益金鼎證券舉辦之線上法人說明會",
+   "mn": 1,
+   "fs": "2026-12-30"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "tw",
+   "t": "生展（8279）法說會",
+   "tm": "14:00",
+   "st": "o",
+   "u": "https://tw.stock.yahoo.com/calendar/earnings-call",
+   "a": 1,
+   "pl": "線上會議",
+   "n": "參加群益金鼎證券舉辦之線上法人說明會",
+   "mn": 1,
+   "fs": "2026-12-31"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "tw",
+   "t": "偉聯（9912）法說會",
+   "tm": "14:00",
+   "st": "o",
+   "u": "https://tw.stock.yahoo.com/calendar/earnings-call",
+   "a": 1,
+   "pl": "台北市信義區信義路五段7號1樓(證交所資訊展示中心)",
+   "n": "本公司召開法人說明會",
+   "mn": 1,
+   "fs": "2026-12-31"
+  },
+  {
+   "d": "2027-01-04",
+   "c": "tw",
+   "t": "兆豐金（2886）法說會",
+   "tm": "09:00",
+   "st": "o",
+   "u": "https://tw.stock.yahoo.com/calendar/earnings-call",
+   "a": 1,
+   "pl": "線上",
+   "n": "參與高盛(GOLDMAN SACHS)舉辦之線上外資法人投資說明會",
+   "mn": 1,
+   "fs": "2026-12-05"
+  },
+  {
+   "d": "2027-01-05",
+   "c": "tw",
+   "t": "元大金（2885）法說會",
+   "tm": "09:00",
+   "st": "o",
+   "u": "https://tw.stock.yahoo.com/calendar/earnings-call",
+   "a": 1,
+   "pl": "新加坡",
+   "n": "本公司舉辦海外投資人會議",
+   "mn": 1,
+   "fs": "2026-12-31"
+  },
+  {
+   "d": "2027-01-05",
+   "c": "tw",
+   "t": "第一金（2892）法說會",
+   "tm": "13:00",
+   "st": "o",
+   "u": "https://tw.stock.yahoo.com/calendar/earnings-call",
+   "a": 1,
+   "pl": "網路",
+   "n": "參加高盛證券2027年亞洲金融企業日",
+   "mn": 1,
+   "fs": "2026-12-25"
+  },
+  {
+   "d": "2027-01-06",
+   "c": "tw",
+   "t": "亞德客-KY（1590）法說會",
+   "tm": "14:00",
+   "st": "o",
+   "u": "https://tw.stock.yahoo.com/calendar/earnings-call",
+   "a": 1,
+   "pl": "香港",
+   "n": "參加台灣摩根士丹利證券舉辦之法說會「ELITE Asia Corporate Insights」",
+   "mn": 1,
+   "fs": "2026-12-23"
+  },
+  {
+   "d": "2027-01-06",
+   "c": "tw",
+   "t": "國巨*（2327）法說會",
+   "tm": "00:00",
+   "st": "o",
+   "u": "https://tw.stock.yahoo.com/calendar/earnings-call",
+   "a": 1,
+   "pl": "美國拉斯維加斯大都會酒店",
+   "n": "參加Nomura舉辦Nomura CES 2027",
+   "mn": 1,
+   "fs": "2026-12-31"
+  },
+  {
+   "d": "2027-01-06",
+   "c": "tw",
+   "t": "英業達（2356）法說會",
+   "tm": "10:00",
+   "st": "o",
+   "u": "https://tw.stock.yahoo.com/calendar/earnings-call",
+   "a": 1,
+   "pl": "香港",
+   "n": "參加 Morgan Stanely ELITE Asia Corporate Insights",
+   "mn": 1,
+   "fs": "2026-12-23"
+  },
+  {
+   "d": "2027-01-06",
+   "c": "tw",
+   "t": "元大金（2885）法說會",
+   "tm": "09:00",
+   "st": "o",
+   "u": "https://tw.stock.yahoo.com/calendar/earnings-call",
+   "a": 1,
+   "pl": "新加坡、香港",
+   "n": "參加高盛證券舉行之投資人會議—Goldman Sachs A",
+   "mn": 1,
+   "fs": "2026-12-31"
+  },
+  {
+   "d": "2027-01-06",
+   "c": "tw",
+   "t": "矽力*-KY（6415）法說會",
+   "tm": "10:00",
+   "st": "o",
+   "u": "https://tw.stock.yahoo.com/calendar/earnings-call",
+   "a": 1,
+   "pl": "JW Marriott Hotel Hong Kong",
+   "n": "參加Daiwa Industrials Conference 2027",
+   "mn": 1,
+   "fs": "2026-12-31"
+  },
+  {
+   "d": "2027-01-07",
+   "c": "tw",
+   "t": "亞德客-KY（1590）法說會",
+   "tm": "09:00",
+   "st": "o",
+   "u": "https://tw.stock.yahoo.com/calendar/earnings-call",
+   "a": 1,
+   "pl": "香港",
+   "n": "參加麥格理資本舉辦之法說會「China automation & industrial day」",
+   "mn": 1,
+   "fs": "2026-12-23"
+  },
+  {
+   "d": "2027-01-07",
+   "c": "tw",
+   "t": "永豐金（2890）法說會",
+   "tm": "09:00",
+   "st": "o",
+   "u": "https://tw.stock.yahoo.com/calendar/earnings-call",
+   "a": 1,
+   "pl": "香港",
+   "n": "參加Goldman Sachs Asia Financials Corporate Day",
+   "mn": 1,
+   "fs": "2026-12-31"
+  },
+  {
+   "d": "2027-01-07",
+   "c": "tw",
+   "t": "大立光（3008）法說會",
+   "tm": "14:30",
+   "st": "o",
+   "u": "https://tw.stock.yahoo.com/calendar/earnings-call",
+   "a": 1,
+   "pl": "線上法說會",
+   "n": "本公司召開法人說明會",
+   "fs": "2026-12-31"
+  },
+  {
+   "d": "2027-01-12",
+   "c": "tw",
+   "t": "藥華藥（6446）法說會",
+   "tm": "00:15",
+   "st": "o",
+   "u": "https://tw.stock.yahoo.com/calendar/earnings-call",
+   "a": 1,
+   "pl": "美國舊金山",
+   "n": "參加J.P. Morgan舉辦之法說會「2027 Healthcare Conference」",
+   "mn": 1,
+   "fs": "2026-12-14"
+  },
+  {
+   "d": "2027-01-13",
+   "c": "tw",
+   "t": "台達電（2308）法說會",
+   "tm": "09:00",
+   "st": "o",
+   "u": "https://tw.stock.yahoo.com/calendar/earnings-call",
+   "a": 1,
+   "pl": "香港",
+   "n": "參加富邦證券法人說明會",
+   "fs": "2026-12-23"
+  },
+  {
+   "d": "2027-01-13",
+   "c": "tw",
+   "t": "南亞科（2408）法說會",
+   "tm": "15:00",
+   "st": "o",
+   "u": "https://tw.stock.yahoo.com/calendar/earnings-call",
+   "a": 1,
+   "pl": "線上法說會",
+   "n": "本公司召開法人說明會",
+   "fs": "2026-12-30"
+  },
+  {
+   "d": "2027-01-14",
+   "c": "tw",
+   "t": "台積電（2330）法說會",
+   "tm": "14:00",
+   "st": "o",
+   "u": "https://tw.stock.yahoo.com/calendar/earnings-call",
+   "a": 1,
+   "pl": "台北文華東方酒店B2 文華廳 (台北市松山區敦化北路158號)",
+   "n": "本公司召開115年第四季法人說明會",
+   "fs": "2026-12-25"
+  },
+  {
+   "d": "2027-01-15",
+   "c": "tw",
+   "t": "英業達（2356）法說會",
+   "tm": "10:00",
+   "st": "o",
+   "u": "https://tw.stock.yahoo.com/calendar/earnings-call",
+   "a": 1,
+   "pl": "香港",
+   "n": "參加 GS Greater China Tech AI Forum",
+   "mn": 1,
+   "fs": "2026-12-23"
+  },
+  {
+   "d": "2027-01-29",
+   "c": "tw",
+   "t": "中華電（2412）法說會",
+   "tm": "15:00",
+   "st": "o",
+   "u": "https://tw.stock.yahoo.com/calendar/earnings-call",
+   "a": 1,
+   "pl": "電話會議",
+   "n": "本公司召開法人說明會",
+   "fs": "2026-12-29"
+  },
+  {
+   "d": "2027-02-22",
+   "c": "tw",
+   "t": "英業達（2356）法說會",
+   "tm": "10:00",
+   "st": "o",
+   "u": "https://tw.stock.yahoo.com/calendar/earnings-call",
+   "a": 1,
+   "pl": "台北市",
+   "n": "參加花旗證券 W hotel 台灣 corporate day",
+   "mn": 1,
+   "fs": "2026-12-23"
+  },
+  {
+   "d": "2027-02-24",
+   "c": "tw",
+   "t": "英業達（2356）法說會",
+   "tm": "10:00",
+   "st": "o",
+   "u": "https://tw.stock.yahoo.com/calendar/earnings-call",
+   "a": 1,
+   "pl": "台北市",
+   "n": "參加 JP Morgan Taiwan CEO-CFO Conference",
+   "mn": 1,
+   "fs": "2026-12-23"
+  },
+  {
    "d": "2026-12-30",
    "c": "tw",
    "t": "嘉泥（1103）法說會",
@@ -6132,197 +6478,6 @@
    "n": "參加元大證券舉辦之線上法說會",
    "mn": 1,
    "fs": "2026-12-30"
-  },
-  {
-   "d": "2026-12-31",
-   "c": "tw",
-   "t": "盛達（3027）法說會",
-   "tm": "15:00",
-   "st": "o",
-   "u": "https://tw.stock.yahoo.com/calendar/earnings-call",
-   "a": 1,
-   "pl": "https://cathay.webex.com/cathay/j.php?MTID=m981bfdab2b169bd52f73b4d7db864dae",
-   "n": "本公司召開線上法人說明會",
-   "mn": 1,
-   "fs": "2026-12-25"
-  },
-  {
-   "d": "2026-12-31",
-   "c": "tw",
-   "t": "泰霖（8080）法說會",
-   "tm": "15:30",
-   "st": "o",
-   "u": "https://tw.stock.yahoo.com/calendar/earnings-call",
-   "a": 1,
-   "pl": "線上法說會",
-   "n": "參加群益金鼎證券舉辦之線上法人說明會",
-   "mn": 1,
-   "fs": "2026-12-30"
-  },
-  {
-   "d": "2027-01-04",
-   "c": "tw",
-   "t": "兆豐金（2886）法說會",
-   "tm": "09:00",
-   "st": "o",
-   "u": "https://tw.stock.yahoo.com/calendar/earnings-call",
-   "a": 1,
-   "pl": "線上",
-   "n": "參與高盛(GOLDMAN SACHS)舉辦之線上外資法人投資說明會",
-   "mn": 1,
-   "fs": "2026-12-05"
-  },
-  {
-   "d": "2027-01-05",
-   "c": "tw",
-   "t": "第一金（2892）法說會",
-   "tm": "13:00",
-   "st": "o",
-   "u": "https://tw.stock.yahoo.com/calendar/earnings-call",
-   "a": 1,
-   "pl": "網路",
-   "n": "參加高盛證券2027年亞洲金融企業日",
-   "mn": 1,
-   "fs": "2026-12-25"
-  },
-  {
-   "d": "2027-01-06",
-   "c": "tw",
-   "t": "亞德客-KY（1590）法說會",
-   "tm": "14:00",
-   "st": "o",
-   "u": "https://tw.stock.yahoo.com/calendar/earnings-call",
-   "a": 1,
-   "pl": "香港",
-   "n": "參加台灣摩根士丹利證券舉辦之法說會「ELITE Asia Corporate Insights」",
-   "mn": 1,
-   "fs": "2026-12-23"
-  },
-  {
-   "d": "2027-01-06",
-   "c": "tw",
-   "t": "英業達（2356）法說會",
-   "tm": "10:00",
-   "st": "o",
-   "u": "https://tw.stock.yahoo.com/calendar/earnings-call",
-   "a": 1,
-   "pl": "香港",
-   "n": "參加 Morgan Stanely ELITE Asia Corporate Insights",
-   "mn": 1,
-   "fs": "2026-12-23"
-  },
-  {
-   "d": "2027-01-07",
-   "c": "tw",
-   "t": "亞德客-KY（1590）法說會",
-   "tm": "09:00",
-   "st": "o",
-   "u": "https://tw.stock.yahoo.com/calendar/earnings-call",
-   "a": 1,
-   "pl": "香港",
-   "n": "參加麥格理資本舉辦之法說會「China automation & industrial day」",
-   "mn": 1,
-   "fs": "2026-12-23"
-  },
-  {
-   "d": "2027-01-12",
-   "c": "tw",
-   "t": "藥華藥（6446）法說會",
-   "tm": "00:15",
-   "st": "o",
-   "u": "https://tw.stock.yahoo.com/calendar/earnings-call",
-   "a": 1,
-   "pl": "美國舊金山",
-   "n": "參加J.P. Morgan舉辦之法說會「2027 Healthcare Conference」",
-   "mn": 1,
-   "fs": "2026-12-14"
-  },
-  {
-   "d": "2027-01-13",
-   "c": "tw",
-   "t": "台達電（2308）法說會",
-   "tm": "09:00",
-   "st": "o",
-   "u": "https://tw.stock.yahoo.com/calendar/earnings-call",
-   "a": 1,
-   "pl": "香港",
-   "n": "參加富邦證券法人說明會",
-   "fs": "2026-12-23"
-  },
-  {
-   "d": "2027-01-13",
-   "c": "tw",
-   "t": "南亞科（2408）法說會",
-   "tm": "15:00",
-   "st": "o",
-   "u": "https://tw.stock.yahoo.com/calendar/earnings-call",
-   "a": 1,
-   "pl": "線上法說會",
-   "n": "本公司召開法人說明會",
-   "fs": "2026-12-30"
-  },
-  {
-   "d": "2027-01-14",
-   "c": "tw",
-   "t": "台積電（2330）法說會",
-   "tm": "14:00",
-   "st": "o",
-   "u": "https://tw.stock.yahoo.com/calendar/earnings-call",
-   "a": 1,
-   "pl": "台北文華東方酒店B2 文華廳 (台北市松山區敦化北路158號)",
-   "n": "本公司召開115年第四季法人說明會",
-   "fs": "2026-12-25"
-  },
-  {
-   "d": "2027-01-15",
-   "c": "tw",
-   "t": "英業達（2356）法說會",
-   "tm": "10:00",
-   "st": "o",
-   "u": "https://tw.stock.yahoo.com/calendar/earnings-call",
-   "a": 1,
-   "pl": "香港",
-   "n": "參加 GS Greater China Tech AI Forum",
-   "mn": 1,
-   "fs": "2026-12-23"
-  },
-  {
-   "d": "2027-01-29",
-   "c": "tw",
-   "t": "中華電（2412）法說會",
-   "tm": "15:00",
-   "st": "o",
-   "u": "https://tw.stock.yahoo.com/calendar/earnings-call",
-   "a": 1,
-   "pl": "電話會議",
-   "n": "本公司召開法人說明會",
-   "fs": "2026-12-29"
-  },
-  {
-   "d": "2027-02-22",
-   "c": "tw",
-   "t": "英業達（2356）法說會",
-   "tm": "10:00",
-   "st": "o",
-   "u": "https://tw.stock.yahoo.com/calendar/earnings-call",
-   "a": 1,
-   "pl": "台北市",
-   "n": "參加花旗證券 W hotel 台灣 corporate day",
-   "mn": 1,
-   "fs": "2026-12-23"
-  },
-  {
-   "d": "2027-02-24",
-   "c": "tw",
-   "t": "英業達（2356）法說會",
-   "tm": "10:00",
-   "st": "o",
-   "u": "https://tw.stock.yahoo.com/calendar/earnings-call",
-   "a": 1,
-   "pl": "台北市",
-   "n": "參加 JP Morgan Taiwan CEO-CFO Conference",
-   "mn": 1,
-   "fs": "2026-12-23"
   },
   {
    "d": "2026-12-29",
@@ -31219,94 +31374,6 @@
    "fs": "0"
   },
   {
-   "d": "2026-12-30",
-   "c": "agm",
-   "t": "味全（1201）股東會",
-   "tm": "09:00",
-   "st": "o",
-   "u": "https://tw.stock.yahoo.com/calendar/holders-meeting",
-   "a": 1,
-   "pl": "台北市松江路350號(台北市進出口商業同業公會1樓演講廳)",
-   "mn": 1,
-   "fs": "2026-11-12"
-  },
-  {
-   "d": "2026-12-30",
-   "c": "agm",
-   "t": "佳和（1449）股東會",
-   "tm": "09:00",
-   "st": "o",
-   "u": "https://tw.stock.yahoo.com/calendar/holders-meeting",
-   "a": 1,
-   "pl": "台南市官田區工業路11號",
-   "mn": 1,
-   "fs": "2026-11-13"
-  },
-  {
-   "d": "2026-12-30",
-   "c": "agm",
-   "t": "駿吉-KY（1591）股東會",
-   "tm": "09:00",
-   "st": "o",
-   "u": "https://tw.stock.yahoo.com/calendar/holders-meeting",
-   "a": 1,
-   "pl": "台北市松山區復興北路99號15樓((牛牛牛)亞會議中心AA+BB會議室)",
-   "mn": 1,
-   "fs": "2026-11-13"
-  },
-  {
-   "d": "2026-12-30",
-   "c": "agm",
-   "t": "華豫寧（6474）股東會",
-   "tm": "10:00",
-   "st": "o",
-   "u": "https://tw.stock.yahoo.com/calendar/holders-meeting",
-   "a": 1,
-   "pl": "台中市西屯區科園二路16號5樓(本公司會議室)",
-   "mn": 1,
-   "fs": "2026-11-13"
-  },
-  {
-   "d": "2026-12-30",
-   "c": "agm",
-   "t": "鑫傳（6856）股東會",
-   "tm": "09:00",
-   "st": "o",
-   "u": "https://tw.stock.yahoo.com/calendar/holders-meeting",
-   "a": 1,
-   "pl": "台中市烏日區溫泉路2號(清新溫泉飯店宴會廳)",
-   "mn": 1,
-   "fs": "2026-11-07"
-  },
-  {
-   "d": "2026-12-30",
-   "c": "agm",
-   "t": "精華生醫（7806）股東會",
-   "tm": "10:00",
-   "st": "o",
-   "u": "https://tw.stock.yahoo.com/calendar/holders-meeting",
-   "a": 1,
-   "pl": "高雄市彌陀區產業路212號1樓(大會議室)",
-   "mn": 1,
-   "fs": "2026-11-14",
-   "cg": {
-    "on": "2026-11-17",
-    "what": "時間更新"
-   }
-  },
-  {
-   "d": "2026-12-30",
-   "c": "agm",
-   "t": "紅木-KY（8426）股東會",
-   "tm": "09:00",
-   "st": "o",
-   "u": "https://tw.stock.yahoo.com/calendar/holders-meeting",
-   "a": 1,
-   "pl": "台北市大安區敦化南路一段108號(B2會議室)",
-   "mn": 1,
-   "fs": "2026-11-13"
-  },
-  {
    "d": "2026-12-31",
    "c": "agm",
    "t": "精誠（6214）股東會",
@@ -31463,6 +31530,94 @@
    "mn": 1,
    "n": "若為股東常會：融券最後回補日約 1/4（停止過戶首日前第 6 個營業日推算，以公司與證交所公告為準），回補前後可能出現軋空",
    "fs": "2026-12-18"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "agm",
+   "t": "味全（1201）股東會",
+   "tm": "09:00",
+   "st": "o",
+   "u": "https://tw.stock.yahoo.com/calendar/holders-meeting",
+   "a": 1,
+   "pl": "台北市松江路350號(台北市進出口商業同業公會1樓演講廳)",
+   "mn": 1,
+   "fs": "2026-11-12"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "agm",
+   "t": "佳和（1449）股東會",
+   "tm": "09:00",
+   "st": "o",
+   "u": "https://tw.stock.yahoo.com/calendar/holders-meeting",
+   "a": 1,
+   "pl": "台南市官田區工業路11號",
+   "mn": 1,
+   "fs": "2026-11-13"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "agm",
+   "t": "駿吉-KY（1591）股東會",
+   "tm": "09:00",
+   "st": "o",
+   "u": "https://tw.stock.yahoo.com/calendar/holders-meeting",
+   "a": 1,
+   "pl": "台北市松山區復興北路99號15樓((牛牛牛)亞會議中心AA+BB會議室)",
+   "mn": 1,
+   "fs": "2026-11-13"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "agm",
+   "t": "華豫寧（6474）股東會",
+   "tm": "10:00",
+   "st": "o",
+   "u": "https://tw.stock.yahoo.com/calendar/holders-meeting",
+   "a": 1,
+   "pl": "台中市西屯區科園二路16號5樓(本公司會議室)",
+   "mn": 1,
+   "fs": "2026-11-13"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "agm",
+   "t": "鑫傳（6856）股東會",
+   "tm": "09:00",
+   "st": "o",
+   "u": "https://tw.stock.yahoo.com/calendar/holders-meeting",
+   "a": 1,
+   "pl": "台中市烏日區溫泉路2號(清新溫泉飯店宴會廳)",
+   "mn": 1,
+   "fs": "2026-11-07"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "agm",
+   "t": "精華生醫（7806）股東會",
+   "tm": "10:00",
+   "st": "o",
+   "u": "https://tw.stock.yahoo.com/calendar/holders-meeting",
+   "a": 1,
+   "pl": "高雄市彌陀區產業路212號1樓(大會議室)",
+   "mn": 1,
+   "fs": "2026-11-14",
+   "cg": {
+    "on": "2026-11-17",
+    "what": "時間更新"
+   }
+  },
+  {
+   "d": "2026-12-30",
+   "c": "agm",
+   "t": "紅木-KY（8426）股東會",
+   "tm": "09:00",
+   "st": "o",
+   "u": "https://tw.stock.yahoo.com/calendar/holders-meeting",
+   "a": 1,
+   "pl": "台北市大安區敦化南路一段108號(B2會議室)",
+   "mn": 1,
+   "fs": "2026-11-13"
   },
   {
    "d": "2026-12-29",
@@ -38516,18 +38671,22 @@
    "mn": 1,
    "dp": [
     "2026-12-21",
-    "2026-12-28"
+    "2027-01-07"
    ],
    "dr": [
     [
      "2026-12-21",
      "2026-12-28"
+    ],
+    [
+     "2026-12-31",
+     "2027-01-07"
     ]
    ],
    "mk": "tpex",
    "d": "2026-12-21",
    "t": "全景軟體（8272）處置開始",
-   "n": "櫃買中心處置公告（資料整理於 12/19）；處置期間 12/21–12/28",
+   "n": "櫃買中心處置公告（資料整理於 12/31）；處置期間 12/21–1/7；公告 2 筆：12/21–12/28、12/31–1/7，合併為連續處置",
    "fs": "2026-12-19"
   },
   {
@@ -38538,19 +38697,27 @@
    "mn": 1,
    "dp": [
     "2026-12-21",
-    "2026-12-28"
+    "2027-01-07"
    ],
    "dr": [
     [
      "2026-12-21",
      "2026-12-28"
+    ],
+    [
+     "2026-12-31",
+     "2027-01-07"
     ]
    ],
    "mk": "tpex",
-   "d": "2026-12-28",
+   "d": "2027-01-07",
    "t": "全景軟體（8272）處置結束",
-   "n": "櫃買中心處置公告（資料整理於 12/19）；處置期間 12/21–12/28；此日為最後處置日",
-   "fs": "2026-12-19"
+   "n": "櫃買中心處置公告（資料整理於 12/31）；處置期間 12/21–1/7；公告 2 筆：12/21–12/28、12/31–1/7，合併為連續處置；此日為最後處置日",
+   "fs": "2026-12-19",
+   "cg": {
+    "on": "2026-12-31",
+    "what": "日期 12/28→1/7"
+   }
   },
   {
    "c": "disp",
@@ -39103,6 +39270,50 @@
    "t": "美德醫療-DR（9103）處置結束",
    "n": "證交所處置公告（資料整理於 12/30）；處置期間 12/30–1/6；第二次處置；此日為最後處置日",
    "fs": "2026-12-30"
+  },
+  {
+   "c": "disp",
+   "st": "o",
+   "u": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
+   "a": 1,
+   "mn": 1,
+   "dp": [
+    "2026-12-31",
+    "2027-01-07"
+   ],
+   "dr": [
+    [
+     "2026-12-31",
+     "2027-01-07"
+    ]
+   ],
+   "mk": "tpex",
+   "d": "2026-12-31",
+   "t": "台林（5353）處置開始",
+   "n": "櫃買中心處置公告（資料整理於 12/31）；處置期間 12/31–1/7",
+   "fs": "2026-12-31"
+  },
+  {
+   "c": "disp",
+   "st": "o",
+   "u": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
+   "a": 1,
+   "mn": 1,
+   "dp": [
+    "2026-12-31",
+    "2027-01-07"
+   ],
+   "dr": [
+    [
+     "2026-12-31",
+     "2027-01-07"
+    ]
+   ],
+   "mk": "tpex",
+   "d": "2027-01-07",
+   "t": "台林（5353）處置結束",
+   "n": "櫃買中心處置公告（資料整理於 12/31）；處置期間 12/31–1/7；此日為最後處置日",
+   "fs": "2026-12-31"
   },
   {
    "d": "2026-10-01",
@@ -40965,18 +41176,6 @@
   {
    "d": "2027-01-21",
    "c": "us",
-   "t": "McCormick & Company（MKC）財報",
-   "tm": "美股盤前公布",
-   "st": "e",
-   "u": "https://finance.yahoo.com/calendar/earnings?symbol=MKC",
-   "a": 1,
-   "n": "來源：Yahoo Finance 財報日曆（自動抓取）；多數為依歷史規律推估的日期，公司公告後會改為官方",
-   "mn": 1,
-   "fs": "2026-12-22"
-  },
-  {
-   "d": "2027-01-21",
-   "c": "us",
    "t": "Northern Trust（NTRS）財報",
    "tm": "美股盤前公布",
    "st": "e",
@@ -41295,18 +41494,6 @@
    "u": "https://finance.yahoo.com/calendar/earnings?symbol=SHW",
    "a": 1,
    "n": "來源：Yahoo Finance 財報日曆（自動抓取）；多數為依歷史規律推估的日期，公司公告後會改為官方；道瓊成分股",
-   "fs": "2026-12-22"
-  },
-  {
-   "d": "2027-01-26",
-   "c": "us",
-   "t": "Synchrony Financial（SYF）財報",
-   "tm": "美股盤前公布",
-   "st": "e",
-   "u": "https://finance.yahoo.com/calendar/earnings?symbol=SYF",
-   "a": 1,
-   "n": "來源：Yahoo Finance 財報日曆（自動抓取）；多數為依歷史規律推估的日期，公司公告後會改為官方",
-   "mn": 1,
    "fs": "2026-12-22"
   },
   {
@@ -41706,6 +41893,22 @@
   {
    "d": "2027-01-27",
    "c": "us",
+   "t": "Synchrony Financial（SYF）財報",
+   "tm": "美股盤前公布",
+   "st": "e",
+   "u": "https://finance.yahoo.com/calendar/earnings?symbol=SYF",
+   "a": 1,
+   "n": "來源：Yahoo Finance 財報日曆（自動抓取）；多數為依歷史規律推估的日期，公司公告後會改為官方",
+   "mn": 1,
+   "fs": "2026-12-22",
+   "cg": {
+    "on": "2026-12-31",
+    "what": "日期 1/26→1/27"
+   }
+  },
+  {
+   "d": "2027-01-27",
+   "c": "us",
    "t": "Teradyne（TER）財報",
    "tm": "美股盤後公布",
    "st": "e",
@@ -41985,6 +42188,22 @@
    "n": "來源：Yahoo Finance 財報日曆（自動抓取）；多數為依歷史規律推估的日期，公司公告後會改為官方",
    "mn": 1,
    "fs": "2026-12-22"
+  },
+  {
+   "d": "2027-01-28",
+   "c": "us",
+   "t": "McCormick & Company（MKC）財報",
+   "tm": "美股盤前公布",
+   "st": "e",
+   "u": "https://finance.yahoo.com/calendar/earnings?symbol=MKC",
+   "a": 1,
+   "n": "來源：Yahoo Finance 財報日曆（自動抓取）；多數為依歷史規律推估的日期，公司公告後會改為官方",
+   "mn": 1,
+   "fs": "2026-12-22",
+   "cg": {
+    "on": "2026-12-31",
+    "what": "日期 1/21→1/28"
+   }
   },
   {
    "d": "2027-01-28",
@@ -46495,6 +46714,18 @@
    "n": "來源：Yahoo Finance 財報日曆（自動抓取）；多數為依歷史規律推估的日期，公司公告後會改為官方",
    "mn": 1,
    "fs": "2026-12-27"
+  },
+  {
+   "d": "2027-03-15",
+   "c": "us",
+   "t": "Dollar Tree（DLTR）財報",
+   "tm": "美股盤前公布",
+   "st": "e",
+   "u": "https://finance.yahoo.com/calendar/earnings?symbol=DLTR",
+   "a": 1,
+   "n": "來源：Yahoo Finance 財報日曆（自動抓取）；多數為依歷史規律推估的日期，公司公告後會改為官方",
+   "mn": 1,
+   "fs": "2026-12-31"
   },
   {
    "d": "2026-12-22",
