@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "note": "Google 新聞標題粗篩，只是候選，確認過才加入行事曆",
  "items": [
   {
@@ -7,6 +7,13 @@
    "title": "[芝加哥聯儲官網] t Presidents 2027 Wisconsin Bankers Association Midwest Economic Forecast Forum January 13, 2027 Austan Goolsbee, president and CEO of the Chicago Fed, will participate virtually in a moderated Q&A at the Wisconsin Banke",
    "link": "https://www.chicagofed.org/utilities/about-us/office-of-the-president/office-of-the-president-speaking#202701130",
    "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Why Jeffries Should Cancel Invitation To Deliver 2027 State Of The Union Address - National Memo",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBoMWZkcEFMR3NxRWRTc3BoZkVjQW8xOXlBTHVDRHlSOWtiTmxTMm0tUWhablZTbUdTY1BORnpOTDBEdERaV3R0aVFTN25QWUFV?oc=5",
+   "d": "2027-01-01",
+   "first_seen": "2027-01-01",
+   "q": "Trump to deliver speech OR address OR ke"
   },
   {
    "title": "金正恩年終演說控日本成東北亞「癌性存在」 將再強化核武與飛彈部署 - 梅花新聞網",
@@ -21,6 +28,13 @@
    "d": "2026-12-31",
    "first_seen": "2026-12-31",
    "q": "特朗普 将于 发表演讲 OR 出席 OR 会晤"
+  },
+  {
+   "title": "習近平讚美中俄三方峰會 稱對全球穩定具正面作用 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10RXVZcGlkbHJldG5lUjVZdmlvR3BjbkdsOTNrb2t3akYzWmlibGVwNVgxLWxnRmU1ZkVlRV9DYXZaTW4teHRIMUpuVkJab3Q0MmZaZ1VodkVYZG8tZVZ6WQ?oc=5",
+   "d": "2026-12-31",
+   "first_seen": "2027-01-01",
+   "q": "習近平 OR 普丁 OR 澤倫斯基 將於 會談 OR 峰會 OR 訪問"
   },
   {
    "title": "美新國會加強AI監管 5大咖2/9眾院聽證 - 自由財經",
@@ -65,6 +79,20 @@
    "q": "Xi Jinping OR Putin OR Zelensky to meet "
   },
   {
+   "title": "The New York Times. . A 48-hour cease-fire with Russia brought rare respite to Ukraine on Thursday. Residents in Kyiv, the Ukrainian capital, were set to ring in the new year with restrained hope for an eventual end to the yearslong war. - Facebook",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbVpJTk8wcWVRLWF4Y2RXM2Ewc29QYm1TT2VKdWVkbzNHSlBlanE5Q1FHbkJrWWZrUGVHTk9vS0F1OGVpU3c3c2pjS0FPQlhEVmxtQW1Mcl9NZEJrcGVtZ3BRUDVnTHpBZDJvVmxBTnYxZm9pVUptX284enotQzZGczloRmxLM05VbjhGQ2RGMm1Ea0hPc29PTjc0UG50RS1KY0cwT0NnZzNSQldhckh3TGIwemIxc0xjRkJfSXM4Qmw0MF8teVhsTUt6ZFB1UVhBcUdibw?oc=5",
+   "d": "2026-12-31",
+   "first_seen": "2027-01-01",
+   "q": "peace talks OR trade talks OR ceasefire "
+  },
+  {
+   "title": "Ruto, Tinubu to Attend G20 Summit in US After Trump Invitations - UG Diplomat",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQVFRZVlVUm53b09yVzhMdF9mZFZHWGF2NjZCNUtRVlpuV2QwREZJaDJvR0RJWHBrVElYTTBsUlVvWXI5SmRSMkR6dE4ydzcyaVdWUmgyTW1kbnhNNnZVN3N5anZHdWpFQjlvMXMzcUJaRkZDaWIyanBnNXZUSkVJSHhiUU1yaFk0b19TR2JHOEVRakgxSkc2WTd5bU0?oc=5",
+   "d": "2026-12-31",
+   "first_seen": "2027-01-01",
+   "q": "Trump will travel OR visit OR meet OR at"
+  },
+  {
    "title": "Russia-Ukraine war: New year ceasefire between appears to hold - BBC",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DY2RkaXE5d1Q5TnFGbTBxYk9XOHZ2YnhXcnlEQ0FuYlJSYkR3UW1wMkwyeVc3RDRySmFIbTMxVjl3S1pFV2dpbnItUVM4RklDUk1ublZCcHl3cms?oc=5",
    "d": "2026-12-31",
@@ -86,6 +114,13 @@
    "q": "peace talks OR trade talks OR ceasefire "
   },
   {
+   "title": "New Year Ceasefire Appears to Hold in Ukraine - Oz Arab Media",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWFRKdC1zYmtqWGNhTXFSUWRuTmx4QktKVTJ0SFhGSVBnRUNlZUozd1p0OHFrdWVETjJaWFRPazgzT1pYTmJOcHBqVWNCOEIyZzhQSlNvclFkcjdxX3lnbzhPSkRWYTdLUHEycnhLMGlSeVFOTzNhQkVubDFkTWEzb3JLXzhUck1YdUNiVEdiSmNkUkFybXp4dUpYdnRWX3JpQkpwX09GekQxQ0poN292Nm9TUGFzZ0xQOTFtVk5XaC1XWmZTU0tLcnl6Tk5OdlZON0JOSDhXTWZlQzJrRjdmVHFZRXE1dXdWZUJRTQ?oc=5",
+   "d": "2026-12-31",
+   "first_seen": "2027-01-01",
+   "q": "peace talks OR trade talks OR ceasefire "
+  },
+  {
    "title": "Kushner to Visit Israel Next Week for Gaza Talks - JFeed",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBReDktdVlQdW1VR2NWTG42TDRkcDkzaUxQSWM3QW9VUEoyeE93dnhoamFpVFI1M3ZxTm02My1fOE9kdXlfT1ZRUGQtX2JZbnZJUm1QMkt0T0JxZmtWNW15VGtoMGN2X2Y3V28zUW5uMjZmcTJ1WTdfUE9R?oc=5",
    "d": "2026-12-31",
@@ -98,6 +133,13 @@
    "d": "2026-12-31",
    "first_seen": "2026-12-31",
    "q": "peace talks OR trade talks OR ceasefire "
+  },
+  {
+   "title": "Kristrún to Meet Xi Jinping During January China Visit - Iceland Review",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWmRtU0ZxRHRPVHAtTWpRZTZPUllJZEtrSU03U0lwajJQbEhsUDJjR3ZrZnE1VnFFM0FuMXRYU3dBLVlLOE5KV3NobDRDVzZnOXRFRVZRSzFWUHFSUTJXVDNjNEMyTUphNGZUdDRHbTNGdVoyMWJCQU1jc09CLU02RDd5ZXNZaC1EclpUd0tIcWpROWlXSUNNS0F4VFZIYkE?oc=5",
+   "d": "2026-12-31",
+   "first_seen": "2027-01-01",
+   "q": "Xi Jinping OR Putin OR Zelensky to meet "
   },
   {
    "title": "Jefferson County asks public to speak up on replacing its rescue boat - NewsBreak: Local News & Alerts",
@@ -343,6 +385,13 @@
    "d": "2026-12-30",
    "first_seen": "2026-12-30",
    "q": "White House official says Trump will att"
+  },
+  {
+   "title": "Russia, Ukraine to Swap 1,400 Prisoners This Week with Ceasefire Set for New Year’s Eve - Breitbart",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONVlXTWRIVHVsSkJOZE82cE9TTW9wUmdFWUxoVlFjdHV4MUJUMEpJR0lUdUJMeVZGZm9hLVBjSmNwcTlDY2xlaGdYMWlndjl2TEUzenJQMnNLa20ybk4xcE1vb3RXeEZDb2ZlTkZWZ2tqaWFXRlh6ZFdjQ0x1MVRidkQ0NzJYYUxHcklDVjRITUJhQ2x0OW03c0tRR2p2LUFpMUwyNHc3T3AwampDbmNtS0NId2ZKT2xMb2kzSjZjRm5KcVJjZ1N1blRVTQ?oc=5",
+   "d": "2026-12-30",
+   "first_seen": "2027-01-01",
+   "q": "peace talks OR trade talks OR ceasefire "
   },
   {
    "title": "Russia and Ukraine set to swap 700 more POWs this week - PBS",
@@ -2751,55 +2800,6 @@
    "d": "2026-12-22",
    "first_seen": "2026-12-22",
    "q": "Trump will travel OR visit OR meet OR at"
-  },
-  {
-   "title": "Matt Jones Gets Senate Approval as Trump’s Pick to Lead FHA - Realtor.com",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaFhQYUJjSlR6OUlUcERxZWhURWxsdFVqS3MtMG94Tk5ydFVYalpCTHNXZkI5NHZRMEpZdWFQLVlWV1RROFdta1RMaGZrOW5DYUJTUHU1d0p5R0wwZUhLU24wNEVkN0dOTlh0cEhWdzU4Sl9zMU9xRGlYczc5XzFpVHd6Z1BxcmZnT19ZSXJpRDA5cXdXZ0E?oc=5",
-   "d": "2026-12-22",
-   "first_seen": "2026-12-22",
-   "q": "White House official says Trump will att"
-  },
-  {
-   "title": "Israel-U.S.: Trump to meet Israeli PM Eisenkot for first talks - Awani International",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTjBNbG5PbHBsQmZqWFRsUUx2b2lBUXg5bEZmdmVCaGFvWlctUjl1NWFfMXhaakF4OF8tdkxZT21KQ0VzOWtLTG9BeHFyZWxRUlA4cHRDM1Q5dnFPMmw4REdLNFhJcVhaUmxXX2VWeHQzT19acXBsTGpaSHFjc3NsNFdaTkQxaThhUWV4WDBvYS1NeVpVaXlWM1hUSQ?oc=5",
-   "d": "2026-12-22",
-   "first_seen": "2026-12-23",
-   "q": "Xi Jinping OR Putin OR Zelensky to meet "
-  },
-  {
-   "title": "Eisenkot To Meet Trump In Florida For High-stakes Talks On Iran And Gaza - Analysis - i24NEWS",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWTJQVVdMMjdXMndvMEo3N09aZ0ZMUTh6akVOaHl2eENuR3dmQlZ0bHZUQVhtM2RKaktGdVhGMkVFMEh2Y2QzN0d3QUotcURfSWNiMEFjTHB0SElMVU1SbUlkQUFLMEVMMXJzclYwdXpBZFMxOU1QUV9xa0QxdHdsREpBb2h4amdxQ19pZ3B2bzNaZm56WUhROV9ZX0l3QkQ3ZDM0d01rNklrSHRaWlVYSTVfUnRNa25LU05OZVlacUNnNm0tZ1RjbFM4MXRWNk0?oc=5",
-   "d": "2026-12-22",
-   "first_seen": "2026-12-22",
-   "q": "peace talks OR trade talks OR ceasefire "
-  },
-  {
-   "title": "Eisenkot To Meet Trump In Florida For High-stakes Talks On Iran And Gaza - Analysis - i24NEWS",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNU28tWXZIZ21POGtnZkdkYWhlSFV4dkwzUHdybExfNWtwYnFSdEQ5aFJTaTYxRkhfY043OVNjYkJVSENsaWlsWmhJZEZMQjZPaGFacjNoU1dKcnpobWNKcVNrX3lCNkx4N0RkSHJubHZmdXlSbUVlSmtFTGVHVUZPb0RIMDlGMVZfdElURnl5SjIyMmIxZXM0aGxHYk9wRGlNS2RYUlpoR2RPbXppMVhpZjA2UnFmV3ltMHBxNWJKanRiMUYtamlJcVFfeXk?oc=5",
-   "d": "2026-12-22",
-   "first_seen": "2026-12-22",
-   "q": "peace talks OR trade talks OR ceasefire "
-  },
-  {
-   "title": "Eisenkot To Meet Trump In Florida For First Face-To-Face Talks: 18 outlets compared - NewsCord",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPc1VXdlViR0dCbVI0U01fcjIwUHM0aVVZVmdjWFhMbWRhVXBMVVQySDFNN1ZGZ3ZzcUxSZngwdVk3NENJX1dQTmhLXy1Cb0w2RDJSc3E2ajk0aUFnTU5ybTc1OUlpekZqUktpMjZpSXlDR0lyclRFd0luVFB0N0pDQ01scS1Xc29RRUNiNzR6U19zOHQ1WXQybFBOaVhTNW10YzNhWmZoUWEtVUphSzV6SjVHQ2QtVUIweDFVZTFXUlhtVldVSHFiQ2ZTY1dDMDFnNWc?oc=5",
-   "d": "2026-12-22",
-   "first_seen": "2026-12-22",
-   "q": "peace talks OR trade talks OR ceasefire "
-  },
-  {
-   "title": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US - Al Jazeera",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd3ZMbnJYaVpLNVVtcVJLbjRKOFZDWERqZ252eG5kMzJJcDUxSGpqaWg5a1g4Zlh1dWs3T0NoZzZOSmdwRi1SN3l0aW1XbDI4eWdGYWsyd0JfY0tfa191VEJXaWs1LTBVazUzbEZSTGV5bTViSVEyR05TaWVVOFZNWWJQWmc0SGh1MFBaNzVBbVZhcTFvZEYwb1RoMDJqcDZFa0lNbGNVb3puNlpHTkxkYndKdTbSAboBQVVfeXFMUElYdU9pTF8ybG5VcjhIZFMzOFB1eGVRVWdKVFQ0bnNyaV85Yzd5OHdLZFZ5aExEM0k1b29telYyRm5BcW9KQ0c4VWJvcXpqYXZpWGlMeUxuMl9OUmprZzF2b2JnOFZVVGZiWWVJSmJ6Y3otQmc4WUZpamkza3owVEQ5X2VxS1hXN3IxYW1HZUF4MTIweGowbXNSUUpzY0lSc1lUV0JMX0lxeVdvQmdnRmdSWXRkTWxiSWhR?oc=5",
-   "d": "2026-12-22",
-   "first_seen": "2026-12-23",
-   "q": "Trump will travel OR visit OR meet OR at"
-  },
-  {
-   "title": "Biden picks ex-FDA chief to lead virus vaccine efforts - Yeni Safak English",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUUVidWVIQ2NRWFFVazZ0SGpUaGtxRzlnbUdRUUk3aGtFNktqbWJKdmJPdzVTVmRkdWRIcVVTSTA1WWhDZF94eHgybG9sZDQwdjlWWmVsN0N6XzhxZnNXTlF0c1BJTFQtTU9TYUVTRzlYMlFjVk1ZV1ZhcUxHY0N1NlNHcjdMejlCYnpuUy01V0FfTjdFdExnNw?oc=5",
-   "d": "2026-12-22",
-   "first_seen": "2026-12-23",
-   "q": "White House official says Trump will att"
   }
  ]
 }
