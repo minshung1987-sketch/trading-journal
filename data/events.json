@@ -1,5 +1,5 @@
 {
- "updated": "2027/01/01 02:18",
+ "updated": "2027/01/01 11:39",
  "events": [
   {
    "d": "2026-08-27",
@@ -39373,6 +39373,50 @@
    "fs": "2027-01-01"
   },
   {
+   "c": "disp",
+   "st": "o",
+   "u": "https://openapi.twse.com.tw/v1/announcement/punish",
+   "a": 1,
+   "mn": 1,
+   "dp": [
+    "2027-01-04",
+    "2027-01-08"
+   ],
+   "dr": [
+    [
+     "2027-01-04",
+     "2027-01-08"
+    ]
+   ],
+   "mk": "twse",
+   "d": "2027-01-04",
+   "t": "泰福-KY（6541）處置開始",
+   "n": "證交所處置公告（資料整理於 1/1）；處置期間 1/4–1/8；第一次處置",
+   "fs": "2027-01-01"
+  },
+  {
+   "c": "disp",
+   "st": "o",
+   "u": "https://openapi.twse.com.tw/v1/announcement/punish",
+   "a": 1,
+   "mn": 1,
+   "dp": [
+    "2027-01-04",
+    "2027-01-08"
+   ],
+   "dr": [
+    [
+     "2027-01-04",
+     "2027-01-08"
+    ]
+   ],
+   "mk": "twse",
+   "d": "2027-01-08",
+   "t": "泰福-KY（6541）處置結束",
+   "n": "證交所處置公告（資料整理於 1/1）；處置期間 1/4–1/8；第一次處置；此日為最後處置日",
+   "fs": "2027-01-01"
+  },
+  {
    "d": "2026-10-01",
    "c": "cb",
    "t": "聯準會理事沃勒演說：Federal Reserve Economic Data",
@@ -39679,6 +39723,71 @@
    "n": "聯準會官網行事曆（自動抓取）；Vice Chair for Supervision Michelle W. Bowman",
    "mn": 1,
    "fs": "2026-12-18"
+  },
+  {
+   "d": "2027-01-04",
+   "c": "cb",
+   "t": "聯準會理事巴爾Panel Discussion：Artificial Intelligence: Implications for Productivity, Growth, and Policy",
+   "st": "o",
+   "u": "https://www.federalreserve.gov/newsevents/2027-january.htm",
+   "a": 1,
+   "tm": "美東 08:00，台灣 21:00",
+   "pl": "2027 Allied Social Science Associations Meeting, hosted by the American Economic Association (AEA), Washington, D.C.",
+   "n": "聯準會官網行事曆（自動抓取）；Governor Michael S. Barr",
+   "mn": 1,
+   "fs": "2027-01-01"
+  },
+  {
+   "d": "2027-01-05",
+   "c": "cb",
+   "t": "聯準會理事庫克Panel Discussion：How Generative AI is Transforming the Practice of Economics",
+   "st": "o",
+   "u": "https://www.federalreserve.gov/newsevents/2027-january.htm",
+   "a": 1,
+   "tm": "美東 1/4 14:30，台灣 1/5 03:30",
+   "pl": "National Association for Business Economics (NABE) Panel: \"The AI-Augmented Economist: How Generative AI Is Transforming the Practice of Economics,\" Washington, D.C.",
+   "n": "聯準會官網行事曆（自動抓取）；Governor Lisa D. Cook",
+   "mn": 1,
+   "fs": "2027-01-01"
+  },
+  {
+   "d": "2027-01-06",
+   "c": "cb",
+   "t": "聯準會副主席傑佛遜演說：Welcoming Remarks",
+   "st": "o",
+   "u": "https://www.federalreserve.gov/newsevents/2027-january.htm",
+   "a": 1,
+   "tm": "美東 09:25，台灣 22:25",
+   "pl": "Federal Reserve Day-After Conference on Financial Markets and Institutions, Washington, D.C.",
+   "n": "聯準會官網行事曆（自動抓取）；Vice Chair Philip N. Jefferson",
+   "mn": 1,
+   "fs": "2027-01-01"
+  },
+  {
+   "d": "2027-01-07",
+   "c": "cb",
+   "t": "聯準會監理副主席鮑曼座談：To be announced.",
+   "st": "o",
+   "u": "https://www.federalreserve.gov/newsevents/2027-january.htm",
+   "a": 1,
+   "tm": "美東 1/6 17:00，台灣 1/7 06:00",
+   "pl": "California Bankers Association’s 2027 Bank Presidents Seminar (virtual)",
+   "n": "聯準會官網行事曆（自動抓取）；Vice Chair for Supervision Michelle W. Bowman",
+   "mn": 1,
+   "fs": "2027-01-01"
+  },
+  {
+   "d": "2027-01-08",
+   "c": "cb",
+   "t": "聯準會副主席傑佛遜演說：How Bank Lending Practices Inform Monetary Policymaking",
+   "st": "o",
+   "u": "https://www.federalreserve.gov/newsevents/2027-january.htm",
+   "a": 1,
+   "tm": "美東 1/7 12:00，台灣 1/8 01:00",
+   "pl": "Senior Loan Officer Opinion Survey (SLOOS) 60th Anniversary Conference, Washington, D.C.",
+   "n": "聯準會官網行事曆（自動抓取）；Vice Chair Philip N. Jefferson",
+   "mn": 1,
+   "fs": "2027-01-01"
   },
   {
    "d": "2026-07-01",
@@ -42313,6 +42422,22 @@
   {
    "d": "2027-01-28",
    "c": "us",
+   "t": "Sandisk（SNDK）財報",
+   "tm": "美股盤後公布",
+   "st": "e",
+   "u": "https://finance.yahoo.com/calendar/earnings?symbol=SNDK",
+   "a": 1,
+   "n": "來源：Yahoo Finance 財報日曆（自動抓取）；多數為依歷史規律推估的日期，公司公告後會改為官方",
+   "mn": 1,
+   "fs": "2026-12-22",
+   "cg": {
+    "on": "2027-01-01",
+    "what": "日期 2/10→1/28"
+   }
+  },
+  {
+   "d": "2027-01-28",
+   "c": "us",
    "t": "Stryker Corporation（SYK）財報",
    "tm": "美股盤後公布",
    "st": "e",
@@ -44769,18 +44894,6 @@
    "tm": "美股盤後公布",
    "st": "e",
    "u": "https://finance.yahoo.com/calendar/earnings?symbol=ROL",
-   "a": 1,
-   "n": "來源：Yahoo Finance 財報日曆（自動抓取）；多數為依歷史規律推估的日期，公司公告後會改為官方",
-   "mn": 1,
-   "fs": "2026-12-22"
-  },
-  {
-   "d": "2027-02-10",
-   "c": "us",
-   "t": "Sandisk（SNDK）財報",
-   "tm": "美股盤後公布",
-   "st": "e",
-   "u": "https://finance.yahoo.com/calendar/earnings?symbol=SNDK",
    "a": 1,
    "n": "來源：Yahoo Finance 財報日曆（自動抓取）；多數為依歷史規律推估的日期，公司公告後會改為官方",
    "mn": 1,
