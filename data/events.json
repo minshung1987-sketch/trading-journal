@@ -1,5 +1,5 @@
 {
- "updated": "2027/01/01 11:39",
+ "updated": "2027/01/02 02:38",
  "events": [
   {
    "d": "2026-08-27",
@@ -46912,6 +46912,30 @@
    "n": "來源：Yahoo Finance 財報日曆（自動抓取）；多數為依歷史規律推估的日期，公司公告後會改為官方",
    "mn": 1,
    "fs": "2027-01-01"
+  },
+  {
+   "d": "2027-03-17",
+   "c": "us",
+   "t": "Jabil（JBL）財報",
+   "tm": "美股盤前公布",
+   "st": "e",
+   "u": "https://finance.yahoo.com/calendar/earnings?symbol=JBL",
+   "a": 1,
+   "n": "來源：Yahoo Finance 財報日曆（自動抓取）；多數為依歷史規律推估的日期，公司公告後會改為官方",
+   "mn": 1,
+   "fs": "2027-01-02"
+  },
+  {
+   "d": "2027-03-17",
+   "c": "us",
+   "t": "Williams-Sonoma, Inc.（WSM）財報",
+   "tm": "美股盤前公布",
+   "st": "e",
+   "u": "https://finance.yahoo.com/calendar/earnings?symbol=WSM",
+   "a": 1,
+   "n": "來源：Yahoo Finance 財報日曆（自動抓取）；多數為依歷史規律推估的日期，公司公告後會改為官方",
+   "mn": 1,
+   "fs": "2027-01-02"
   },
   {
    "d": "2026-12-22",
